@@ -5,7 +5,7 @@ const S = require('../../site');
    the same company that runs LeadSignal. Company details match LeadSignal's own
    published privacy page. No ICO registration number is published, so none is given. */
 const html = `
-<p class="updated">Last updated: 23 November 2026</p>
+<p class="updated">Last updated: 25 November 2026</p>
 
 <h2 id="who">1. Who we are</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>
@@ -101,7 +101,28 @@ const html = `
 <p>When the client connects a Microsoft mailbox and calendar, we access the messages, drafts and calendar events in that account only. We use them only for the same user-facing features: sorting the inbox, drafting and sending replies the client approves, finding free time and booking.</p>
 <p>We do not sell this data, use it for advertising or use it to train generalised AI or machine learning models. Our staff do not read it unless the user gives permission for support, it is needed for security, or the law requires it. The client can disconnect at any time from the Over to Flo app, and we then delete the stored sign-in. They can also remove access from their Microsoft account's app permissions page.</p>
 
-<h2 id="sharing">9. Who we share data with</h2>
+<h2 id="meta">9. Facebook and Instagram account data</h2>
+<p>A client can connect a Facebook Page, and the Instagram professional account linked to it, so that Poppy can publish posts the client has approved. Connecting is the client's choice, and they do it themselves in My Flo by signing in with Facebook.</p>
+<h3>What we receive and keep</h3>
+<ul>
+<li>The name and ID of the Facebook Page the client chooses, and the username and ID of the Instagram account linked to it.</li>
+<li>The ID Facebook gives us for the person who connected it. We keep this only so we can act on a deletion request.</li>
+<li>An access key for that Page, which lets us publish to it. It is stored encrypted, and our staff cannot read it.</li>
+<li>For each post we publish, the words and picture the client approved, when it went out and the link to it.</li>
+</ul>
+<h3>What we use it for</h3>
+<p>Only to publish the posts the client has said yes to, on the Page and Instagram account they chose, and to show the client what was published. Every post waits for the client's yes first.</p>
+<h3>What we do not do</h3>
+<ul>
+<li>We do not read the client's messages, comments, followers, friends or advert accounts.</li>
+<li>We do not sell this data, use it for advertising or use it to train generalised AI or machine learning models.</li>
+<li>We do not post anything the client has not approved.</li>
+</ul>
+<h3>Disconnecting and deleting</h3>
+<p>The client can disconnect at any time in My Flo, under "Connect your accounts". We then delete the access key and the Page and account details straight away. Posts already published stay on the client's own Page and Instagram account, where the client can remove them.</p>
+<p>The client can also remove Over to Flo in their Facebook settings, under Business integrations. Facebook then tells us, and we delete the same data. To ask us to delete this data another way, email <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a> and we will do it within one working day.</p>
+
+<h2 id="sharing">10. Who we share data with</h2>
 <p>We do not sell personal data. We share it only with the following categories of provider, under written terms, so that the service works.</p>
 <ul>
 <li><strong>Hosting and storage</strong> for the Over to Flo app and its data.</li>
@@ -113,10 +134,10 @@ const html = `
 <p>The current list of named providers is available on request. Email <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a>.</p>
 <p>We may also disclose data where the law requires it, or to protect our rights, and to professional advisers under confidentiality.</p>
 
-<h2 id="transfers">10. International transfers</h2>
+<h2 id="transfers">11. International transfers</h2>
 <p>Some providers process data outside the UK. Where they do, we make sure it is protected by an adequacy decision, the UK International Data Transfer Agreement or the UK Addendum to the EU standard contractual clauses, or another safeguard that UK law allows. Ask us if you would like details.</p>
 
-<h2 id="retention">11. How long we keep data</h2>
+<h2 id="retention">12. How long we keep data</h2>
 <!-- PROPOSED retention periods (owner to confirm each before publishing):
      PROPOSED call recordings 90 days;
      PROPOSED transcripts and summaries 12 months;
@@ -132,7 +153,7 @@ const html = `
 </ul>
 <p>When the service ends, we delete the client's connected sign-ins straight away. A client can ask for earlier deletion at any time, and we will do it unless the law requires us to keep something.</p>
 
-<h2 id="security">12. Security</h2>
+<h2 id="security">13. Security</h2>
 <ul>
 <li>Sign-in tokens for connected accounts are encrypted at rest.</li>
 <li>Access to client data is limited to named members of staff who need it.</li>
@@ -140,7 +161,7 @@ const html = `
 <li>We tell the client without undue delay if we find a breach affecting their data, so they can meet their own duties.</li>
 </ul>
 
-<h2 id="rights">13. Your rights</h2>
+<h2 id="rights">14. Your rights</h2>
 <p>Under UK GDPR you can ask to:</p>
 <ul>
 <li>see the personal data held about you;</li>
@@ -151,10 +172,10 @@ const html = `
 </ul>
 <p>Clients can exercise these rights over their own account data by emailing <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a>. Callers and customers of a client should contact that business. If you contact us instead, we will pass your request to them without delay. We reply within one month.</p>
 
-<h2 id="complaints">14. Complaints</h2>
+<h2 id="complaints">15. Complaints</h2>
 <p>Tell us first and we will try to put it right. You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
 
-<h2 id="changes">15. Changes to this policy</h2>
+<h2 id="changes">16. Changes to this policy</h2>
 <p>We may update this policy. The latest version is always on this page, with the date at the top. If a change matters to clients, we tell them by email before it takes effect.</p>
 `;
 
