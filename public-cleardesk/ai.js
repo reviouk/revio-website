@@ -276,4 +276,71 @@
       book.innerHTML = ''; book.appendChild(f);
     }
   }
+
+  /* ---------- faces blink now and then (27 Dec 2026) ----------
+     Over to Flo site: every agent picture (/img/agents/<name>.webp, its small
+     round -s copy, and /img/flo/flo.webp) has an eyes-closed twin named
+     <file>-blink.webp. Each face, on its own random clock, swaps to the twin
+     for a moment and back. Only faces on screen blink, nothing runs while the
+     tab is hidden, and nobody who asks for less motion sees it. A twin that
+     fails to load leaves its face still. Pages without these pictures are
+     untouched. */
+  var stillPlease = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!stillPlease) {
+    var FACE = /^(.*\/img\/(?:agents|flo)\/[a-z]+(?:-s)?)\.webp(\?.*)?$/;
+    var seen = typeof WeakSet === 'function' ? new WeakSet() : null;
+    var onScreen = typeof IntersectionObserver === 'function'
+      ? new IntersectionObserver(function (list) {
+          list.forEach(function (e) { e.target.__flOn = e.isIntersecting; });
+        })
+      : null;
+    var later = function (img) {
+      setTimeout(function () { blink(img); }, 2500 + Math.random() * 5500);
+    };
+    var blink = function (img) {
+      if (!img.isConnected) return; // gone from the page: stop its clock
+      var open = img.__flOpen;
+      var shown = onScreen ? img.__flOn : true;
+      if (document.hidden || !shown || img.getAttribute('src') !== open) { later(img); return; }
+      var twice = Math.random() < 0.18;
+      img.setAttribute('src', img.__flShut);
+      setTimeout(function () {
+        img.setAttribute('src', open);
+        if (!twice) { later(img); return; }
+        setTimeout(function () {
+          img.setAttribute('src', img.__flShut);
+          setTimeout(function () { img.setAttribute('src', open); later(img); }, 120);
+        }, 140);
+      }, 130);
+    };
+    var watch = function (img) {
+      if (seen && seen.has(img)) return;
+      var m = FACE.exec(img.getAttribute('src') || '');
+      if (!m) return;
+      if (seen) seen.add(img);
+      var shut = m[1] + '-blink.webp';
+      var pre = new Image();
+      pre.onload = function () {
+        var go = function () {
+          img.__flOpen = img.getAttribute('src');
+          img.__flShut = shut;
+          if (onScreen) onScreen.observe(img);
+          later(img);
+        };
+        if (pre.decode) pre.decode().then(go, go); else go();
+      };
+      pre.src = shut;
+    };
+    var scan = function (root) {
+      if (root.tagName === 'IMG') { watch(root); return; }
+      if (root.querySelectorAll) Array.prototype.forEach.call(root.querySelectorAll('img'), watch);
+    };
+    scan(document);
+    /* The menu and drawer are drawn by partials.js and can arrive later. */
+    if (typeof MutationObserver === 'function') {
+      new MutationObserver(function (changes) {
+        changes.forEach(function (c) { Array.prototype.forEach.call(c.addedNodes, function (nd) { if (nd.nodeType === 1) scan(nd); }); });
+      }).observe(document.body, { childList: true, subtree: true });
+    }
+  }
 })();
