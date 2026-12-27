@@ -280,7 +280,7 @@
   /* ---------- faces blink now and then (27 Dec 2026) ----------
      Over to Flo site: every agent picture (/img/agents/<name>.webp, its small
      round -s copy, and /img/flo/flo.webp) has an eyes-closed twin named
-     <file>-blink.webp. Each face, on its own random clock, swaps to the twin
+     <file>-blink.webp. Each face blinks first about 2 seconds after the page opens, then, on its own random clock, swaps to the twin
      for a moment and back. Only faces on screen blink, nothing runs while the
      tab is hidden, and nobody who asks for less motion sees it. A twin that
      fails to load leaves its face still. Pages without these pictures are
@@ -325,7 +325,9 @@
           img.__flOpen = img.getAttribute('src');
           img.__flShut = shut;
           if (onScreen) onScreen.observe(img);
-          later(img);
+          // First blink about 2 seconds after the page opened, then the random clock.
+          var t = performance && performance.now ? performance.now() : 0;
+          setTimeout(function () { blink(img); }, Math.max(150, 1800 + Math.random() * 500 - t));
         };
         if (pre.decode) pre.decode().then(go, go); else go();
       };
