@@ -439,7 +439,7 @@
     ['/agents/personal-assistant/', 'Iris', 'Personal assistant', 'iris'],
     ['/agents/marketing/', 'Poppy', 'Social media manager', 'poppy'],
     ['/agents/email/', 'Ellie', 'Email marketing manager', 'ellie'],
-    ['/agents/sales/', 'Skye', 'Sales manager', 'skye'],
+    ['/agents/sales/', 'Skye', 'Sales assistant', 'skye'],
     ['/agents/accounts/', 'Bill', 'Accounts', 'bill'],
     ['/agents/revops/', 'Rev', 'Revenue operations', 'rev'],
     ['/agents/website/', 'Paige', 'Website', 'paige'],

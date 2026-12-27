@@ -19,8 +19,8 @@ module.exports = {
       "href": "/#agents"
     }
   ],
-  "crumbLabel": "Skye (Sales manager)",
-  "badge": "Coming soon: Skye (Sales manager)",
+  "crumbLabel": "Skye (Sales assistant)",
+  "badge": "Coming soon: Skye (Sales assistant)",
   "h1": "New customers, found for you. <em class=\"mint\">Skye finds them and follows up.</em>",
   "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It still writes your quotes too. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
