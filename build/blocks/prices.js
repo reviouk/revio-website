@@ -32,7 +32,8 @@ module.exports = function prices(s, SITE, u) {
     return `<li class="pr-row reveal" style="--d:${i}"><div class="pr-main">${face(a.key, 48)}<div>` +
       `<div class="pr-title"><a href="${esc(a.href)}">${rich(a.name)}</a><span class="pr-badge ${live ? 'live' : 'soon'}">${live ? 'Working today' : 'Coming soon'}</span></div>` +
       `<p>${rich(a.text)}</p></div></div>` +
-      priceBlock(a.key, a.price, 'pr-price') +
+      (a.price ? priceBlock(a.key, a.price, 'pr-price')
+        : '<div class="pr-price"><div class="pr-amt-line"><span class="pr-per">Coming soon</span></div></div>') +
       `<div class="pr-act">${live ? `<a class="btn btn-mint btn-sm" href="${esc(d.startUrl)}">Get started</a>` : `<a class="pr-more" href="${esc(a.href)}">See the plan</a>`}</div></li>`;
   }).join('');
 

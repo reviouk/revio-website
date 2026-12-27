@@ -164,10 +164,10 @@ module.exports = {
           "meta": "See the agent"
         },
         {
-          "href": "/agents/assistant/",
+          "href": "/agents/receptionist/",
           "icon": "phone",
-          "title": "Bella (Assistant)",
-          "text": "Answers calls you cannot take and texts you a summary. Inbox and diary coming soon.",
+          "title": "Bella (Receptionist)",
+          "text": "Answers calls you cannot take and texts you a summary.",
           "meta": "See the agent"
         }
       ]

@@ -121,7 +121,7 @@
           label: 'Fixed price',
           items: ['Agents, automations, apps from &pound;4,500', 'Code and accounts in your name'] },
         { href: 'https://overtoflo.ai/', icon: ICON.chat, img: '/img/flo/flo.webp', title: 'Over to Flo',
-          blurb: 'Flo, a personal assistant for sole traders and companies up to forty staff. Phone answered, inbox sorted, invoices chased.',
+          blurb: 'Flo, a personal assistant for sole traders and companies up to forty staff. Missed calls answered and social posts written.',
           label: 'Small businesses',
           items: ['Over to Flo packages from &pound;295', 'Live in days, cancel any time'] }
       ],
@@ -435,7 +435,8 @@
   /* The agents, in the order the app lists them: address, name, job, face. */
   function cdFace(a) { return '<img class="cd-face" src="/img/agents/' + a[3] + '-s.webp" alt="" width="36" height="36" loading="lazy" decoding="async">'; }
   var CD_AGENTS = [
-    ['/agents/assistant/', 'Bella', 'Assistant', 'bella'],
+    ['/agents/receptionist/', 'Bella', 'Receptionist', 'bella'],
+    ['/agents/personal-assistant/', 'Iris', 'Personal assistant', 'iris'],
     ['/agents/marketing/', 'Poppy', 'Social media manager', 'poppy'],
     ['/agents/email/', 'Ellie', 'Email marketing manager', 'ellie'],
     ['/agents/sales/', 'Skye', 'Sales manager', 'skye'],

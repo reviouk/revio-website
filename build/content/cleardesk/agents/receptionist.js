@@ -1,30 +1,35 @@
-/* Over to Flo agent page for Bella, the assistant: it answers the phone today, and the
-   inbox and diary work is coming to the same agent. Until 25 Nov 2026 this agent was
-   called Flo; Flo is now the built-in brain (Rob, 25 Nov 2026). */
+/* Over to Flo agent page for Bella, the receptionist: it answers business calls.
+   Inbox and diary work moved to Iris (Personal assistant) on 27 Dec 2026. The old address,
+   /agents/assistant/, is sent on here by build.js. */
 module.exports = {
-  "slug": "cleardesk/agents/assistant",
+  "slug": "cleardesk/agents/receptionist",
   "meetingRows": false,
-  "title": "Bella: AI Assistant That Answers Your Missed Calls | Over to Flo",
-  "description": "Bella answers your missed calls on the number you already have, takes the details and texts you a summary. Inbox and diary are coming soon. Set up by you.",
+  "title": "Bella: AI Receptionist That Answers Missed Calls | Over to Flo",
+  "description": "Bella answers your missed business calls on the number you already have, takes the details and texts you a short summary. You set it up yourself.",
   "keywords": [
     "ai phone answering small business",
     "ai receptionist uk",
     "missed call answering",
-    "ai assistant for small business",
-    "ai inbox and diary assistant"
+    "ai receptionist for small business",
+    "call answering service"
   ],
   "art": "voice",
-  "heroImage": { "src": "/img/agents/bella.webp", "tone": "#93c23a", "alt": "Bella, the assistant who answers the phone", "say": "Hi, I&rsquo;m Bella. Shall I take that call?" },
+  "heroImage": {
+    "src": "/img/agents/bella.webp",
+    "tone": "#93c23a",
+    "alt": "Bella, the receptionist who answers the phone",
+    "say": "Hi, I&rsquo;m Bella. Shall I take that call?"
+  },
   "crumbs": [
     {
       "label": "The agents",
       "href": "/#agents"
     }
   ],
-  "crumbLabel": "Bella (Assistant)",
-  "badge": "Bella (Assistant)",
+  "crumbLabel": "Bella (Receptionist)",
+  "badge": "Bella (Receptionist)",
   "h1": "Missed calls, answered. <em class=\"mint\">Bella picks up.</em>",
-  "sub": "When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a summary. Soon it will look after your inbox and your diary too.",
+  "sub": "When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary.",
   "ctas": [
     {
       "label": "Get started",
@@ -40,7 +45,7 @@ module.exports = {
   "heroProof": [
     "Works on the number you already have",
     "You get a text summary after every call",
-    "Inbox and diary coming soon"
+    "Made for businesses"
   ],
   "sections": [
     {
@@ -82,43 +87,13 @@ module.exports = {
       ]
     },
     {
-      "type": "cards",
-      "tone": "wash",
-      "kicker": "Coming soon",
-      "h2": "Coming soon to Bella: your inbox and your diary.",
-      "lede": "Bella is getting ready to look after your email and your calendar as well. It will work with Google and Microsoft email and calendars. It arrives in the same Bella, at the same price.",
-      "cols": 2,
-      "items": [
-        {
-          "icon": "mail",
-          "title": "Sorts the inbox",
-          "text": "Will put what needs you first and everything else in order."
-        },
-        {
-          "icon": "chat",
-          "title": "Drafts replies in your voice",
-          "text": "Will write replies the way you write. You read them, change them or say yes."
-        },
-        {
-          "icon": "calendar",
-          "title": "Keeps the diary",
-          "text": "Will keep your calendar tidy so appointments and dates are not missed."
-        },
-        {
-          "icon": "clock",
-          "title": "Sends reminders",
-          "text": "Will remind you, and the people you work with, about what is coming up."
-        }
-      ]
-    },
-    {
       "type": "steps",
       "kicker": "How it works",
       "h2": "Four steps, a few minutes.",
       "items": [
         {
           "title": "Sign up",
-          "text": "Create your account. You choose whether it is for a business, a job or personal use."
+          "text": "Create your account for your business."
         },
         {
           "title": "Tell Flo about you, once",
@@ -132,11 +107,11 @@ module.exports = {
           "title": "Read your summaries",
           "text": "After each call you get a text. Anything that needs a yes waits for you under \"Waiting for your yes\"."
         }
-      ]
+      ],
+      "tone": "wash"
     },
     {
       "type": "cards",
-      "tone": "wash",
       "kicker": "You stay in charge",
       "h2": "You decide how much Bella does alone.",
       "lede": "Bella answers calls and passes on what it hears. You can tell it you are away, pause it, or change your hours and areas whenever you like. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
@@ -163,7 +138,7 @@ module.exports = {
       "type": "checks",
       "kicker": "Who it is for",
       "h2": "Who Bella is for.",
-      "lede": "Bella suits a business that misses calls because the work comes first, and anyone with an inbox and a diary to keep.",
+      "lede": "Bella is for businesses that miss calls because the work comes first.",
       "groups": [
         {
           "title": "A good fit",
@@ -173,11 +148,11 @@ module.exports = {
             "Anyone who would rather have a short summary after each call than a voicemail"
           ]
         }
-      ]
+      ],
+      "tone": "wash"
     },
     {
       "type": "related",
-      "tone": "wash",
       "kicker": "Works with the rest of the team",
       "h2": "Every agent uses what Flo knows about you.",
       "items": [
@@ -196,10 +171,10 @@ module.exports = {
           "meta": "See the agent"
         },
         {
-          "href": "/agents/search/",
-          "icon": "search",
-          "title": "Finn (SEO specialist)",
-          "text": "Checks your website each week and helps people find you. Coming soon.",
+          "href": "/agents/personal-assistant/",
+          "icon": "mail",
+          "title": "Iris (Personal assistant)",
+          "text": "Will sort your inbox, draft replies and keep your diary. Coming soon.",
           "meta": "See the agent"
         }
       ]
@@ -222,26 +197,19 @@ module.exports = {
           "a": "Yes. Bella tells callers it is automated. It does not pretend to be a person."
         },
         {
+          "q": "Does Bella look after my inbox and diary?",
+          "a": "No. Bella answers your calls. Inbox and diary work belongs to <a href=\"/agents/personal-assistant/\">Iris (Personal assistant)</a>, which is coming soon."
+        },
+        {
           "q": "What if it does not know the answer?",
           "a": "It answers the usual questions from what you told it. For anything else it takes the details and passes them on in your text summary, so you can ring back."
-        },
-        {
-          "q": "Does it look after my inbox and diary?",
-          "a": "Not yet. Today Bella answers calls, takes the details and texts you a summary. Inbox and diary work is coming soon, in the same Bella and at the same price. We do not have a date to give you yet."
-        },
-        {
-          "q": "Which email and calendars will it work with?",
-          "a": "Google and Microsoft email and calendars first, when that part is ready."
-        },
-        {
-          "q": "Will it send emails without asking me?",
-          "a": "Only if you choose that. The setting \"How much it does alone\" lets you pick \"Asks me first\", so drafts wait for your yes."
         },
         {
           "q": "Can I stop it?",
           "a": "Yes. Tell it you are away, pause it from your phone, or cancel any time. You can also change your opening hours and areas from your phone."
         }
-      ]
+      ],
+      "tone": "wash"
     },
     {
       "type": "cta",

@@ -7,7 +7,7 @@
  * cards; the cards are placed with the same numbers, so they always meet.
  * Under 900px the lines are dropped and the cards stack under Flo.
  * All motion is CSS (ai.css) and stops under prefers-reduced-motion. */
-const W = 1000, H = 560;
+const W = 1000, BASE_H = 560;
 const HUB0 = { x: 500, y: 235, r: 90 };
 const ROWS = [95, 205, 315, 425];      // card centres, top to bottom
 const CARD = 262;                       // card width on the grid
@@ -24,16 +24,19 @@ const EXTRA = {
 module.exports = function flow(s, SITE, u) {
   const { rich, esc, head2, secCls, icon } = u;
   /* A brain hub sits level with the middle of five rows. */
-  const HUB = s.hub ? { ...HUB0, y: 270 } : HUB0;
+  /* Six cards on a side need a taller picture, or they overlap on a narrow screen. */
+  const six = Math.max((s.incoming || []).length, (s.outgoing || []).length) > 5;
+  const H = six ? 660 : BASE_H;
+  const HUB = s.hub ? { ...HUB0, y: six ? 330 : 270 } : HUB0;
   const outward = !!s.outward;     /* dots travel from the hub out to both sides */
   const ico = (k) => EXTRA[k] || icon(k);
   const f = (n) => Math.round(n * 10) / 10;
 
-  /* Up to four cards sit on the fixed rows. A side with five spreads them evenly. */
+  /* Up to four cards sit on the fixed rows. A side with five or six spreads them evenly. */
   const spread = (n, from, to) => Array.from({ length: n }, (_, i) => f(from + i * (to - from) / (n - 1)));
-  const rowsFor = (n) => (n <= 4 ? ROWS.slice(0, n) : spread(n, 70, 470));
+  const rowsFor = (n) => (n <= 4 ? ROWS.slice(0, n) : n === 5 ? spread(n, 70, H - 90) : spread(n, 55, H - 55));
   const edgeFor = (n) => (n <= 4 ? EDGE.slice(0, n) : spread(n, -40, 40));
-  const incoming = (s.incoming || []).slice(0, 5), outgoing = (s.outgoing || []).slice(0, 5);
+  const incoming = (s.incoming || []).slice(0, 6), outgoing = (s.outgoing || []).slice(0, 6);
   const rowsIn = rowsFor(incoming.length), rowsOut = rowsFor(outgoing.length);
 
   /* A card shows an agent's small round face when it names one, else an icon. */
@@ -110,7 +113,7 @@ module.exports = function flow(s, SITE, u) {
     : `<div class="ff-hub"><img src="${esc(s.image || '/img/flo/flo.webp')}" alt="Flo, who leads your team" width="180" height="180" loading="lazy" decoding="async"><b>Flo</b></div>`);
   const pct = (n, of) => f(100 * n / of) + '%';
   return `<section class="${secCls(s)}"${s.id ? ` id="${s.id}"` : ''}><div class="wrap">` + head2(s, { center: true }) +
-    `<div class="ff mt-lg reveal" style="--hx:${pct(HUB.x, W)};--hy:${pct(HUB.y, H)};--hd:${pct(HUB.r * 2, W)};--ay:${pct(approveY, H)}">` +
+    `<div class="ff mt-lg reveal" style="--hx:${pct(HUB.x, W)};--hy:${pct(HUB.y, H)};--hd:${pct(HUB.r * 2, W)};--ay:${pct(approveY, H)}${six ? `;--ffh:${H}` : ''}">` +
     `<svg class="ff-lines" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${lines}` +
     `<circle class="ff-ring" cx="${HUB.x}" cy="${HUB.y}" r="${HUB.r + 10}"/></svg>` +
     hubHtml() +

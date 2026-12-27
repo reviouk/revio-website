@@ -18,13 +18,14 @@ module.exports = {
   heroProof: ['Set up by you, in minutes', 'Every agent asks before it acts, until you say otherwise', 'Cancel any time'],
   sections: [
     {
-      /* The animated picture: ten employees round Flo, the built-in brain in the middle. */
-      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Ten employees.',
+      /* The animated picture: eleven employees round Flo, the built-in brain in the middle. */
+      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Eleven employees.',
       lede: 'Flo is the brain behind the team. It learns your business once and briefs every employee.',
       hub: { face: '/img/flo/flo.webp', name: 'Flo', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
       incoming: [
-        { face: 'bella', title: 'Bella (Assistant)', text: 'Answers your calls' },
+        { face: 'bella', title: 'Bella (Receptionist)', text: 'Answers your calls' },
+        { face: 'iris', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
         { face: 'poppy', title: 'Poppy (Social media manager)', text: 'A week of posts every Monday' },
         { face: 'skye', title: 'Skye (Sales manager)', text: 'New customers found and followed up. Coming soon' },
         { face: 'bill', title: 'Bill (Accounts)', text: 'Invoices sent and chased. Coming soon' },
@@ -52,7 +53,8 @@ module.exports = {
       type: 'cards', id: 'agents', kicker: 'The agents', h2: 'Meet the team. Pick one, or pick several.', cols: 3,
       lede: 'Two agents are working today. The others are coming soon, and each card says which is which.',
       items: [
-        { face: 'bella', icon: 'phone', when: 'Working today', title: 'Bella (Assistant)', text: 'Answers your missed calls on the number you already have, takes the name, the job and the address, and texts you a summary. Soon it will look after your inbox and your diary too.', href: '/agents/assistant/', meta: 'See Bella' },
+        { face: 'bella', icon: 'phone', when: 'Working today', title: 'Bella (Receptionist)', text: 'Answers your missed calls on the number you already have, takes the name, the job and the address, and texts you a summary.', href: '/agents/receptionist/', meta: 'See Bella' },
+        { face: 'iris', icon: 'calendar', when: 'Coming soon', title: 'Iris (Personal assistant)', text: 'Will sort your inbox, draft replies for you to check and send, and keep your diary.', href: '/agents/personal-assistant/', meta: 'See the plan' },
         { face: 'poppy', icon: 'spark', when: 'Working today', title: 'Poppy (Social media manager)', text: 'Writes a week of social posts every Monday in your voice. Each one waits for your yes, then you copy it and post it.', href: '/agents/marketing/', meta: 'See Poppy' },
         { face: 'ellie', icon: 'mail', when: 'Coming soon', title: 'Ellie (Email marketing manager)', text: 'Will plan your email marketing and write newsletters and sequences that sound like you.', href: '/agents/email/', meta: 'See the plan' },
         { face: 'skye', icon: 'handshake', when: 'Coming soon', title: 'Skye (Sales manager)', text: 'Will find new customers, email and follow up from your inbox, and book calls in your diary.', href: '/agents/sales/', meta: 'See the plan' },
@@ -96,9 +98,9 @@ module.exports = {
     {
       type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'For your business, your job or your home.', cols: 3,
       items: [
-        { icon: 'brief', title: 'For your business', text: 'All ten agents suit a business: the phone, the posts, the emails, new customers, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales manager)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
-        { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Bella (Assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales manager)', 'Lex (Legal)'] },
-        { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two agents suit it.', bullets: ['Bella (Assistant)', 'Lex (Legal)'] },
+        { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, new customers, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales manager)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
+        { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales manager)', 'Lex (Legal)'] },
+        { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two agents suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
       ],
     },
     {
@@ -146,7 +148,7 @@ module.exports = {
       items: [
         { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI agents. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the agents you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an agent. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
-        { q: 'Which agents work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Ellie, Skye, Bill, Rev, Paige, Finn, Tally and Lex are coming soon, and so is inbox and diary work for Bella.' },
+        { q: 'Which agents work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally and Lex are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an agent to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
         { q: 'Will an agent ever act without asking me?', a: 'Only if you choose that. Every agent has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },

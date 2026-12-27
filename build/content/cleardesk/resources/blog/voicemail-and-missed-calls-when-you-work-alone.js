@@ -90,7 +90,7 @@ module.exports = {
       "kicker": "Where Over to Flo fits",
       "h2": "When you cannot pick up.",
       "body": [
-        "<a href=\"/agents/assistant/\">Bella</a> is the Over to Flo agent for missed calls. It answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
+        "<a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is the Over to Flo agent for missed calls. It answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
       ]
     },
     {
@@ -113,10 +113,10 @@ module.exports = {
           "meta": "Read the post"
         },
         {
-          "href": "/agents/assistant/",
+          "href": "/agents/receptionist/",
           "icon": "phone",
-          "title": "Bella (Assistant)",
-          "text": "Answers calls you cannot take and texts you a summary. Inbox and diary coming soon.",
+          "title": "Bella (Receptionist)",
+          "text": "Answers calls you cannot take and texts you a summary.",
           "meta": "See the agent"
         }
       ]
