@@ -14,7 +14,7 @@ module.exports = {
   "art": "chat",
   "heroImage": {
     "src": "/img/agents/ellie.webp",
-    "tone": "#b5651d",
+    "tone": "#bd2741",
     "alt": "Ellie, the email marketing manager",
     "say": "Hi, I&rsquo;m Ellie. I will keep you in touch with your subscribers."
   },
