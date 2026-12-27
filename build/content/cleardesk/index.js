@@ -26,7 +26,7 @@ module.exports = {
       incoming: [
         { face: 'bella', title: 'Bella (Assistant)', text: 'Answers your calls' },
         { face: 'poppy', title: 'Poppy (Marketing manager)', text: 'A week of posts every Monday' },
-        { face: 'skye', title: 'Skye (Sales manager)', text: 'Quotes and follow-ups. Coming soon' },
+        { face: 'skye', title: 'Skye (Sales manager)', text: 'New customers found and followed up. Coming soon' },
         { face: 'bill', title: 'Bill (Accounts)', text: 'Invoices sent and chased. Coming soon' },
         { face: 'rev', title: 'Rev (Revenue operations)', text: 'Every enquiry tracked. Coming soon' },
       ],
@@ -53,7 +53,7 @@ module.exports = {
       items: [
         { face: 'bella', icon: 'phone', when: 'Working today', title: 'Bella (Assistant)', text: 'Answers your missed calls on the number you already have, takes the name, the job and the address, and texts you a summary. Soon it will look after your inbox and your diary too.', href: '/agents/assistant/', meta: 'See Bella' },
         { face: 'poppy', icon: 'spark', when: 'Working today', title: 'Poppy (Marketing manager)', text: 'Writes a week of social posts every Monday in your voice. Each one waits for your yes, then you copy it and post it.', href: '/agents/marketing/', meta: 'See Poppy' },
-        { face: 'skye', icon: 'handshake', when: 'Coming soon', title: 'Skye (Sales manager)', text: 'Will write your quotes and follow-ups, and help you win the job.', href: '/agents/sales/', meta: 'See the plan' },
+        { face: 'skye', icon: 'handshake', when: 'Coming soon', title: 'Skye (Sales manager)', text: 'Will find new customers, email and follow up from your inbox, and book calls in your diary.', href: '/agents/sales/', meta: 'See the plan' },
         { face: 'bill', icon: 'pound', when: 'Coming soon', title: 'Bill (Accounts)', text: 'Will send an invoice when you text it, then remind the customer at 7, 14 and 21 days.', href: '/agents/accounts/', meta: 'See the plan' },
         { face: 'rev', icon: 'chart', when: 'Coming soon', title: 'Rev (Revenue operations)', text: 'Will keep track of every enquiry and quote so you can see where the money is.', href: '/agents/revops/', meta: 'See the plan' },
         { face: 'paige', icon: 'globe', when: 'Coming soon', title: 'Paige (Website)', text: 'Will build you a website of up to five pages on your own domain.', href: '/agents/website/', meta: 'See the plan' },
@@ -94,7 +94,7 @@ module.exports = {
     {
       type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'For your business, your job or your home.', cols: 3,
       items: [
-        { icon: 'brief', title: 'For your business', text: 'All nine agents suit a business: the phone, the posts, the quotes, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Assistant)', 'Poppy (Marketing manager)', 'Skye (Sales manager)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
+        { icon: 'brief', title: 'For your business', text: 'All nine agents suit a business: the phone, the posts, new customers, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Assistant)', 'Poppy (Marketing manager)', 'Skye (Sales manager)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
         { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Bella (Assistant)', 'Poppy (Marketing manager)', 'Skye (Sales manager)', 'Lex (Legal)'] },
         { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two agents suit it.', bullets: ['Bella (Assistant)', 'Lex (Legal)'] },
       ],

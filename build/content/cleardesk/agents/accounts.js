@@ -142,7 +142,7 @@ module.exports = {
           "href": "/agents/sales/",
           "icon": "handshake",
           "title": "Skye (Sales manager)",
-          "text": "Writes quotes and follow-ups to win the job. Coming soon.",
+          "text": "Finds new customers, follows up and books calls. Coming soon.",
           "meta": "See the agent"
         },
         {

@@ -1,18 +1,18 @@
-/* Over to Flo agent page. Draft 2026-11-24. */
+/* Over to Flo agent page. Draft 2026-11-24; Skye became the lead sales agent 2026-12-27. */
 module.exports = {
   "slug": "cleardesk/agents/sales",
   "meetingRows": false,
-  "title": "Skye: AI Sales Manager for Small Business | Over to Flo",
-  "description": "Coming soon: Skye writes your quotes and follow-ups, replies when a customer says the price is too high, and briefs you on a customer before you call.",
+  "title": "Skye: AI Sales Agent That Finds and Follows Up Leads | Over to Flo",
+  "description": "Coming soon: Skye finds the customers you want, writes the first email and the follow-ups from your own inbox, reads the replies and books calls in your diary.",
   "keywords": [
-    "ai sales manager",
-    "ai quote writer small business",
-    "follow up quotes automatically",
-    "ai sales follow up",
+    "ai sales agent",
+    "ai lead generation small business",
+    "ai cold email follow up",
+    "ai sdr uk",
     "ai sales assistant for small business"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye, the sales agent", "say": "Hi, I&rsquo;m Skye. Winning the work is my job." },
+  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye, the sales agent", "say": "Hi, I&rsquo;m Skye. I find the customers and keep the conversation going." },
   "crumbs": [
     {
       "label": "The agents",
@@ -21,8 +21,8 @@ module.exports = {
   ],
   "crumbLabel": "Skye (Sales manager)",
   "badge": "Coming soon: Skye (Sales manager)",
-  "h1": "Win the job. <em class=\"mint\">Skye writes the quote and the follow-up.</em>",
-  "sub": "Skye is getting ready to write your quotes, follow up when a quote has gone quiet, and help you answer a customer who says the price is too high. Tell us you are interested and we will let you know when it is ready.",
+  "h1": "New customers, found for you. <em class=\"mint\">Skye finds them and follows up.</em>",
+  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It still writes your quotes too. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -36,9 +36,9 @@ module.exports = {
     }
   ],
   "heroProof": [
-    "Writes quotes and proposals",
-    "Follows up quotes that went quiet",
-    "Briefs you before a call"
+    "Finds the customers you want",
+    "Emails and follows up from your inbox",
+    "Books calls in your diary"
   ],
   "sections": [
     {
@@ -48,34 +48,34 @@ module.exports = {
       "cols": 2,
       "items": [
         {
-          "icon": "doc",
-          "title": "Writes your quotes",
-          "text": "Will write a quote or proposal from the job details you type in."
+          "icon": "target",
+          "title": "Finds the right customers",
+          "text": "Will find businesses that match the customers you describe, and show you why each one fits."
         },
         {
           "icon": "mail",
+          "title": "Writes the first email",
+          "text": "Will write a short, personal first email that sounds like you, sent from your own inbox."
+        },
+        {
+          "icon": "clock",
           "title": "Follows up for you",
-          "text": "Will write the follow-up when a quote has gone quiet. Each one waits for your yes."
+          "text": "Will send polite follow-ups a few days apart, and stop as soon as someone replies."
         },
         {
           "icon": "chat",
-          "title": "Answers \"too expensive\"",
-          "text": "Will write a reply when a customer says the price is too high."
-        },
-        {
-          "icon": "target",
-          "title": "Reaches the right customers",
-          "text": "Will write a first email or message, and a short script for a call, for the kind of customer you want."
-        },
-        {
-          "icon": "eye",
-          "title": "Briefs you before a call",
-          "text": "Will give you a short brief on a customer before you call, from their website."
+          "title": "Reads the replies",
+          "text": "Will sort the replies, answer the simple questions and tell you who is keen."
         },
         {
           "icon": "calendar",
-          "title": "Then reads your enquiries",
-          "text": "After that, it will read enquiries from your inbox and from the calls Bella answers, and book calls in your diary."
+          "title": "Books the call",
+          "text": "Will offer times and put the call in your diary when someone wants to talk."
+        },
+        {
+          "icon": "doc",
+          "title": "Writes your quotes",
+          "text": "Will write a quote or proposal from the job details, and follow up when it goes quiet."
         }
       ]
     },
@@ -90,16 +90,16 @@ module.exports = {
           "text": "You set it up yourself. Flo can read your website."
         },
         {
-          "title": "Tell Skye about the job",
-          "text": "Type in the job details, or the kind of customer you want to reach."
+          "title": "Describe the customers you want",
+          "text": "The kind of business, where they are and what you offer them."
         },
         {
-          "title": "Skye writes it",
-          "text": "A quote, a follow-up, a reply or a call brief. It waits for your yes."
+          "title": "Skye finds them and writes",
+          "text": "A list of good fits, with the first email and the follow-ups ready for your yes."
         },
         {
-          "title": "You send it",
-          "text": "Read it, change anything you like, and it goes out when you say so."
+          "title": "You talk to the keen ones",
+          "text": "Skye handles the back and forth and books the calls. You do the talking."
         }
       ]
     },
@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Skye does alone.",
-      "lede": "Skye will show you what it wants to publish or send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Skye will show you what it wants to send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -132,13 +132,13 @@ module.exports = {
       "tone": "wash",
       "kicker": "Who it is for",
       "h2": "Who Skye is for.",
-      "lede": "Skye suits a business that sends quotes. It also suits a person in a sales job.",
+      "lede": "Skye suits a business that sells to other businesses. It also suits a person in a sales job.",
       "groups": [
         {
           "title": "A good fit",
           "items": [
-            "A business that sends quotes",
-            "Anyone who puts off following up",
+            "A business that sells to other businesses",
+            "Anyone who wants more conversations without more hours",
             "A person in a sales job who wants more time with customers"
           ]
         }
@@ -183,31 +183,35 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
-          "q": "Does it send things without asking?",
-          "a": "No. Skye prepares each quote and follow-up and waits for your yes, unless you choose to let it act on its own."
+          "q": "Does it send emails without asking?",
+          "a": "No. Skye prepares each email and waits for your yes, unless you choose to let it act on its own."
+        },
+        {
+          "q": "Whose email address does it send from?",
+          "a": "Yours. Skye sends from your own inbox, so replies come straight back to you."
+        },
+        {
+          "q": "Does it follow the rules on business email?",
+          "a": "Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again."
+        },
+        {
+          "q": "Does it use LinkedIn?",
+          "a": "Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands."
         },
         {
           "q": "Does it cold call?",
-          "a": "No. Skye writes the first message and a short script. You make the call."
-        },
-        {
-          "q": "Do I need any other software?",
-          "a": "No. You tell Skye about the job. Later it can read your inbox as well."
-        },
-        {
-          "q": "How is it different from Bill?",
-          "a": "Skye wins the job. Bill sends the invoice and chases payment once the job is done."
+          "a": "No. Skye writes, follows up and books calls. You make the call."
         },
         {
           "q": "Will it win me the work?",
-          "a": "Nobody can promise a sale, and Skye does not. It writes the quotes and follow-ups so that none of them are left waiting."
+          "a": "Nobody can promise a sale, and Skye does not. It keeps new conversations starting so that you always have people to talk to."
         }
       ]
     },
     {
       "type": "cta",
       "id": "notify",
-      "h2": "Want help winning work? Ask to be told.",
+      "h2": "Want more customers to talk to? Ask to be told.",
       "text": "Leave your details and we will let you know when Skye is ready. The agents working today are ready to start now.",
       "ctas": [
         {
