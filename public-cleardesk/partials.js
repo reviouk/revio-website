@@ -437,7 +437,7 @@
   var CD_AGENTS = [
     ['/agents/assistant/', 'Bella', 'Assistant', 'bella'],
     ['/agents/marketing/', 'Poppy', 'Social media manager', 'poppy'],
-    ['/agents/email/', 'Mel', 'Email marketing manager', 'mel'],
+    ['/agents/email/', 'Ellie', 'Email marketing manager', 'ellie'],
     ['/agents/sales/', 'Skye', 'Sales manager', 'skye'],
     ['/agents/accounts/', 'Bill', 'Accounts', 'bill'],
     ['/agents/revops/', 'Rev', 'Revenue operations', 'rev'],

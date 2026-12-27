@@ -6,8 +6,8 @@
    Put the My Flo address (https://app.overtoflo.ai/my/) back when sign-up opens. */
 const START = '/book/';
 /* Every bundle holds every agent (Rob, 24 Nov 2026). They differ by use.
-   Ten since Skye, Rev, Tally and Mel were added; bundle prices were agreed for six. */
-const ALL_FACES = ['bella', 'poppy', 'mel', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'];
+   Ten since Skye, Rev, Tally and Ellie were added; bundle prices were agreed for six. */
+const ALL_FACES = ['bella', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'];
 module.exports = {
   slug: 'cleardesk/pricing',
   meetingRows: false,
@@ -45,7 +45,7 @@ module.exports = {
           { key: 'bella', name: 'Bella (Assistant)', href: '/agents/assistant/', status: 'live', text: 'Answers your missed calls and texts you a summary, with 100 minutes of calls a month. Soon it will look after your inbox and your diary too, at the same price.', price: { gbp: 49, usd: 65, eur: 57 } },
           { key: 'poppy', name: 'Poppy (Social media manager)', href: '/agents/marketing/', status: 'live', text: 'Writes a week of social posts every Monday in your voice.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'poppy_video', name: 'Poppy (Social media manager) with video', href: '/agents/marketing/', status: 'soon', text: 'Everything Poppy does, and it will make 8 short videos a month for your posts.', price: { gbp: 49, usd: 65, eur: 57 } },
-          { key: 'mel', name: 'Mel (Email marketing manager)', href: '/agents/email/', status: 'soon', text: 'Will plan your email marketing and write newsletters and sequences that sound like you.', price: { gbp: 19, usd: 25, eur: 22 } },
+          { key: 'ellie', name: 'Ellie (Email marketing manager)', href: '/agents/email/', status: 'soon', text: 'Will plan your email marketing and write newsletters and sequences that sound like you.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'skye', name: 'Skye (Sales manager)', href: '/agents/sales/', status: 'soon', text: 'Will find new customers, email and follow up from your inbox, and book calls in your diary.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'bill', name: 'Bill (Accounts)', href: '/agents/accounts/', status: 'soon', text: 'Will send an invoice when you text it, then remind the customer.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'rev', name: 'Rev (Revenue operations)', href: '/agents/revops/', status: 'soon', text: 'Will keep track of every enquiry and quote so you can see where the money is.', price: { gbp: 19, usd: 25, eur: 22 } },

@@ -183,7 +183,7 @@ module.exports = {
         {
           "href": "/agents/email/",
           "icon": "mail",
-          "title": "Mel (Email marketing manager)",
+          "title": "Ellie (Email marketing manager)",
           "text": "Will plan and write your newsletters and email sequences. Coming soon.",
           "meta": "See the agent"
         },

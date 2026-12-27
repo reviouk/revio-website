@@ -1,9 +1,9 @@
-/* Over to Flo agent page. Mel, email marketing, added 2026-12-27. Coming soon. */
+/* Over to Flo agent page. Ellie, email marketing, added 2026-12-27. Coming soon. */
 module.exports = {
   "slug": "cleardesk/agents/email",
   "meetingRows": false,
-  "title": "Mel: AI Email Marketing Agent for Small Business | Over to Flo",
-  "description": "Coming soon: Mel will plan your email marketing and write newsletters and sequences that sound like you, sent from your inbox or your email platform.",
+  "title": "Ellie: AI Email Marketing Agent for Small Business | Over to Flo",
+  "description": "Coming soon: Ellie will plan your email marketing and write newsletters and sequences that sound like you, sent from your inbox or your email platform.",
   "keywords": [
     "ai email marketing",
     "email newsletter for small business",
@@ -13,10 +13,10 @@ module.exports = {
   ],
   "art": "chat",
   "heroImage": {
-    "src": "/img/agents/mel.webp",
+    "src": "/img/agents/ellie.webp",
     "tone": "#b5651d",
-    "alt": "Mel, the email marketing manager",
-    "say": "Hi, I&rsquo;m Mel. I will keep you in touch with your subscribers."
+    "alt": "Ellie, the email marketing manager",
+    "say": "Hi, I&rsquo;m Ellie. I will keep you in touch with your subscribers."
   },
   "crumbs": [
     {
@@ -24,10 +24,10 @@ module.exports = {
       "href": "/#agents"
     }
   ],
-  "crumbLabel": "Mel (Email marketing manager)",
-  "badge": "Coming soon: Mel (Email marketing manager)",
-  "h1": "Stay top of mind. <em class=\"mint\">Mel will write the emails.</em>",
-  "sub": "Mel is getting ready to plan your email marketing and turn your ideas into newsletters and sequences that sound like you. Tell us you are interested and we will let you know when it is ready.",
+  "crumbLabel": "Ellie (Email marketing manager)",
+  "badge": "Coming soon: Ellie (Email marketing manager)",
+  "h1": "Stay top of mind. <em class=\"mint\">Ellie will write the emails.</em>",
+  "sub": "Ellie is getting ready to plan your email marketing and turn your ideas into newsletters and sequences that sound like you. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -49,7 +49,7 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "What it will do for you",
-      "h2": "What Mel will do for you.",
+      "h2": "What Ellie will do for you.",
       "cols": 3,
       "items": [
         {
@@ -99,7 +99,7 @@ module.exports = {
           "text": "Your news, offers and tips, and who has signed up to hear from you."
         },
         {
-          "title": "Mel plans and writes",
+          "title": "Ellie plans and writes",
           "text": "A plan, with each email ready for your yes."
         },
         {
@@ -111,7 +111,7 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Mel does alone.",
+      "h2": "You decide how much Ellie does alone.",
       "cols": 3,
       "lede": "Each email will wait for your yes, unless you choose otherwise. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
       "items": [
@@ -136,8 +136,8 @@ module.exports = {
       "type": "checks",
       "tone": "wash",
       "kicker": "Who it is for",
-      "h2": "Who Mel is for.",
-      "lede": "Mel suits a business or a job with people who have signed up to hear from you.",
+      "h2": "Who Ellie is for.",
+      "lede": "Ellie suits a business or a job with people who have signed up to hear from you.",
       "groups": [
         {
           "title": "A good fit",
@@ -181,7 +181,7 @@ module.exports = {
       "type": "faq",
       "tone": "wash",
       "kicker": "Straight answers",
-      "h2": "Questions about Mel.",
+      "h2": "Questions about Ellie.",
       "items": [
         {
           "q": "When will it be ready?",
@@ -193,15 +193,15 @@ module.exports = {
         },
         {
           "q": "Whose address does it send from?",
-          "a": "Yours. Mel will send from your own inbox, or through your email platform if you connect it."
+          "a": "Yours. Ellie will send from your own inbox, or through your email platform if you connect it."
         },
         {
           "q": "How is it different from Poppy?",
-          "a": "Poppy writes social media posts. Mel will look after email."
+          "a": "Poppy writes social media posts. Ellie will look after email."
         },
         {
           "q": "How is it different from Skye?",
-          "a": "Skye will write to new prospects to win customers. Mel will write to people who have already signed up to hear from you."
+          "a": "Skye will write to new prospects to win customers. Ellie will write to people who have already signed up to hear from you."
         }
       ]
     },
@@ -209,7 +209,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to stay in touch with less effort? Ask to be told.",
-      "text": "Leave your details and we will let you know when Mel is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Ellie is ready. The agents working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -222,7 +222,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Mel when you book and we will tell you when it is ready."
+      "note": "Mention Ellie when you book and we will tell you when it is ready."
     }
   ]
 };
