@@ -9,18 +9,18 @@ module.exports = {
     "social media posts for small business",
     "ai content planner uk",
     "write social posts in my voice",
-    "ai marketing for small business"
+    "ai social media for small business"
   ],
   "art": "clock",
-  "heroImage": { "src": "/img/agents/poppy.webp", "tone": "#f04e6e", "alt": "Poppy, the marketing manager", "say": "Hi, I&rsquo;m Poppy. This week&rsquo;s posts are ready." },
+  "heroImage": { "src": "/img/agents/poppy.webp", "tone": "#f04e6e", "alt": "Poppy, the social media manager", "say": "Hi, I&rsquo;m Poppy. This week&rsquo;s posts are ready." },
   "crumbs": [
     {
       "label": "The agents",
       "href": "/#agents"
     }
   ],
-  "crumbLabel": "Poppy (Marketing manager)",
-  "badge": "Poppy (Marketing manager)",
+  "crumbLabel": "Poppy (Social media manager)",
+  "badge": "Poppy (Social media manager)",
   "h1": "A week of posts every Monday. <em class=\"mint\">Poppy writes them.</em>",
   "sub": "Poppy plans a week of social posts for you and writes them in your own voice, each with an idea for a photo. Every post waits for your yes. You can change the words or say no. Then you copy it and post. Short videos, and adverts for Facebook and Instagram, are coming soon.",
   "ctas": [
@@ -83,7 +83,7 @@ module.exports = {
       "type": "cards",
       "kicker": "Coming soon",
       "h2": "Coming soon to Poppy.",
-      "lede": "Poppy is getting ready to do more of your marketing. Each of these will wait for your yes, like every post.",
+      "lede": "Poppy is getting ready to do more for your social media. Each of these will wait for your yes, like every post.",
       "cols": 3,
       "items": [
         {
@@ -181,10 +181,10 @@ module.exports = {
           "meta": "See the agent"
         },
         {
-          "href": "/agents/website/",
-          "icon": "globe",
-          "title": "Paige (Website)",
-          "text": "Builds a website of up to five pages on your own domain. Coming soon.",
+          "href": "/agents/email/",
+          "icon": "mail",
+          "title": "Mel (Email marketing manager)",
+          "text": "Will plan and write your newsletters and email sequences. Coming soon.",
           "meta": "See the agent"
         },
         {

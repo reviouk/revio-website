@@ -6,8 +6,8 @@
    Put the My Flo address (https://app.overtoflo.ai/my/) back when sign-up opens. */
 const START = '/book/';
 /* Every bundle holds every agent (Rob, 24 Nov 2026). They differ by use.
-   Nine since Skye, Rev and Tally were added; bundle prices were agreed for six. */
-const ALL_FACES = ['bella', 'poppy', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'];
+   Ten since Skye, Rev, Tally and Mel were added; bundle prices were agreed for six. */
+const ALL_FACES = ['bella', 'poppy', 'mel', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'];
 module.exports = {
   slug: 'cleardesk/pricing',
   meetingRows: false,
@@ -43,8 +43,9 @@ module.exports = {
         ],
         agents: [
           { key: 'bella', name: 'Bella (Assistant)', href: '/agents/assistant/', status: 'live', text: 'Answers your missed calls and texts you a summary, with 100 minutes of calls a month. Soon it will look after your inbox and your diary too, at the same price.', price: { gbp: 49, usd: 65, eur: 57 } },
-          { key: 'poppy', name: 'Poppy (Marketing manager)', href: '/agents/marketing/', status: 'live', text: 'Writes a week of social posts every Monday in your voice.', price: { gbp: 19, usd: 25, eur: 22 } },
-          { key: 'poppy_video', name: 'Poppy (Marketing manager) with video', href: '/agents/marketing/', status: 'soon', text: 'Everything Poppy does, and it will make 8 short videos a month for your posts.', price: { gbp: 49, usd: 65, eur: 57 } },
+          { key: 'poppy', name: 'Poppy (Social media manager)', href: '/agents/marketing/', status: 'live', text: 'Writes a week of social posts every Monday in your voice.', price: { gbp: 19, usd: 25, eur: 22 } },
+          { key: 'poppy_video', name: 'Poppy (Social media manager) with video', href: '/agents/marketing/', status: 'soon', text: 'Everything Poppy does, and it will make 8 short videos a month for your posts.', price: { gbp: 49, usd: 65, eur: 57 } },
+          { key: 'mel', name: 'Mel (Email marketing manager)', href: '/agents/email/', status: 'soon', text: 'Will plan your email marketing and write newsletters and sequences that sound like you.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'skye', name: 'Skye (Sales manager)', href: '/agents/sales/', status: 'soon', text: 'Will find new customers, email and follow up from your inbox, and book calls in your diary.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'bill', name: 'Bill (Accounts)', href: '/agents/accounts/', status: 'soon', text: 'Will send an invoice when you text it, then remind the customer.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'rev', name: 'Rev (Revenue operations)', href: '/agents/revops/', status: 'soon', text: 'Will keep track of every enquiry and quote so you can see where the money is.', price: { gbp: 19, usd: 25, eur: 22 } },
@@ -54,7 +55,7 @@ module.exports = {
           { key: 'lex', name: 'Lex (Legal)', href: '/agents/legal/', status: 'soon', text: 'Will draft simple agreements and explain contracts in plain English.', price: { gbp: 15, usd: 19, eur: 18 } },
         ],
         bundlesTitle: 'Bundles: the whole team in every one',
-        bundlesText: 'Every bundle includes all nine agents. They differ by how much you use: the minutes of calls Bella answers and the texts your agents send to your customers. Each bundle opens when all of its agents are working. Flo, the brain behind the team, is built in to every bundle.',
+        bundlesText: 'Every bundle includes all ten agents. They differ by how much you use: the minutes of calls Bella answers and the texts your agents send to your customers. Each bundle opens when all of its agents are working. Flo, the brain behind the team, is built in to every bundle.',
         includedTitle: 'Included with every agent',
         included: [
           { icon: 'spark', title: 'Flo, the brain, built in', text: 'It comes with every employee and every bundle.' },
@@ -67,9 +68,9 @@ module.exports = {
         singleTitle: 'Or take one agent on its own.',
         singleText: 'Two agents are working today. The others are coming soon, and each row says which is which.',
         bundles: [
-          { key: 'solo', name: 'Solo', faces: ALL_FACES, text: 'The whole team, for lighter use.', includes: ['All nine agents', '100 minutes of calls a month', '50 texts to your customers a month'], note: 'Opens when its agents are working.', price: { gbp: 59, usd: 79, eur: 69 } },
-          { key: 'team', name: 'Team', featured: true, faces: ALL_FACES, text: 'The whole team, with more calls and texts.', includes: ['All nine agents', '200 minutes of calls a month', '150 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its agents are working.', price: { gbp: 89, usd: 119, eur: 105 } },
-          { key: 'business', name: 'Business', faces: ALL_FACES, text: 'The whole team, for a busy business.', includes: ['All nine agents', '300 minutes of calls a month', '400 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its agents are working.', price: { gbp: 119, usd: 155, eur: 139 } },
+          { key: 'solo', name: 'Solo', faces: ALL_FACES, text: 'The whole team, for lighter use.', includes: ['All ten agents', '100 minutes of calls a month', '50 texts to your customers a month'], note: 'Opens when its agents are working.', price: { gbp: 59, usd: 79, eur: 69 } },
+          { key: 'team', name: 'Team', featured: true, faces: ALL_FACES, text: 'The whole team, with more calls and texts.', includes: ['All ten agents', '200 minutes of calls a month', '150 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its agents are working.', price: { gbp: 89, usd: 119, eur: 105 } },
+          { key: 'business', name: 'Business', faces: ALL_FACES, text: 'The whole team, for a busy business.', includes: ['All ten agents', '300 minutes of calls a month', '400 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its agents are working.', price: { gbp: 119, usd: 155, eur: 139 } },
         ],
         extraLabel: 'Extra phone minutes',
         extraPer: 'for each extra 100 minutes',
@@ -117,7 +118,7 @@ module.exports = {
         { q: 'How do the three ways to pay work?', a: 'Monthly is the listed price, paid each month. Every three months is one payment that is 10% less than three monthly payments. Yearly is one payment for ten months, and you use all twelve. Use the switch at the top of the prices to see every amount.' },
         { q: 'What happens at renewal?', a: 'A renewal costs the same as your first payment, whichever way you pay.' },
         { q: 'What are the phone minutes?', a: 'They are the minutes of calls that Bella answers for you each month. Bella includes 100 minutes a month. If you need more, you can add extra minutes in blocks of 100. The price for each block is shown under the bundles.' },
-        { q: 'What is the difference between the bundles?', a: 'Every bundle includes all nine agents. They differ by use: the minutes of calls Bella answers each month, and the texts your agents send to your customers, such as an invoice reminder from Bill. Poppy&rsquo;s videos can be added to Team and Business.' },
+        { q: 'What is the difference between the bundles?', a: 'Every bundle includes all ten agents. They differ by use: the minutes of calls Bella answers each month, and the texts your agents send to your customers, such as an invoice reminder from Bill. Poppy&rsquo;s videos can be added to Team and Business.' },
         { q: 'Can I change my agents later?', a: 'Yes. You can add an agent or remove one whenever you like. Agents marked "Coming soon" open when they are working, and the bundles open when all of their agents are working.' },
         { q: 'Can I cancel?', a: 'Yes. You can cancel any time.' },
       ],

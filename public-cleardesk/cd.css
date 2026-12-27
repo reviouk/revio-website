@@ -166,7 +166,7 @@
 .pr-bundle { text-align: left; }
 .pr-b-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .pr-bundle .pr-b-top .pr-badge { margin: 0; align-self: center; }
-.pr-faces { display: flex; margin: 14px 0 2px; padding-left: 8px; }
+.pr-faces { display: flex; flex-wrap: wrap; row-gap: 4px; margin: 14px 0 2px; padding-left: 8px; }
 .pr-faces .cd-face { width: 40px; height: 40px; margin-left: -8px; border: 2px solid var(--panel); }
 .pr-center { text-align: center; margin-top: 16px; }
 .pr-inc { max-width: 1100px; margin: 26px auto 0; padding: 18px 22px 22px; border-radius: 20px; background: var(--panel); border: 1px solid var(--card-hover-border); box-shadow: 0 8px 24px rgba(20,16,60,.06); }

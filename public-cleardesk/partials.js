@@ -436,7 +436,8 @@
   function cdFace(a) { return '<img class="cd-face" src="/img/agents/' + a[3] + '-s.webp" alt="" width="36" height="36" loading="lazy" decoding="async">'; }
   var CD_AGENTS = [
     ['/agents/assistant/', 'Bella', 'Assistant', 'bella'],
-    ['/agents/marketing/', 'Poppy', 'Marketing manager', 'poppy'],
+    ['/agents/marketing/', 'Poppy', 'Social media manager', 'poppy'],
+    ['/agents/email/', 'Mel', 'Email marketing manager', 'mel'],
     ['/agents/sales/', 'Skye', 'Sales manager', 'skye'],
     ['/agents/accounts/', 'Bill', 'Accounts', 'bill'],
     ['/agents/revops/', 'Rev', 'Revenue operations', 'rev'],
