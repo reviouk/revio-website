@@ -21,7 +21,7 @@ module.exports = {
   },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -36,7 +36,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -152,28 +152,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
           "text": "Will write newsletters and sequences that sound like you. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/marketing/",
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -213,7 +213,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want less time in your inbox? Ask to be told.",
-      "text": "Leave your details and we will let you know when Iris is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Iris is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -221,7 +221,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

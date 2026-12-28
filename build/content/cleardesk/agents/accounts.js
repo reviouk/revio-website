@@ -12,10 +12,10 @@ module.exports = {
     "monthly business summary"
   ],
   "art": "calc",
-  "heroImage": { "src": "/img/agents/bill.webp", "tone": "#1fa971", "alt": "Bill, the accounts agent", "say": "Hi, I&rsquo;m Bill. Accounts is my job." },
+  "heroImage": { "src": "/img/agents/bill.webp", "tone": "#1fa971", "alt": "Bill (Accounts), your AI employee", "say": "Hi, I&rsquo;m Bill. Accounts is my job." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -30,7 +30,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -136,28 +136,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/sales/",
           "icon": "handshake",
           "title": "Skye (Sales rep)",
           "text": "Finds new customers, follows up and books calls. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/revops/",
           "icon": "chart",
           "title": "Rev (Revenue operations)",
           "text": "Shows where your money is and what is likely next. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -197,7 +197,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want invoices that chase themselves? Ask to be told.",
-      "text": "Leave your details and we will let you know when Bill is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Bill is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -205,7 +205,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

@@ -12,10 +12,10 @@ module.exports = {
     "which pages lead to enquiries"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/tally.webp", "tone": "#3a86d9", "alt": "Tally, the data agent", "say": "Hi, I&rsquo;m Tally. Knowing your visitors is my job." },
+  "heroImage": { "src": "/img/agents/tally.webp", "tone": "#3a86d9", "alt": "Tally (Data analyst), your AI employee", "say": "Hi, I&rsquo;m Tally. Knowing your visitors is my job." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -30,7 +30,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -147,28 +147,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
           "text": "Checks your website each week and helps people find you. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
           "text": "Builds a website of up to five pages on your own domain. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/marketing/",
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -204,7 +204,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to know your visitors? Ask to be told.",
-      "text": "Leave your details and we will let you know when Tally is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Tally is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -212,7 +212,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

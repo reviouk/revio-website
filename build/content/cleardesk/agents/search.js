@@ -12,10 +12,10 @@ module.exports = {
     "ask customers for reviews"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/finn.webp", "tone": "#ff8a3d", "alt": "Finn, the SEO agent", "say": "Hi, I&rsquo;m Finn. Getting you found is my job." },
+  "heroImage": { "src": "/img/agents/finn.webp", "tone": "#ff8a3d", "alt": "Finn (SEO specialist), your AI employee", "say": "Hi, I&rsquo;m Finn. Getting you found is my job." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -30,7 +30,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -161,28 +161,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
           "text": "Builds a website of up to five pages on your own domain. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/data/",
           "icon": "data",
           "title": "Tally (Data analyst)",
           "text": "Tells you what visitors do on your website. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/marketing/",
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -234,7 +234,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to be found locally? Ask to be told.",
-      "text": "Leave your details and we will let you know when Finn is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Finn is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -242,7 +242,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

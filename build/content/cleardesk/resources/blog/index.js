@@ -120,10 +120,10 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of agents for small businesses. Each one asks before it acts.",
+      "text": "Over to Flo is a team of employees for small businesses. Each one asks before it acts.",
       "ctas": [
         {
-          "label": "Meet the agents",
+          "label": "Meet the employees",
           "href": "/#agents",
           "style": "mint"
         },

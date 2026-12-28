@@ -12,10 +12,10 @@ module.exports = {
     "small business website own domain"
   ],
   "art": "network",
-  "heroImage": { "src": "/img/agents/paige.webp", "tone": "#2fb5b8", "alt": "Paige, the website agent", "say": "Hi, I&rsquo;m Paige. Websites are my job." },
+  "heroImage": { "src": "/img/agents/paige.webp", "tone": "#2fb5b8", "alt": "Paige (Website), your AI employee", "say": "Hi, I&rsquo;m Paige. Websites are my job." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -30,7 +30,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -136,28 +136,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
           "text": "Checks your website each week and helps people find you. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/data/",
           "icon": "data",
           "title": "Tally (Data analyst)",
           "text": "Tells you what visitors do on your website. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -197,7 +197,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Need a website? Ask to be told.",
-      "text": "Leave your details and we will let you know when Paige is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Paige is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -205,7 +205,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

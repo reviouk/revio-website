@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources/help/tell-flo-about-your-business",
   "meetingRows": false,
   "title": "Tell Flo About Your Business: Setup Guide | Over to Flo",
-  "description": "What Flo asks about your business, how it can read your website for you, and how to save your answers so every agent knows how you work. Step by step.",
+  "description": "What Flo asks about your business, how it can read your website for you, and how to save your answers so every employee knows how you work. Step by step.",
   "keywords": [
     "tell flo about your business",
     "over to flo business details",
@@ -14,7 +14,7 @@ module.exports = {
   "crumbLabel": "About your business",
   "badge": "Help guide",
   "h1": "Tell Flo about your business. <em class=\"mint\">Once.</em>",
-  "sub": "Every agent works from what you tell Flo. Give the details once and change them whenever you like.",
+  "sub": "Every employee works from what you tell Flo. Give the details once and change them whenever you like.",
   "ctas": [
     {
       "label": "Open My Flo",
@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "Poppy writes your posts from these answers, and the other agents will use them too. Flo can read your website to fill in most of it. Only the account owner can change these answers."
+        "Poppy writes your posts from these answers, and the other employees will use them too. Flo can read your website to fill in most of it. Only the account owner can change these answers."
       ]
     },
     {
@@ -60,7 +60,7 @@ module.exports = {
         },
         {
           "title": "Choose Save",
-          "text": "You will see \"Saved. Your agents know this now.\" If something is still missing, Flo names the answer it needs."
+          "text": "You will see \"Saved. Your employees know this now.\" If something is still missing, Flo names the answer it needs."
         }
       ]
     },
@@ -101,8 +101,8 @@ module.exports = {
         {
           "href": "/resources/help/switch-on-an-agent/",
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
-          "text": "Switch on your first agent.",
+          "title": "Switching on an employee and paying",
+          "text": "Switch on your first employee.",
           "meta": "Read the guide"
         },
         {

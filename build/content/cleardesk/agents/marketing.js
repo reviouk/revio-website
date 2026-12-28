@@ -15,7 +15,7 @@ module.exports = {
   "heroImage": { "src": "/img/agents/poppy.webp", "tone": "#f04e6e", "alt": "Poppy, the social media manager", "say": "Hi, I&rsquo;m Poppy. This week&rsquo;s posts are ready." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -171,28 +171,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
           "text": "Checks your website each week and helps people find you. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
           "text": "Will plan and write your newsletters and email sequences. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },

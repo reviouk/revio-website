@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "My Flo is where you see your agents, say yes to their work and change your settings. There is no password to remember. Each time you sign in, we send you a code."
+        "My Flo is where you see your employees, say yes to their work and change your settings. There is no password to remember. Each time you sign in, we send you a code."
       ]
     },
     {
@@ -64,7 +64,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Your first screen starts with <strong>Hello</strong> and your name, with your business name under it.</li><li>Below that you will find <strong>Waiting for your yes</strong>, <strong>Ready to post</strong>, <strong>Your agents</strong>, <strong>More agents</strong>, <strong>About you</strong> and <strong>Recent changes</strong>. A section appears when it has something to show.</li><li>If you have not yet told Flo about your business, <strong>Tell Flo about you</strong> sits near the top. The guide on telling Flo about your business covers it.</li><li>Need a new code? Choose <strong>Send a new code</strong>. It switches on again after a short wait. <strong>Use a different number</strong> takes you back one step.</li><li>A round <strong>Help</strong> button appears once you are signed in. Use <strong>Sign out</strong> at the bottom of the page when you are finished.</li></ul>"
+      "html": "<ul><li>Your first screen starts with <strong>Hello</strong> and your name, with your business name under it.</li><li>Below that you will find <strong>Waiting for your yes</strong>, <strong>Ready to post</strong>, <strong>Your employees</strong>, <strong>More employees</strong>, <strong>About you</strong> and <strong>Recent changes</strong>. A section appears when it has something to show.</li><li>If you have not yet told Flo about your business, <strong>Tell Flo about you</strong> sits near the top. The guide on telling Flo about your business covers it.</li><li>Need a new code? Choose <strong>Send a new code</strong>. It switches on again after a short wait. <strong>Use a different number</strong> takes you back one step.</li><li>A round <strong>Help</strong> button appears once you are signed in. Use <strong>Sign out</strong> at the bottom of the page when you are finished.</li></ul>"
     },
     {
       "type": "faq",
@@ -91,14 +91,14 @@ module.exports = {
           "href": "/resources/help/tell-flo-about-your-business/",
           "icon": "doc",
           "title": "Telling Flo about your business",
-          "text": "Give Flo the details every agent works from.",
+          "text": "Give Flo the details every employee works from.",
           "meta": "Read the guide"
         },
         {
           "href": "/resources/help/switch-on-an-agent/",
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
-          "text": "Pick an agent and pay by card.",
+          "title": "Switching on an employee and paying",
+          "text": "Pick an employee and pay by card.",
           "meta": "Read the guide"
         },
         {

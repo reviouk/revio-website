@@ -22,7 +22,7 @@ module.exports = {
   },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -154,28 +154,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/marketing/",
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
           "text": "Texts the invoice and sends polite reminders. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/personal-assistant/",
           "icon": "mail",
           "title": "Iris (Personal assistant)",
           "text": "Will sort your inbox, draft replies and keep your diary. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },

@@ -114,7 +114,7 @@ module.exports = {
           "icon": "calendar",
           "title": "Meet Poppy",
           "text": "What Poppy does for you each week.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },

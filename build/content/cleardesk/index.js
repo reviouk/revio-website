@@ -8,7 +8,7 @@ module.exports = {
   keywords: ['ai employees for business', 'ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
-  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI agents', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
+  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
   heroCarousel: [ // Flo, then every agent in the menu's order, one at a time (Rob, 28 Dec 2026)
     { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', say: 'Hi, I&rsquo;m Flo. Hand it over to me.', tone: '#7c5cff' },
     { face: 'bella', name: 'Bella', role: 'Receptionist', say: 'I answer your calls and text you a summary.', href: '/agents/receptionist/', tone: '#6cc24a' },
@@ -26,12 +26,12 @@ module.exports = {
 
   badge: 'Over to Flo by LeadSignal',
   h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
-  sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the agents you need, set them up in minutes and stay in charge from your phone.',
+  sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the employees you need, set them up in minutes and stay in charge from your phone.',
   ctas: [
     { label: 'Get started', href: '/book/', style: 'mint' },
-    { label: 'Meet the agents', href: '#agents', style: 'ghost' },
+    { label: 'Meet the employees', href: '#agents', style: 'ghost' },
   ],
-  heroProof: ['Set up by you, in minutes', 'Every agent asks before it acts, until you say otherwise', 'Cancel any time'],
+  heroProof: ['Set up by you, in minutes', 'Every employee asks before it acts, until you say otherwise', 'Cancel any time'],
   sections: [
     {
       /* The animated picture: eleven employees round Flo, the built-in brain in the middle. */
@@ -67,8 +67,8 @@ module.exports = {
     },
     {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
-      type: 'showcase', id: 'agents', h2: 'Tell your AI agents what you need.',
-      lede: 'Bella and Poppy are working today. The other agents are coming soon.',
+      type: 'showcase', id: 'agents', h2: 'Tell your AI employees what you need.',
+      lede: 'Bella and Poppy are working today. The other employees are coming soon.',
       items: [
         { face: 'bella', name: 'Bella', href: '/agents/receptionist/', size: 'wide',
           say: 'Bella, answer my calls while I&rsquo;m out on a job.',
@@ -124,19 +124,19 @@ module.exports = {
     {
       type: 'steps', tone: 'wash', kicker: 'How it works', h2: 'Four steps, all done by you.',
       items: [
-        { title: 'Tell Flo about you', text: 'Tell Flo about yourself once. It can read your website to save you typing. Every agent uses what it learns.' },
-        { title: 'Pick your agents', text: 'Choose the agents you want, one at a time. Add another whenever you like.' },
-        { title: 'Decide how much each does alone', text: 'Every agent has a setting called "How much it does alone". You choose it agent by agent.' },
-        { title: 'Say yes from your phone', text: 'When an agent needs your yes, it waits for you on your phone. One tap and it carries on.' },
+        { title: 'Tell Flo about you', text: 'Tell Flo about yourself once. It can read your website to save you typing. Every employee uses what it learns.' },
+        { title: 'Pick your employees', text: 'Choose the employees you want, one at a time. Add another whenever you like.' },
+        { title: 'Decide how much each does alone', text: 'Every employee has a setting called "How much it does alone". You choose it employee by employee.' },
+        { title: 'Say yes from your phone', text: 'When an employee needs your yes, it waits for you on your phone. One tap and it carries on.' },
       ],
     },
     {
-      type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each agent does alone.', cols: 3,
-      lede: 'Each agent has the same setting, with three choices. Change it whenever you like.',
+      type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each employee does alone.', cols: 3,
+      lede: 'Each employee has the same setting, with three choices. Change it whenever you like.',
       items: [
-        { icon: 'tick', title: 'Asks me first', text: 'The agent does the work, then waits for your yes before anything goes out.' },
-        { icon: 'target', title: 'Acts within my limits', text: 'The agent gets on with the jobs you have allowed. Anything outside your limits comes to you.' },
-        { icon: 'rocket', title: 'Acts on its own', text: 'The agent handles the job from start to finish and tells you what it did.' },
+        { icon: 'tick', title: 'Asks me first', text: 'The employee does the work, then waits for your yes before anything goes out.' },
+        { icon: 'target', title: 'Acts within my limits', text: 'The employee gets on with the jobs you have allowed. Anything outside your limits comes to you.' },
+        { icon: 'rocket', title: 'Acts on its own', text: 'The employee handles the job from start to finish and tells you what it did.' },
       ],
     },
     {
@@ -144,18 +144,18 @@ module.exports = {
       kicker: 'Waiting for your yes',
       h2: 'Anything that needs you waits in one place.',
       body: [
-        'When an agent has something that needs your yes, it appears under "Waiting for your yes" on your phone. A post from Poppy is one example.',
-        'Read it, say yes, or ask for a change. If you would rather an agent did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.',
+        'When an employee has something that needs your yes, it appears under "Waiting for your yes" on your phone. A post from Poppy is one example.',
+        'Read it, say yes, or ask for a change. If you would rather an employee did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.',
       ],
       bullets: ['One list, on your phone', 'Say yes, or ask for a change', 'A help chat, and a real person if you need one'],
       image: { src: '/img/agents/poppy.webp', tone: '#f04e6e', alt: 'Poppy, the social media manager', say: 'This week&rsquo;s posts are ready. Shall I go ahead?' },
     },
     {
-      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI agents for your business, your job or your home.', cols: 3,
+      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI employees for your business, your job or your home.', cols: 3,
       items: [
-        { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
-        { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Lex (Legal)'] },
-        { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two agents suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
+        { icon: 'brief', title: 'For your business', text: 'All eleven employees suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
+        { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These employees suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Lex (Legal)'] },
+        { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two employees suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
       ],
     },
     {
@@ -172,20 +172,20 @@ module.exports = {
         text: 'Monday again, and the diary is open. What would you like sorted at home this month?',
         buttons: ['Approve', 'Ask for a change'],
         team: ['bella', 'iris', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'],
-        teamAlt: 'The eleven agents in the team',
+        teamAlt: 'The eleven employees in the team',
       },
     },
     {
       type: 'faq', kicker: 'Straight answers', h2: 'Questions people ask before they start.',
       items: [
-        { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI agents. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the agents you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
-        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an agent. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
-        { q: 'Which agents work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally and Lex are coming soon.' },
+        { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
+        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
+        { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally and Lex are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
-        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an agent to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
-        { q: 'Will an agent ever act without asking me?', a: 'Only if you choose that. Every agent has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },
+        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
+        { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
-        { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the agents you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
+        { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],
     },
   ],

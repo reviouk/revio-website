@@ -84,7 +84,7 @@ module.exports = {
       "kicker": "Where Over to Flo fits",
       "h2": "A little help with the weekly habit.",
       "body": [
-        "If writing the week is the part you put off, <a href=\"/agents/marketing/\">Poppy</a> is the Over to Flo agent for it. Every Monday it writes a week of posts in your voice, each with an idea for a photo. Each post waits for your yes, and you can change the words or say no."
+        "If writing the week is the part you put off, <a href=\"/agents/marketing/\">Poppy</a> is the Over to Flo employee for it. Every Monday it writes a week of posts in your voice, each with an idea for a photo. Each post waits for your yes, and you can change the words or say no."
       ]
     },
     {
@@ -118,10 +118,10 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of agents for small businesses. Each one asks before it acts.",
+      "text": "Over to Flo is a team of employees for small businesses. Each one asks before it acts.",
       "ctas": [
         {
-          "label": "Meet the agents",
+          "label": "Meet the employees",
           "href": "/#agents",
           "style": "mint"
         },

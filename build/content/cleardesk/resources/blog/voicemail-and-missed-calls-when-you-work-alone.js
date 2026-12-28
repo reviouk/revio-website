@@ -90,7 +90,7 @@ module.exports = {
       "kicker": "Where Over to Flo fits",
       "h2": "When you cannot pick up.",
       "body": [
-        "<a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is the Over to Flo agent for missed calls. It answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
+        "<a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is the Over to Flo employee for missed calls. It answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
       ]
     },
     {
@@ -117,17 +117,17 @@ module.exports = {
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of agents for small businesses. Each one asks before it acts.",
+      "text": "Over to Flo is a team of employees for small businesses. Each one asks before it acts.",
       "ctas": [
         {
-          "label": "Meet the agents",
+          "label": "Meet the employees",
           "href": "/#agents",
           "style": "mint"
         },

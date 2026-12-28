@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources/help",
   "meetingRows": false,
   "title": "My Flo Help Guides: Step by Step | Over to Flo",
-  "description": "Short step by step guides to My Flo: signing in, telling Flo about your business, switching on an agent, Poppy's posts, pausing and the help chat.",
+  "description": "Short step by step guides to My Flo: signing in, telling Flo about your business, switching on an employee, Poppy's posts, pausing and the help chat.",
   "keywords": [
     "my flo help",
     "over to flo help guides",
@@ -52,14 +52,14 @@ module.exports = {
         {
           "icon": "doc",
           "title": "Telling Flo about your business",
-          "text": "Give Flo the details every agent works from.",
+          "text": "Give Flo the details every employee works from.",
           "href": "/resources/help/tell-flo-about-your-business/",
           "meta": "Read the guide"
         },
         {
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
-          "text": "Choose an agent, choose how to pay and pay by card.",
+          "title": "Switching on an employee and paying",
+          "text": "Choose an employee, choose how to pay and pay by card.",
           "href": "/resources/help/switch-on-an-agent/",
           "meta": "Read the guide"
         }
@@ -96,8 +96,8 @@ module.exports = {
       "items": [
         {
           "icon": "clock",
-          "title": "Pausing, stopping or cancelling an agent",
-          "text": "Pause an agent, switch it off, or change your mind.",
+          "title": "Pausing, stopping or cancelling an employee",
+          "text": "Pause an employee, switch it off, or change your mind.",
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "meta": "Read the guide"
         },

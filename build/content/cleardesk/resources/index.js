@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources",
   "meetingRows": false,
   "title": "Resources: Help Guides and Blog | Over to Flo",
-  "description": "Help guides for My Flo and practical posts for small businesses. Learn to switch on an agent, approve Poppy's posts, and handle everyday jobs.",
+  "description": "Help guides for My Flo and practical posts for small businesses. Learn to switch on an employee, approve Poppy's posts, and handle everyday jobs.",
   "keywords": [
     "over to flo resources",
     "my flo help guides",
@@ -52,14 +52,14 @@ module.exports = {
         {
           "icon": "doc",
           "title": "Telling Flo about your business",
-          "text": "Give Flo the details every agent works from.",
+          "text": "Give Flo the details every employee works from.",
           "href": "/resources/help/tell-flo-about-your-business/",
           "meta": "Read the guide"
         },
         {
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
-          "text": "Choose an agent and pay by card.",
+          "title": "Switching on an employee and paying",
+          "text": "Choose an employee and pay by card.",
           "href": "/resources/help/switch-on-an-agent/",
           "meta": "Read the guide"
         },
@@ -79,8 +79,8 @@ module.exports = {
         },
         {
           "icon": "clock",
-          "title": "Pausing, stopping or cancelling an agent",
-          "text": "Pause an agent or switch it off.",
+          "title": "Pausing, stopping or cancelling an employee",
+          "text": "Pause an employee or switch it off.",
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "meta": "Read the guide"
         },

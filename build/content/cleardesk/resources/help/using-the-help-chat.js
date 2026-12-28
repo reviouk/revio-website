@@ -97,15 +97,15 @@ module.exports = {
         {
           "href": "/resources/help/switch-on-an-agent/",
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
-          "text": "Switch on an agent and pay by card.",
+          "title": "Switching on an employee and paying",
+          "text": "Switch on an employee and pay by card.",
           "meta": "Read the guide"
         },
         {
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "icon": "clock",
-          "title": "Pausing, stopping or cancelling an agent",
-          "text": "Pause or switch off an agent.",
+          "title": "Pausing, stopping or cancelling an employee",
+          "text": "Pause or switch off an employee.",
           "meta": "Read the guide"
         }
       ]

@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/sales",
   "meetingRows": false,
-  "title": "Skye: AI Sales Agent That Finds and Follows Up Leads | Over to Flo",
+  "title": "Skye: AI Sales Rep That Finds and Follows Up Leads | Over to Flo",
   "description": "Coming soon: Skye finds the customers you want, writes the first email and the follow-ups from your own inbox, reads the replies and books calls in your diary.",
   "keywords": [
     "ai sales agent",
@@ -13,10 +13,10 @@ module.exports = {
     "ai sales rep for small business"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye, the sales agent", "say": "Hi, I&rsquo;m Skye. I find the customers and keep the conversation going." },
+  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye (Sales rep), your AI employee", "say": "Hi, I&rsquo;m Skye. I find the customers and keep the conversation going." },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -31,7 +31,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -148,28 +148,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/revops/",
           "icon": "chart",
           "title": "Rev (Revenue operations)",
           "text": "Shows where your money is and what is likely next. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
           "text": "Texts the invoice and sends polite reminders. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -213,7 +213,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want more customers to talk to? Ask to be told.",
-      "text": "Leave your details and we will let you know when Skye is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Skye is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -221,7 +221,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

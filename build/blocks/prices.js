@@ -64,7 +64,7 @@ module.exports = function prices(s, SITE, u) {
   <h2 class="pr-sr">${rich(d.bundlesTitle)}</h2>
   <div class="price-grid pr-packs">${bundles}</div>
   <p class="pr-sub pr-center reveal">${rich(d.bundlesText)}</p>
-  ${included ? `<div class="pr-inc reveal"><h3>${rich(d.includedTitle || 'Included with every agent')}</h3><ul>${included}</ul></div>` : ''}
+  ${included ? `<div class="pr-inc reveal"><h3>${rich(d.includedTitle || 'Included with every employee')}</h3><ul>${included}</ul></div>` : ''}
   <div class="pr-single reveal"><h2>${rich(d.singleTitle)}</h2><p class="lede mt-md">${rich(d.singleText)}</p></div>
   <ul class="pr-list mt-md">${rows}</ul>
   <p class="pr-extra reveal">${rich(d.extraLabel)}: <b data-extra>${cur.sym}${fmt(d.extra[cur.id])}</b> ${rich(d.extraPer)}</p>

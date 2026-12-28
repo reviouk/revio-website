@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/email",
   "meetingRows": false,
-  "title": "Ellie: AI Email Marketing Agent for Small Business | Over to Flo",
+  "title": "Ellie: AI Email Marketing Manager for Small Business | Over to Flo",
   "description": "Coming soon: Ellie will plan your email marketing and write newsletters and sequences that sound like you, sent from your inbox or your email platform.",
   "keywords": [
     "ai email marketing",
@@ -20,7 +20,7 @@ module.exports = {
   },
   "crumbs": [
     {
-      "label": "The agents",
+      "label": "The employees",
       "href": "/#agents"
     }
   ],
@@ -35,7 +35,7 @@ module.exports = {
       "style": "mint"
     },
     {
-      "label": "Meet the agents working now",
+      "label": "Meet the employees working now",
       "href": "/#agents",
       "style": "ghost"
     }
@@ -152,28 +152,28 @@ module.exports = {
     {
       "type": "related",
       "kicker": "Works with the rest of the team",
-      "h2": "Every agent uses what Flo knows about you.",
+      "h2": "Every employee uses what Flo knows about you.",
       "items": [
         {
           "href": "/agents/marketing/",
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/sales/",
           "icon": "handshake",
           "title": "Skye (Sales rep)",
           "text": "Will find new customers and follow up. Coming soon.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         },
         {
           "href": "/agents/receptionist/",
           "icon": "phone",
           "title": "Bella (Receptionist)",
           "text": "Answers calls you cannot take and texts you a summary.",
-          "meta": "See the agent"
+          "meta": "See the employee"
         }
       ]
     },
@@ -209,7 +209,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to stay in touch with less effort? Ask to be told.",
-      "text": "Leave your details and we will let you know when Ellie is ready. The agents working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Ellie is ready. The employees working today are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
@@ -217,7 +217,7 @@ module.exports = {
           "style": "mint"
         },
         {
-          "label": "Meet the agents working now",
+          "label": "Meet the employees working now",
           "href": "/#agents",
           "style": "ghost"
         }

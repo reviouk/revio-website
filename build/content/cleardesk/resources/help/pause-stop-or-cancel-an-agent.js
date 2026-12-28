@@ -2,8 +2,8 @@
 module.exports = {
   "slug": "cleardesk/resources/help/pause-stop-or-cancel-an-agent",
   "meetingRows": false,
-  "title": "Pause, Stop or Cancel an Agent in My Flo | Over to Flo Help",
-  "description": "How to pause an agent, switch it off, and change your mind before it ends. Includes what you pay while an agent is paused. Step by step in My Flo.",
+  "title": "Pause, Stop or Cancel an Employee in My Flo | Over to Flo Help",
+  "description": "How to pause an employee, switch it off, and change your mind before it ends. Includes what you pay while an employee is paused. Step by step in My Flo.",
   "keywords": [
     "pause ai agent",
     "cancel ai agent subscription",
@@ -13,8 +13,8 @@ module.exports = {
   "art": "clock",
   "crumbLabel": "Pause, stop or cancel",
   "badge": "Help guide",
-  "h1": "Pause or switch off an agent. <em class=\"mint\">Any time.</em>",
-  "sub": "You can pause an agent for a while, or switch it off. You do both from Your agents.",
+  "h1": "Pause or switch off an employee. <em class=\"mint\">Any time.</em>",
+  "sub": "You can pause an employee for a while, or switch it off. You do both from Your employees.",
   "ctas": [
     {
       "label": "Open My Flo",
@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "Only the account owner can pause or switch off an agent. Pausing keeps the agent and its payment. Switching off cancels it at the end of what you have paid for."
+        "Only the account owner can pause or switch off an employee. Pausing keeps the employee and its payment. Switching off cancels it at the end of what you have paid for."
       ]
     },
     {
@@ -43,8 +43,8 @@ module.exports = {
       "narrow": true,
       "items": [
         {
-          "title": "Find the agent",
-          "text": "On My Flo, open <strong>Your agents</strong>. Each agent shows a small label, <strong>On</strong> or <strong>Paused</strong>."
+          "title": "Find the employee",
+          "text": "On My Flo, open <strong>Your employees</strong>. Each employee shows a small label, <strong>On</strong> or <strong>Paused</strong>."
         },
         {
           "title": "To pause, choose Pause",
@@ -52,11 +52,11 @@ module.exports = {
         },
         {
           "title": "To cancel, choose Switch off",
-          "text": "My Flo asks you to confirm. It tells you the date the agent keeps working until, then stops, and that you will not be charged again. Choose <strong>Yes, switch off</strong>, or <strong>No, keep it on</strong>."
+          "text": "My Flo asks you to confirm. It tells you the date the employee keeps working until, then stops, and that you will not be charged again. Choose <strong>Yes, switch off</strong>, or <strong>No, keep it on</strong>."
         },
         {
           "title": "Changed your mind?",
-          "text": "After switching off, the agent shows <strong>Ends on</strong> and the date. Before then, choose <strong>Keep Poppy</strong> (or the agent's name) and it carries on."
+          "text": "After switching off, the employee shows <strong>Ends on</strong> and the date. Before then, choose <strong>Keep Poppy</strong> (or the employee's name) and it carries on."
         }
       ]
     },
@@ -64,7 +64,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>A paused agent is still paid for. My Flo says so: \"Paused. You are still paying for it until you switch it off.\"</li><li>A switched off agent keeps working until the end of the period you paid for.</li><li>The setting called <strong>How much it does alone</strong> is not a way to stop an agent. It sets whether an agent asks first. Poppy asks before every post for now.</li><li>If you have phone answering, <strong>Pause Bella</strong> and <strong>I'm away</strong> are separate settings for that agent.</li><li>Choose <strong>Change card</strong> to update your card.</li></ul>"
+      "html": "<ul><li>A paused employee is still paid for. My Flo says so: \"Paused. You are still paying for it until you switch it off.\"</li><li>A switched off employee keeps working until the end of the period you paid for.</li><li>The setting called <strong>How much it does alone</strong> is not a way to stop an employee. It sets whether an employee asks first. Poppy asks before every post for now.</li><li>If you have phone answering, <strong>Pause Bella</strong> and <strong>I'm away</strong> are separate settings for that employee.</li><li>Choose <strong>Change card</strong> to update your card.</li></ul>"
     },
     {
       "type": "faq",
@@ -74,11 +74,11 @@ module.exports = {
       "items": [
         {
           "q": "Will I be charged after I switch off?",
-          "a": "No. My Flo says you will not be charged again. The agent keeps working until the end of the period you have paid for, then stops."
+          "a": "No. My Flo says you will not be charged again. The employee keeps working until the end of the period you have paid for, then stops."
         },
         {
-          "q": "Can I switch an agent on again later?",
-          "a": "Yes. It appears under More agents, and you switch it on the same way as before."
+          "q": "Can I switch an employee on again later?",
+          "a": "Yes. It appears under More employees, and you switch it on the same way as before."
         }
       ]
     },
@@ -90,7 +90,7 @@ module.exports = {
         {
           "href": "/resources/help/switch-on-an-agent/",
           "icon": "rocket",
-          "title": "Switching on an agent and paying",
+          "title": "Switching on an employee and paying",
           "text": "How switching on and paying works.",
           "meta": "Read the guide"
         },
@@ -113,7 +113,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Ready to open My Flo?",
-      "text": "Open My Flo and look after your agents.",
+      "text": "Open My Flo and look after your employees.",
       "ctas": [
         {
           "label": "Open My Flo",

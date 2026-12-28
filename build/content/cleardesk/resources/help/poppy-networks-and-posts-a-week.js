@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "These settings sit with Poppy under Your agents. Only the account owner can change them. A change applies to the posts Poppy writes next, not to posts already written."
+        "These settings sit with Poppy under Your employees. Only the account owner can change them. A change applies to the posts Poppy writes next, not to posts already written."
       ]
     },
     {
@@ -44,7 +44,7 @@ module.exports = {
       "items": [
         {
           "title": "Find Poppy's posts",
-          "text": "Under <strong>Your agents</strong>, find Poppy. The box called <strong>Poppy's posts</strong> holds the settings."
+          "text": "Under <strong>Your employees</strong>, find Poppy. The box called <strong>Poppy's posts</strong> holds the settings."
         },
         {
           "title": "Choose Posts a week",
@@ -101,7 +101,7 @@ module.exports = {
         {
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "icon": "clock",
-          "title": "Pausing, stopping or cancelling an agent",
+          "title": "Pausing, stopping or cancelling an employee",
           "text": "Pause Poppy for a while.",
           "meta": "Read the guide"
         },
