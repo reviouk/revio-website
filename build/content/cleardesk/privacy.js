@@ -11,7 +11,7 @@ const html = `
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>
 <p>We also run LeadSignal.</p>
 <p>To ask a question about this policy or your data, email <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a>. It goes to a person.</p>
-<p>Over to Flo gives small businesses a done-for-you AI assistant, Flo. Flo is an automated assistant, not a person. It answers calls, sorts email, drafts replies, books diary slots and chases unpaid invoices for the business that signs up. We call that business <strong>the client</strong>.</p>
+<p>Over to Flo gives small businesses an AI assistant, Flo. Flo is an automated assistant, not a person. It answers calls, sorts email, drafts replies, books diary slots and chases unpaid invoices for the business that signs up. We call that business <strong>the client</strong>.</p>
 
 <h2 id="roles">2. Our two roles</h2>
 <p>We act in two different roles, and the rules differ for each.</p>
