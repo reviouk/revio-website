@@ -473,7 +473,7 @@
       var cur = a[0] === page ? ' aria-current="page"' : '';
       return '<a href="' + a[0] + '"' + cur + '>' + cdFace(a) + '<strong>' + a[1] + '</strong><span>' + a[2] + '</span></a>';
     }).join('');
-    var menu = '<div class="cd-menu"><button type="button" class="cd-menu-btn' + (onAgent ? ' on' : '') + '" id="cd-agents-btn" aria-expanded="false" aria-controls="cd-agents-panel">Agents' +
+    var menu = '<div class="cd-menu"><button type="button" class="cd-menu-btn' + (onAgent ? ' on' : '') + '" id="cd-agents-btn" aria-expanded="false" aria-controls="cd-agents-panel">AI Employees' +
       '<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5"/></svg></button>' +
       '<div class="cd-menu-panel" id="cd-agents-panel" hidden>' + agents + '</div></div>';
     var onRes = page.indexOf('/resources/') === 0;
@@ -497,7 +497,7 @@
       '<button class="burger cd-burger" type="button" id="revio-burger" aria-label="Open menu" aria-expanded="false">' +
       '<i></i><i></i><i></i></button></header>' +
       '<nav class="drawer cd-drawer" id="revio-drawer" aria-label="Mobile">' +
-      '<span class="cd-drawer-h">Agents</span>' +
+      '<span class="cd-drawer-h">AI Employees</span>' +
       CD_AGENTS.map(function (a) { return '<a class="cd-drawer-agent" href="' + a[0] + '">' + cdFace(a) + a[1] + '<span>' + a[2] + '</span></a>'; }).join('') +
       '<span class="cd-drawer-h">More</span>' +
       CD_LINKS.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + '</a>'; }).join('') +
@@ -514,7 +514,7 @@
       '<div>' + cdLogo() +
       '<p>A team of AI agents you set up yourself, by LeadSignal. Pick the ones you need: calls answered, posts written, and more on the way. For your business, your job or your home.</p>' +
       '</div>' +
-      '<div><h4>Agents</h4><ul>' +
+      '<div><h4>AI Employees</h4><ul>' +
       CD_AGENTS.map(function (a) { return '<li><a href="' + a[0] + '">' + a[1] + ', ' + a[2].charAt(0).toLowerCase() + a[2].slice(1) + '</a></li>'; }).join('') +
       '</ul></div>' +
       '<div><h4>Talk to us</h4><ul>' +
