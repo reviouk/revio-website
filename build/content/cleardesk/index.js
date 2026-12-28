@@ -3,9 +3,9 @@
 module.exports = {
   slug: 'cleardesk/index',
   meetingRows: false,
-  title: 'AI Employees for UK Small Businesses | Over to Flo', // keyword research 28 Dec 2026
-  description: 'Over to Flo gives UK small businesses AI employees. An AI receptionist answers missed calls and an AI social media manager writes your posts. Cancel any time.',
-  keywords: ['ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
+  title: 'AI Employees for Your Business | Over to Flo', // for any business, not only UK small ones (Rob, 28 Dec 2026)
+  description: 'A team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Cancel any time.',
+  keywords: ['ai employees for business', 'ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI agents', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
@@ -26,7 +26,7 @@ module.exports = {
 
   badge: 'Over to Flo by LeadSignal',
   h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
-  sub: 'Over to Flo is a team of AI employees for UK small businesses. Pick the agents you need, set them up yourself in a few minutes, and stay in charge from your phone.',
+  sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the agents you need, set them up in minutes and stay in charge from your phone.',
   ctas: [
     { label: 'Get started', href: '/book/', style: 'mint' },
     { label: 'Meet the agents', href: '#agents', style: 'ghost' },
@@ -151,7 +151,7 @@ module.exports = {
       image: { src: '/img/agents/poppy.webp', tone: '#f04e6e', alt: 'Poppy, the social media manager', say: 'This week&rsquo;s posts are ready. Shall I go ahead?' },
     },
     {
-      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI agents for your small business, your job or your home.', cols: 3,
+      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI agents for your business, your job or your home.', cols: 3,
       items: [
         { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
         { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Lex (Legal)'] },
@@ -185,7 +185,7 @@ module.exports = {
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an agent to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
         { q: 'Will an agent ever act without asking me?', a: 'Only if you choose that. Every agent has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
-        { q: 'What if we are a larger company?', a: 'Over to Flo is made for individuals and small businesses. For a larger company, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
+        { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the agents you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],
     },
   ],
