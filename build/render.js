@@ -12,7 +12,7 @@
  *
  * Section types: intro, cards, steps, tiers, table, stats, split, compare,
  * quote, faq, related, cta, checks, timeline, prose, band, logos, calculator,
- * form, booking, cases, pillars.
+ * form, booking, cases, pillars, showcase.
  */
 const BASE_SITE = require('./site');
 let SITE = BASE_SITE;   /* swapped per page in render() for the Over to Flo site */
@@ -288,7 +288,7 @@ const SECTION = {
   },
   split(s) {
     /* An agent's face on its dotted cloud, when the section names one. */
-    const visual = s.image ? `<div class="sp-fig reveal"><figure class="flo-fig"${s.image.tone ? ` style="--tone:${esc(s.image.tone)}"` : ''}>` +
+    const visual = s.sample ? require('./blocks/showcase').sample(s.sample, { rich, esc }) : s.image ? `<div class="sp-fig reveal"><figure class="flo-fig"${s.image.tone ? ` style="--tone:${esc(s.image.tone)}"` : ''}>` +
       `<img src="${esc(s.image.src)}" alt="${esc(s.image.alt || '')}" width="420" height="420" loading="lazy" decoding="async">` +
       (s.image.say ? `<figcaption class="flo-say">${rich(s.image.say)}</figcaption>` : '') + '</figure></div>' :
       s.art ? `<div class="ai-art-panel reveal">${art(s.art)}</div>` :
@@ -419,6 +419,7 @@ const SECTION = {
   booking(s) { return require('./blocks/booking')(s, SITE, { rich, esc, head2, secCls }); },
   prices(s) { return require('./blocks/prices')(s, SITE, { rich, esc, head2, secCls, icon }); },
   flow(s) { return require('./blocks/flow')(s, SITE, { rich, esc, head2, secCls, icon }); },
+  showcase(s) { return require('./blocks/showcase')(s, SITE, { rich, esc, head2, secCls }); },
 };
 
 /* ------------------------------------------------------------------ hero */
@@ -439,7 +440,8 @@ function hero(p) {
   /* A short, centred top for a page whose content should start straight away (pricing). */
   if (p.heroCompact) return `<div class="page-hero ai-hero ai-hero-compact"><div class="wrap"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1><p class="sub">${rich(p.sub)}</p>${proof}</div></div></div>`;
   return `<div class="page-hero ai-hero${p.heroClass ? ' ' + esc(p.heroClass) : ''}"><div class="wrap ai-hero-grid"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1>` +
-    `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div></div>`;
+    `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div>` +
+    (p.heroCarousel ? require('./blocks/carousel')(p.heroCarousel, { rich, esc }) : '') + '</div>';
 }
 
 /* "Listen to Flo": a play button under the avatar. The words are also on the

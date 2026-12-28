@@ -303,6 +303,144 @@
   .cd-page .cd-hero-tall .flo-fig { width: min(100%, 540px); }
 }
 
+/* ---------- home page: the agent showcase tiles (28 Dec 2026) ----------
+   One rich colour per agent (--a to --b), white words, a drawn example of the
+   work, and the agent standing on the bottom edge. Same in both themes. */
+.cd-page .sc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.cd-page .sc-bella { --a: #47821a; --b: #234d0d; }
+.cd-page .sc-poppy { --a: #d02c62; --b: #84154c; }
+.cd-page .sc-iris  { --a: #8b5e3c; --b: #4f311c; }
+.cd-page .sc-skye  { --a: #9c6500; --b: #613d00; }
+.cd-page .sc-bill  { --a: #16845a; --b: #08482f; }
+.cd-page .sc-ellie { --a: #b4233f; --b: #650d20; }
+.cd-page .sc-finn  { --a: #bd530c; --b: #7a2f05; }
+.cd-page .sc-paige { --a: #158286; --b: #084a4d; }
+.cd-page .sc-rev   { --a: #a8418f; --b: #5f1f52; }
+.cd-page .sc-tally { --a: #2f74c0; --b: #173f70; }
+.cd-page .sc-lex   { --a: #3b5ba6; --b: #1a2b57; }
+.cd-page .sc-tile, .cd-page .sc-mini { position: relative; overflow: hidden; isolation: isolate; color: #fff; border-radius: 32px;
+  background: radial-gradient(70% 60% at 85% 100%, rgba(255,255,255,.2), transparent 70%), linear-gradient(150deg, var(--a), var(--b)); }
+.cd-page .sc-tile { display: flex; flex-direction: column; }
+.cd-page .sc-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); }
+.cd-page .sc-copy { padding: 34px 34px 0; }
+.cd-page .sc-wide .sc-copy { align-self: center; padding: 48px 20px 48px 52px; }
+.cd-page .sc-flip .sc-copy { order: 2; padding: 48px 52px 48px 20px; }
+.cd-page .sc-copy h3 { margin: 0 0 12px; color: #fff; font-size: 27px; line-height: 1.15; letter-spacing: -.6px; text-wrap: balance; }
+.cd-page .sc-wide .sc-copy h3 { font-size: clamp(28px, 3.2vw, 42px); letter-spacing: -1px; }
+.cd-page .sc-copy p { margin: 0; color: #fff; font-size: 16px; line-height: 1.55; max-width: 46ch; }
+.cd-page .sc-wide .sc-copy p { font-size: 18px; }
+.cd-page .sc-copy .sc-state { margin: 0 0 10px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,.88); }
+.cd-page .sc-link { color: inherit; text-decoration: none; }
+.cd-page .sc-link::after { content: ''; position: absolute; inset: 0; z-index: 5; border-radius: inherit; }
+.cd-page .sc-link:focus-visible { outline: none; }
+.cd-page .sc-link:focus-visible::after { box-shadow: inset 0 0 0 4px #fff; }
+.cd-page .sc-more { display: inline-block; margin-top: 16px; font-family: var(--font-head); font-weight: 700; font-size: 15px; border-bottom: 2px solid rgba(255,255,255,.55); }
+.cd-page .sc-tile:hover .sc-more { border-bottom-color: #fff; }
+
+/* the stage: the example on one side, the agent standing over its corner */
+.cd-page .sc-stage { position: relative; flex: 1; min-height: 340px; margin-top: 26px; padding: 0 34px 30px; }
+.cd-page .sc-wide .sc-stage { margin: 0; min-height: 430px; padding: 40px; align-self: stretch; }
+.cd-page .sc-face { position: absolute; z-index: 2; right: -14px; bottom: 0; width: 260px; height: 260px; filter: drop-shadow(0 14px 22px rgba(0,0,0,.28)); pointer-events: none; }
+.cd-page .sc-wide .sc-face { width: 340px; height: 340px; right: -10px; }
+.cd-page .sc-flip .sc-face { right: auto; left: -6px; }
+.cd-page .sc-mock { position: relative; z-index: 1; width: calc(100% - 180px); min-width: 250px; padding: 16px 18px 18px; border-radius: 20px;
+  background: #fff; color: #191a2e; font-size: 14px; line-height: 1.45; text-align: left; box-shadow: 0 22px 44px rgba(0,0,0,.26); }
+.cd-page .sc-wide .sc-mock { width: min(360px, calc(100% - 190px)); }
+.cd-page .sc-flip .sc-mock { margin-left: auto; }
+.cd-page .sc-mock p { margin: 0; }
+.cd-page .sc-bar { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid #ececf4; font-family: var(--font-head); font-size: 15px; }
+.cd-page .sc-bar span { font-size: 12px; color: #6b6c80; }
+.cd-page .sc-facts { margin: 0; display: grid; gap: 9px; }
+.cd-page .sc-facts dt { font-size: 12px; color: #6b6c80; }
+.cd-page .sc-facts dd { margin: 0; font-weight: 600; }
+.cd-page .sc-foot { margin-top: 12px !important; font-size: 12.5px; color: #55566b; }
+.cd-page .sc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cd-page .sc-btns span { padding: 8px 13px; border-radius: 8px; border: 1px solid #d9d9e6; font-weight: 700; font-size: 13px; }
+.cd-page .sc-btns span:first-child { background: var(--a); border-color: var(--a); color: #fff; }
+.cd-page .sc-photo { display: flex; align-items: flex-end; min-height: 104px; margin-bottom: 10px; padding: 10px 12px; border-radius: 12px; background: linear-gradient(140deg, #ffe3ec, #e9e2ff); font-size: 12.5px; font-weight: 600; color: #4a2142; }
+.cd-page .sc-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f0f0f6; }
+.cd-page .sc-row span { display: grid; min-width: 0; }
+.cd-page .sc-row small { font-size: 12.5px; color: #6b6c80; }
+.cd-page .sc-row em { font-style: normal; font-weight: 700; font-size: 12.5px; color: var(--a); text-align: right; }
+.cd-page .sc-draft { margin-top: 10px; padding: 11px 13px; border-radius: 12px; background: #f5f4fb; border-left: 3px solid var(--a); }
+.cd-page .sc-time, .cd-page .sc-checks { list-style: none; margin: 0; padding: 0; }
+.cd-page .sc-time li { position: relative; display: grid; padding: 0 0 12px 24px; }
+.cd-page .sc-time li::before { content: ''; position: absolute; left: 0; top: 4px; z-index: 1; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--a); background: #fff; }
+.cd-page .sc-time li::after { content: ''; position: absolute; left: 6.5px; top: 14px; bottom: -4px; width: 2px; background: #e4e4ee; }
+.cd-page .sc-time li:last-child { padding-bottom: 0; }
+.cd-page .sc-time li:last-child::after { display: none; }
+.cd-page .sc-time li.done::before { background: var(--a); }
+.cd-page .sc-time small { font-size: 12.5px; color: #6b6c80; }
+.cd-page .sc-checks li { display: flex; align-items: center; gap: 9px; padding: 7px 0; border-bottom: 1px solid #f0f0f6; }
+.cd-page .sc-checks i { flex: none; width: 16px; height: 16px; border-radius: 5px; background: #16845a; position: relative; }
+.cd-page .sc-checks i::after { content: ''; position: absolute; left: 5px; top: 2px; width: 4px; height: 8px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.cd-page .sc-checks .fix i { background: #e08a12; }
+.cd-page .sc-checks .fix i::after { left: 7px; top: 3px; width: 2px; height: 7px; border: 0; background: #fff; transform: none; }
+.cd-page .sc-checks em { margin-left: auto; font-style: normal; font-weight: 700; font-size: 12.5px; color: #8a4f00; }
+.cd-page .sc-address { padding: 6px 10px; border-radius: 8px; background: #f3f3f8; font-size: 12.5px; color: #55566b; }
+.cd-page .sc-pages { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 10px 0; font-size: 12px; font-weight: 700; }
+.cd-page .sc-web { display: grid; gap: 10px; }
+.cd-page .sc-lines { display: grid; gap: 6px; }
+.cd-page .sc-lines i { display: block; height: 8px; border-radius: 3px; background: #e6e6f0; }
+.cd-page .sc-lines i:first-child { width: 70%; height: 14px; background: var(--a); }
+.cd-page .sc-lines i:last-child { width: 55%; }
+.cd-page .sc-form { display: grid; gap: 6px; }
+.cd-page .sc-form span { padding: 6px 10px; border: 1px solid #d9d9e6; border-radius: 8px; font-size: 12.5px; color: #6b6c80; }
+.cd-page .sc-form span:last-child { background: var(--a); border-color: var(--a); color: #fff; font-weight: 700; justify-self: start; }
+
+/* the slim row: the last three agents */
+.cd-page .sc-minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.cd-page .sc-mini { display: flex; flex-direction: column; border-radius: 26px; }
+.cd-page .sc-mini .sc-copy { padding: 24px 24px 0; }
+.cd-page .sc-mini h3 { font-size: 21px; }
+.cd-page .sc-mini p { font-size: 14.5px; }
+.cd-page .sc-mini .sc-face { position: static; display: block; width: 210px; height: 210px; margin: auto -8px 0 auto; padding-top: 8px; }
+
+@media (max-width: 1100px) {
+  .cd-page .sc-face { width: 220px; height: 220px; }
+  .cd-page .sc-wide .sc-face { width: 270px; height: 270px; }
+  .cd-page .sc-wide .sc-mock { width: min(360px, calc(100% - 140px)); }
+  .cd-page .sc-wide .sc-stage { padding: 32px 28px; }
+  .cd-page .sc-wide .sc-copy { padding-left: 36px; }
+  .cd-page .sc-flip .sc-copy { padding: 48px 36px 48px 12px; }
+}
+/* stacked: words, then the example, then the agent standing under its corner */
+@media (max-width: 900px) {
+  .cd-page .sc-grid, .cd-page .sc-minis { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .cd-page .sc-minis { margin-top: 18px; }
+  .cd-page .sc-wide { display: flex; flex-direction: column; }
+  .cd-page .sc-wide .sc-copy, .cd-page .sc-flip .sc-copy { order: 0; align-self: stretch; padding: 30px 28px 0; }
+  .cd-page .sc-stage, .cd-page .sc-wide .sc-stage { display: flex; flex-direction: column; min-height: 0; margin-top: 24px; padding: 0 28px; }
+  .cd-page .sc-mock, .cd-page .sc-wide .sc-mock, .cd-page .sc-flip .sc-mock { width: 100%; max-width: 440px; min-width: 0; margin: 0; padding-bottom: 36px; }
+  .cd-page .sc-face, .cd-page .sc-wide .sc-face, .cd-page .sc-flip .sc-face { position: relative; align-self: flex-end; left: auto; right: auto; width: 250px; height: 250px; margin: -34px -24px 0 0; }
+  .cd-page .sc-mini { flex-direction: row; align-items: stretch; }
+  .cd-page .sc-mini .sc-copy { flex: 1; min-width: 0; padding: 24px 0 24px 28px; }
+  .cd-page .sc-mini .sc-face { align-self: flex-end; width: 190px; height: 190px; margin: 0 -16px 0 0; }
+}
+@media (max-width: 520px) {
+  .cd-page .sc-copy h3, .cd-page .sc-wide .sc-copy h3 { font-size: 25px; }
+  .cd-page .sc-wide .sc-copy p { font-size: 16px; }
+  .cd-page .sc-mini { flex-direction: column; }
+  .cd-page .sc-mini .sc-copy { padding: 24px 24px 0; }
+  .cd-page .sc-mini .sc-face { margin: 0 -8px 0 auto; }
+}
+
+/* ---------- the sample beside "Meet your team" ---------- */
+.cd-page .sc-try { min-width: 0; }
+.cd-page .sc-try .sc-tile { min-height: 470px; padding: 28px; }
+.cd-page .sc-try .sc-mock { width: min(310px, calc(100% - 150px)); }
+.cd-page .sc-try .sc-face { width: 360px; height: 360px; right: -40px; }
+.cd-page .sc-team { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 16px; }
+.cd-page .sc-team img { width: 46px; height: 46px; border-radius: 50%; background: var(--chip); }
+@media (max-width: 1100px) { .cd-page .sc-try .sc-face { width: 290px; height: 290px; right: -30px; } }
+@media (max-width: 640px) {
+  .cd-page .sc-try .sc-tile { min-height: 0; padding: 22px 22px 0; }
+  .cd-page .sc-try .sc-mock { width: 100%; min-width: 0; padding-bottom: 36px; }
+  .cd-page .sc-try .sc-face { position: relative; align-self: flex-end; right: auto; width: 250px; height: 250px; margin: -34px -20px 0 0; }
+}
+/* the flipped wide tile keeps the wider column for the example, on the left */
+@media (min-width: 901px) { .cd-page .sc-wide.sc-flip { grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); } }
+
 /* Dark theme: the logo is all white (Rob, 28 Dec 2026). */
 :root[data-theme="dark"] .cd-logo .cd-word, :root[data-theme="dark"] .cd-logo .cd-word span,
 :root[data-theme="dark"] .cd-logo .cd-word .cd-to, :root[data-theme="dark"] .cd-logo .cd-strap { color: #fff; }
@@ -310,3 +448,43 @@
 :root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
 :root[data-theme="dark"] .cd-logo .cdm-knob circle { fill: #fff; }
 :root[data-theme="dark"] .cd-logo .cdm-tick { stroke: #151235; }
+
+/* ---------- home hero: every agent in a slow strip along the bottom ----------
+   Two copies of the list slide left by half the track, so it loops without a
+   seam. It stops under the pointer. With keyboard focus, or when motion is
+   turned down, it is an ordinary row you can scroll. */
+.cd-page .ac { position: relative; z-index: 1; width: 100%; overflow: hidden; padding: 8px 0 30px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.cd-page .ac-track { display: flex; width: max-content; animation: acSlide 70s linear infinite; }
+.cd-page .ac:hover .ac-track { animation-play-state: paused; }
+@keyframes acSlide { to { transform: translateX(-50%); } }
+.cd-page .ac-list { display: flex; flex: none; gap: 16px; margin: 0; padding: 0 16px 0 0; list-style: none; }
+.cd-page .ac-card { position: relative; display: block; width: 210px; height: 280px; overflow: hidden; border-radius: 26px; color: #fff; text-decoration: none;
+  background: radial-gradient(80% 50% at 50% 35%, rgba(255,255,255,.26), transparent 70%), linear-gradient(165deg, var(--a), var(--b)); }
+.cd-page .ac-card img { position: absolute; left: 0; bottom: 70px; width: 210px; height: 210px; }
+.cd-page .ac-cap { position: absolute; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 3px; height: 72px; padding: 0 14px; background: var(--b); text-align: center; }
+.cd-page .ac-cap b { font-family: var(--font-head); font-size: 14px; line-height: 1.25; text-wrap: balance; }
+.cd-page .ac-cap small { font-size: 12px; color: rgba(255,255,255,.82); }
+.cd-page .ac-card:focus-visible { outline: none; box-shadow: inset 0 0 0 4px #fff; }
+.cd-page .ac:has(:focus-visible) { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
+.cd-page .ac:has(:focus-visible) .ac-track { animation: none; }
+.cd-page .ac:has(:focus-visible) .ac-list[aria-hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .cd-page .ac { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 24px; -webkit-mask-image: none; mask-image: none; }
+  .cd-page .ac-track { animation: none; padding-left: 24px; }
+  .cd-page .ac-list[aria-hidden] { display: none; }
+  .cd-page .ac-list li { scroll-snap-align: start; }
+}
+/* with the strip under it, the tall hero stacks and the top part is a little tighter */
+@media (min-width: 900px) {
+  .cd-page .cd-hero-tall { flex-direction: column; justify-content: center; }
+  .cd-page .cd-hero-tall > .wrap { padding-top: 48px; padding-bottom: 28px; }
+}
+@media (min-width: 961px) { .cd-page .cd-hero-tall .flo-fig { width: min(100%, 440px); } }
+@media (max-width: 640px) {
+  .cd-page .ac-list { gap: 12px; padding-right: 12px; }
+  .cd-page .ac-card { width: 160px; height: 224px; border-radius: 20px; }
+  .cd-page .ac-card img { bottom: 62px; width: 160px; height: 160px; }
+  .cd-page .ac-cap { height: 64px; padding: 0 9px; }
+  .cd-page .ac-cap b { font-size: 12.5px; }
+}

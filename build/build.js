@@ -137,7 +137,7 @@ function sitemap(root = PUBLIC, origin = SITE.ORIGIN, extraDisallow = '\nDisallo
   for (const [from, to] of Object.entries(CD_MOVED)) {
     const dir = path.join(PUBLIC_CD, from.replace(/^\//, ''));
     fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'index.html'), '<!doctype html><html lang="en-GB"><head><meta charset="utf-8">' +
+    fs.writeFileSync(path.join(dir, 'index.html'), '<!doctype html><html lang="en-GB" data-theme="dark"><head><meta charset="utf-8">' +
       '<title>This page has moved | Over to Flo</title><meta name="robots" content="noindex">' +
       '<link rel="canonical" href="' + SITE.CLEARDESK.ORIGIN + to + '"><meta http-equiv="refresh" content="0; url=' + to + '">' +
       '</head><body><p><a href="' + to + '">This page has moved. Carry on to the new page.</a></p></body></html>\n');
