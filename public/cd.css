@@ -575,27 +575,30 @@
 }
 
 /* Home hero, top right: Flo and then each agent in turn, the same design as the
-   Flo picture (dotted cloud in its own colour, speech line), about 4.5 seconds
-   each, cross-fading (Rob, 28 Dec 2026). The keyframes assume 12 slides:
-   8.33% of the 54s loop each. build/blocks/carousel.js writes the slides. */
+   Flo picture (dotted cloud in its own colour, speech line). A sideways slider with
+   arrows and the next one peeking in (Rob, 28 Dec 2026). partials.js moves it on. */
 .cd-page .ai-hero-carousel { min-width: 0; display: grid; place-items: center; }
-.cd-page .hs { position: relative; width: min(100%, 540px); aspect-ratio: 1; }
-.cd-page .hs-slide { position: absolute; inset: 0; display: grid; place-items: center; color: inherit; text-decoration: none;
-  opacity: 0; visibility: hidden; animation: hsTurn 54s linear infinite; animation-delay: calc((var(--i) - 12) * 4.5s); }
+.cd-page .hs-wrap { position: relative; width: 100%; max-width: 620px; contain: inline-size; }
+.cd-page .ai-hero-carousel { overflow: hidden; }
+@media (max-width: 640px) { .cd-page .hs-wrap .hs-prev { left: 4px; } .cd-page .hs-wrap .hs-next { right: 4px; } }
+.cd-page .hs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; padding: 4% 0 2%; outline: none; }
+.cd-page .hs::-webkit-scrollbar { display: none; }
+.cd-page .hs-slide { flex: 0 0 70%; scroll-snap-align: start; display: grid; place-items: center; color: inherit; text-decoration: none; padding: 0 3%; transition: opacity .3s; }
+.cd-page .hs-slide:not(.on) { opacity: .5; }
+.cd-page .hs-slide:not(.on) .flo-say { visibility: hidden; }
 .cd-page .hs .flo-fig { width: 100%; }
-.cd-page .hs:hover .hs-slide, .cd-page .hs:focus-within .hs-slide { animation-play-state: paused; }
 .cd-page .hs .flo-say b { display: block; font-family: var(--font-head); font-size: 15px; margin-bottom: 2px; }
 .cd-page .hs .flo-say small { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--tone, var(--muted)); }
 .cd-page .hs-slide:focus-visible { outline: none; }
 .cd-page .hs-slide:focus-visible .flo-say { box-shadow: 0 0 0 3px var(--mint); }
-@keyframes hsTurn {
-  0% { opacity: 1; visibility: visible; }
-  7.2% { opacity: 1; visibility: visible; }
-  8.33% { opacity: 0; visibility: hidden; }
-  98.9% { opacity: 0; visibility: hidden; }
-  100% { opacity: 1; visibility: visible; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .cd-page .hs-slide { animation: none; }
-  .cd-page .hs-slide:first-child { opacity: 1; visibility: visible; }
-}
+.cd-page .hs-arrow { position: absolute; top: 42%; z-index: 5; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.18); background: rgba(21,18,53,.72); color: #fff; backdrop-filter: blur(6px); transition: background .2s, opacity .2s; }
+.cd-page .hs-arrow:hover { background: #5862ff; }
+.cd-page .hs-arrow:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+.cd-page .hs-arrow svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.cd-page .hs-prev { left: -8px; }
+.cd-page .hs-next { right: -8px; }
+.cd-page .hs-arrow[disabled] { opacity: .3; cursor: default; }
+:root[data-theme="light"] .cd-page .hs-arrow { background: rgba(255,255,255,.9); color: #151235; border-color: rgba(21,18,53,.14); }
+:root[data-theme="light"] .cd-page .hs-arrow:hover { background: #5862ff; color: #fff; }
+@media (prefers-reduced-motion: reduce) { .cd-page .hs { scroll-behavior: auto; } }

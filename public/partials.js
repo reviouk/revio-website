@@ -622,3 +622,44 @@
     mount();
   }
 })();
+
+/* Home hero slider (Rob, 28 Dec 2026): arrows, the current slide marked "on",
+   and a move on every 4.5 seconds until someone uses it. */
+(function () {
+  function init() {
+    var wrap = document.querySelector('.hs-wrap');
+    if (!wrap) return;
+    var track = wrap.querySelector('.hs');
+    var slides = Array.prototype.slice.call(track.querySelectorAll('.hs-slide'));
+    var prev = wrap.querySelector('.hs-prev'), next = wrap.querySelector('.hs-next');
+    var cur = 0, timer = null, stopped = false;
+    function index() {
+      var x = track.scrollLeft, best = 0, d = Infinity;
+      slides.forEach(function (s, i) { var dd = Math.abs(s.offsetLeft - track.offsetLeft - x); if (dd < d) { d = dd; best = i; } });
+      return best;
+    }
+    function mark() {
+      cur = index();
+      slides.forEach(function (s, i) { s.classList.toggle('on', i === cur); s.toggleAttribute('inert', Math.abs(i - cur) > 1); });
+    }
+    function go(i) {
+      i = (i + slides.length) % slides.length;
+      track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: 'smooth' });
+    }
+    function stop() { stopped = true; clearInterval(timer); }
+    prev.addEventListener('click', function () { stop(); go(cur - 1); });
+    next.addEventListener('click', function () { stop(); go(cur + 1); });
+    ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(function (ev) { track.addEventListener(ev, stop, { passive: true }); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+    });
+    var t; track.addEventListener('scroll', function () { clearTimeout(t); t = setTimeout(mark, 80); }, { passive: true });
+    wrap.addEventListener('mouseenter', function () { clearInterval(timer); });
+    wrap.addEventListener('mouseleave', function () { if (!stopped) start(); });
+    function start() { clearInterval(timer); timer = setInterval(function () { go(cur + 1); }, 4500); }
+    mark();
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) start();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
