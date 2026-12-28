@@ -517,7 +517,7 @@ function render(p) {
     (p.crumbs || []).map((c) => ` <span>/</span> <a href="${esc(c.href)}">${rich(c.label)}</a>`).join('') +
     ` <span>/</span> <span aria-current="page">${rich(p.crumbLabel || plain(p.h1).split(/[.:!?]/)[0])}</span></div></nav>`;
   return `<!DOCTYPE html>
-<html lang="en-GB">
+<html lang="en-GB"${cd ? ' data-theme="dark"' : ''}>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -543,7 +543,7 @@ function render(p) {
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/ai.css">
 ${cd ? '<link rel="stylesheet" href="/cd.css">' : ''}
-<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"${cd ? 'dark' : 'light'}";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
 ${jsonld(p)}
 ${p.headExtra || ''}
 </head>
