@@ -44,7 +44,7 @@ module.exports = function flow(s, SITE, u) {
     ? `<img class="ff-face" src="/img/agents/${esc(it.face)}-s.webp" data-big="/img/agents/${esc(it.face)}.webp" alt="" width="44" height="44" loading="lazy" decoding="async">`
     : `<span class="ff-ic">${ico(it.icon)}</span>`);
   const node = (rows) => (it, i) =>
-    `<li style="--y:${rows[i]};--i:${i}">${pic(it)}` +
+    `<li style="--y:${rows[i]};--i:${i}${it.tone ? ';--tone:' + esc(it.tone) : ''}">${pic(it)}` +
     `<span class="ff-tx"><b>${rich(it.title)}</b><small>${rich(it.text)}</small></span></li>`;
 
   /* One curve per card. Left curves run card -> Flo, right curves Flo -> card,

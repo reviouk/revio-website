@@ -559,3 +559,12 @@ a.case-card { display: flex; }
   .ff-nodes li .ff-face { width: 112px; height: 112px; }
   .ff-tx b { font-size: 14px; }
 }
+/* One brain cards in each agent's own colour, with bigger faces on desktop (Rob, 28 Dec 2026). */
+.ff-nodes li[style*="--tone"] { background: linear-gradient(140deg, color-mix(in srgb, var(--tone) 38%, var(--panel)) 0%, color-mix(in srgb, var(--tone) 9%, var(--panel)) 100%);
+  border-color: color-mix(in srgb, var(--tone) 55%, transparent); }
+.ff-nodes li[style*="--tone"] .ff-face { background: color-mix(in srgb, var(--tone) 35%, var(--panel)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--tone) 75%, transparent); }
+@media (min-width: 901px) {
+  .ff-nodes li { gap: 14px; padding: 10px 14px; }
+  .ff-nodes li .ff-face { width: 76px; height: 76px; }
+}
+@media (min-width: 901px) and (max-width: 1100px) { .ff-nodes li .ff-face { width: 56px; height: 56px; } }
