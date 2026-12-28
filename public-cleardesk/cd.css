@@ -608,3 +608,9 @@
 .cd-page h2 { font-size: clamp(30px, 4vw, 48px); font-weight: 800; letter-spacing: -1.1px; line-height: 1.1; }
 .cd-page h3 { font-weight: 700; letter-spacing: -.3px; }
 @media (min-width: 961px) { .cd-page .cd-hero-tall h1 { font-size: clamp(52px, 6vw, 84px); } }
+
+/* Lettering centred on the F in the icon; the strapline hangs below (Rob, 28 Dec 2026). */
+.cd-logo .cd-text { position: relative; display: block; }
+.cd-logo .cd-strap { position: absolute; left: 7px; top: 100%; margin-top: 5px; }
+@media (max-width: 760px) { .cd-logo .cd-strap { left: 5px; margin-top: 4px; } }
+:root[data-theme="dark"] .cd-logo .cd-strap { color: #d8d6ea; }
