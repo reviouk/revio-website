@@ -2,7 +2,9 @@
  * talking to the agent, with a drawn example of what the agent produces and the
  * agent's 640px picture standing on the bottom edge of the tile.
  *
- * s.items: { face, name, href, line, say, soon, size: 'wide' | 'half', mock }
+ * s.items: { face, name, href, line, say, soon, size: 'wide' | 'half', mock | phone }
+ * phone:   { role, title, cards: [{ top, facts, photo, text, rows, buttons }] }
+ *          draws a phone with the "My Flo" app on it in place of the sample card.
  * s.row:   { face, name, href, say, line, soon }   the slim row underneath
  *
  * The mocks are decoration (aria-hidden) built from HTML, never screenshots.
@@ -42,6 +44,23 @@ module.exports = function showcase(s, SITE, u) {
       `<div class="sc-web"><div class="sc-lines"><i></i><i></i><i></i></div><div class="sc-form">${m.form.map((f) => `<span>${rich(f)}</span>`).join('')}</div></div>`,
   };
 
+  /* A phone showing the customer app. Its colours follow the app (my.css), which
+   * is light in both site themes. */
+  const card = (c) => `<div class="ph-card">${c.top ? `<div class="ph-top">${rich(c.top)}</div>` : ''}` +
+    (c.facts ? `<dl class="ph-facts">${c.facts.map((f) => `<div><dt>${rich(f[0])}</dt><dd>${rich(f[1])}</dd></div>`).join('')}</dl>` : '') +
+    (c.photo ? `<div class="ph-photo">${rich(c.photo)}</div>` : '') +
+    (c.text ? `<p>${rich(c.text)}</p>` : '') +
+    (c.rows ? c.rows.map((r) => `<div class="ph-row"><b>${rich(r[0])}</b><small>${rich(r[1])}</small></div>`).join('') : '') +
+    (c.buttons ? `<div class="ph-btns">${c.buttons.map((b) => `<span>${rich(b)}</span>`).join('')}</div>` : '') + '</div>';
+
+  const phone = (a) => `<div class="ph"><div class="ph-screen">` +
+    '<div class="ph-status"><b>9:41</b><i class="ph-island"></i><span><i class="ph-signal"></i><i class="ph-battery"></i></span></div>' +
+    '<div class="ph-bar"><span class="ph-logo"><i></i>Over to <b>Flo</b></span><span class="ph-menu">Menu</span></div>' +
+    `<div class="ph-who"><img src="/img/agents/${esc(a.face)}-s.webp" alt="" width="38" height="38" loading="lazy" decoding="async">` +
+    `<span><b>${rich(a.name)} (${rich(a.phone.role)})</b><small${a.soon ? ' class="off"' : ''}>${a.soon ? 'Coming soon' : 'Working'}</small></span></div>` +
+    `<div class="ph-page"><div class="ph-head"><b>${rich(a.phone.title)}</b><span>Example</span></div>${a.phone.cards.map(card).join('')}</div>` +
+    '</div></div>';
+
   const img = (a, cls, size) => `<img class="${cls}" src="/img/agents/${esc(a.face)}.webp" alt="" width="${size}" height="${size}" loading="lazy" decoding="async">`;
   const state = (a) => `<p class="sc-state">${a.soon ? 'Coming soon' : 'Working today'}</p>`;
   const link = (a) => `<a class="sc-link" href="${esc(a.href)}">${rich(a.say)}</a>`;
@@ -50,9 +69,9 @@ module.exports = function showcase(s, SITE, u) {
   const tile = (a) => {
     const m = a.mock;
     const flip = a.size === 'wide' && wide++ % 2 === 1;
-    return `<article class="sc-tile sc-${a.size === 'wide' ? 'wide' : 'half'}${flip ? ' sc-flip' : ''} sc-${esc(a.face)} reveal">` +
+    return `<article class="sc-tile sc-${a.size === 'wide' ? 'wide' : 'half'}${flip ? ' sc-flip' : ''}${a.phone ? ' sc-has-ph' : ''} sc-${esc(a.face)} reveal">` +
       `<div class="sc-copy">${state(a)}<h3>${link(a)}</h3><p>${rich(a.line)}</p><span class="sc-more" aria-hidden="true">${a.soon ? 'See the plan for' : 'See'} ${rich(a.name)}</span></div>` +
-      `<div class="sc-stage" aria-hidden="true"><div class="sc-mock">${bar(m.title)}${MOCKS[m.kind](m)}${btns(m.buttons)}${foot(m.foot)}</div>` +
+      `<div class="sc-stage" aria-hidden="true">${a.phone ? phone(a) : `<div class="sc-mock">${bar(m.title)}${MOCKS[m.kind](m)}${btns(m.buttons)}${foot(m.foot)}</div>`}` +
       img(a, 'sc-face', 320) + '</div></article>';
   };
 
