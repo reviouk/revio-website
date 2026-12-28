@@ -488,3 +488,13 @@
   .cd-page .ac-cap { height: 64px; padding: 0 9px; }
   .cd-page .ac-cap b { font-size: 12.5px; }
 }
+
+/* Home hero: the agent carousel sits top right, in place of the Flo picture (Rob, 28 Dec 2026). */
+.cd-page .ai-hero-carousel { min-width: 0; align-self: center; }
+.cd-page .ai-hero-carousel .ac { padding: 6px 0; }
+@media (min-width: 900px) {
+  .cd-page .ai-hero-carousel .ac-card { width: 236px; height: 318px; border-radius: 28px; }
+  .cd-page .ai-hero-carousel .ac-card img { width: 236px; height: 236px; bottom: 76px; }
+  .cd-page .ai-hero-carousel .ac-cap { height: 78px; }
+  .cd-page .ai-hero-carousel .ac-cap b { font-size: 15px; }
+}

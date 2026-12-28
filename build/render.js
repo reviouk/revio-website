@@ -431,7 +431,9 @@ function hero(p) {
     { label: 'See pricing', href: SITE.PRICING_URL, style: 'ghost' }]);
   const note = p.heroNote ? `<p class="micro">${rich(p.heroNote)}</p>` : '';
   const proof = p.heroProof ? `<ul class="ai-hero-proof">${p.heroProof.map((x) => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
-  const side = p.heroForm ? `<aside class="ai-hero-side ai-hero-form">${SECTION.form(Object.assign({ embedded: true }, p.heroForm))}</aside>` :
+  /* The home page puts the scrolling agent cards top right, in place of a picture (Rob, 28 Dec 2026). */
+  const side = p.heroCarousel ? `<aside class="ai-hero-side ai-hero-carousel">${require('./blocks/carousel')(p.heroCarousel, { rich, esc })}</aside>` :
+    p.heroForm ? `<aside class="ai-hero-side ai-hero-form">${SECTION.form(Object.assign({ embedded: true }, p.heroForm))}</aside>` :
     p.heroImage ? `<aside class="ai-hero-side ai-hero-flo"><figure class="flo-fig"${p.heroImage.tone ? ` style="--tone:${esc(p.heroImage.tone)}"` : ''}>` +
       `<img src="${esc(p.heroImage.src)}" alt="${esc(p.heroImage.alt || '')}" width="560" height="560" decoding="async" fetchpriority="high">` +
       (p.heroImage.say ? `<figcaption class="flo-say">${rich(p.heroImage.say)}</figcaption>` : '') + `</figure>` +
@@ -440,8 +442,7 @@ function hero(p) {
   /* A short, centred top for a page whose content should start straight away (pricing). */
   if (p.heroCompact) return `<div class="page-hero ai-hero ai-hero-compact"><div class="wrap"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1><p class="sub">${rich(p.sub)}</p>${proof}</div></div></div>`;
   return `<div class="page-hero ai-hero${p.heroClass ? ' ' + esc(p.heroClass) : ''}"><div class="wrap ai-hero-grid"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1>` +
-    `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div>` +
-    (p.heroCarousel ? require('./blocks/carousel')(p.heroCarousel, { rich, esc }) : '') + '</div>';
+    `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div></div>`;
 }
 
 /* "Listen to Flo": a play button under the avatar. The words are also on the
