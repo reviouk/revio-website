@@ -292,3 +292,13 @@
 /* Lettered cards (F, L, O for Flo, the brain): a big purple letter in place of an icon. */
 .card .letter { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 14px; border-radius: 16px;
   background: linear-gradient(145deg, #9a82ff, #6a48f0); color: #fff; font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: 0; box-shadow: 0 8px 18px rgba(88,98,255,.28); }
+
+/* Home page: a taller hero that fills most of the first screen (Rob, 28 Dec 2026). */
+@media (min-width: 900px) {
+  .cd-page .cd-hero-tall { min-height: min(860px, calc(100svh - 72px)); display: flex; align-items: center; }
+  .cd-page .cd-hero-tall > .wrap { width: 100%; padding-top: 96px; padding-bottom: 104px; }
+  .cd-page .cd-hero-tall h1 { font-size: clamp(44px, 5.2vw, 68px); max-width: none; }
+  .cd-page .cd-hero-tall h1 em { display: block; }
+  .cd-page .cd-hero-tall .sub { font-size: 19px; }
+  .cd-page .cd-hero-tall .flo-fig { width: min(100%, 540px); }
+}

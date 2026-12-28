@@ -7,6 +7,7 @@ module.exports = {
   description: 'Over to Flo is a team of AI agents for your business, your job or your home. Pick the ones you need, set them up yourself and stay in charge from your phone.',
   keywords: ['ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'leadsignal'],
   art: 'clock',
+  heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI agents', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
   badge: 'Over to Flo by LeadSignal',
   h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
