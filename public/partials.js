@@ -461,7 +461,7 @@
   var CD_START = CD_BOOK;
 
   function cdLogo() {
-    return '<a class="cd-logo" href="/" aria-label="Over to Flo, home">' + CD_MARK +
+    return '<a class="cd-logo" href="/" aria-label="Over to Flo, home">' +
       '<span class="cd-text">' + CD_WM +
       '<span class="cd-strap">Your AI employees</span></span></a>';
   }
