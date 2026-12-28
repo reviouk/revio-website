@@ -576,7 +576,8 @@
    Flo picture (dotted cloud in its own colour, speech line). A sideways slider with
    arrows and the next one peeking in (Rob, 28 Dec 2026). partials.js moves it on. */
 .cd-page .ai-hero-carousel { min-width: 0; display: grid; place-items: center; }
-.cd-page .hs-wrap { position: relative; width: 100%; max-width: 620px; contain: inline-size; }
+.cd-page .hs-wrap { position: relative; width: 100%; max-width: 760px; contain: inline-size; }
+@media (min-width: 961px) { .cd-page .ai-hero-grid:has(.ai-hero-carousel) { grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: 24px; } }
 .cd-page .ai-hero-carousel { overflow: hidden; }
 @media (max-width: 640px) { .cd-page .hs-wrap .hs-prev { left: 4px; } .cd-page .hs-wrap .hs-next { right: 4px; } }
 .cd-page .hs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; overscroll-behavior-x: contain; padding: 4% 0 2%; outline: none; }
