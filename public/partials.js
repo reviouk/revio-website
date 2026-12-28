@@ -512,7 +512,7 @@
   function cdFooterHTML() {
     return '<footer class="cd-foot"><div class="wrap">' +
       '<div>' + cdLogo() +
-      '<p>A team of AI agents you set up yourself, by LeadSignal. Pick the ones you need: calls answered, posts written, and more on the way. For your business, your job or your home.</p>' +
+      '<p>A team of AI agents you set up yourself. Pick the ones you need: calls answered, posts written, and more on the way. For your business, your job or your home.</p>' +
       '</div>' +
       '<div><h4>AI Employees</h4><ul>' +
       CD_AGENTS.map(function (a) { return '<li><a href="' + a[0] + '">' + a[1] + ', ' + a[2].charAt(0).toLowerCase() + a[2].slice(1) + '</a></li>'; }).join('') +

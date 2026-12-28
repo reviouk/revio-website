@@ -188,10 +188,5 @@ module.exports = {
         { q: 'What if we are a larger company?', a: 'Over to Flo is made for individuals and small businesses. For a larger company, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],
     },
-    {
-      type: 'cta', h2: 'Ready to hand something over?',
-      text: 'Start with one agent. Set it up yourself in a few minutes, and add the others when you are ready.',
-      ctas: [{ label: 'Get started', href: '/book/', style: 'mint' }, { label: 'Book a demo', href: '/book/', style: 'ghost' }],
-    },
   ],
 };
