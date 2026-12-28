@@ -621,3 +621,27 @@
 .cd-page .hs-arrow svg { width: 30px; height: 30px; stroke-width: 2.6; }
 @media (max-width: 640px) { .cd-page .hs-arrow { width: 52px; height: 52px; } .cd-page .hs-arrow svg { width: 26px; height: 26px; } }
 @media (max-width: 760px) { .cd-page .cd-hero-tall .ai-hero-grid { padding-left: 16px; padding-right: 16px; } }
+/* Phones (Rob, 28 Dec 2026): room under the strapline in the top bar, and the carousel's
+   speech bubble and arrows moved off the agents' faces: bubble under the picture, arrows below. */
+@media (max-width: 760px) {
+  .cd-topbar { padding-top: 12px; padding-bottom: 22px; }
+}
+@media (max-width: 640px) {
+  .cd-page .hs-wrap { padding-bottom: 66px; }
+  .cd-page .hs .flo-fig { aspect-ratio: auto; display: flex; flex-direction: column; align-items: center; }
+  .cd-page .hs .flo-say { position: static; max-width: 100%; margin-top: 10px; align-self: stretch; }
+  .cd-page .hs-wrap .hs-arrow { top: auto; bottom: 4px; }
+  .cd-page .hs-wrap .hs-prev { left: calc(50% - 62px); }
+  .cd-page .hs-wrap .hs-next { right: calc(50% - 62px); }
+}
+/* Phones: agent tiles one under another; Ellie, Finn and Paige under Poppy, Bill last (Rob, 28 Dec 2026). */
+@media (max-width: 900px) {
+  .cd-page .sc-grid > .sc-bella { order: 1; }
+  .cd-page .sc-grid > .sc-poppy { order: 2; }
+  .cd-page .sc-grid > .sc-ellie { order: 3; }
+  .cd-page .sc-grid > .sc-iris { order: 6; }
+  .cd-page .sc-grid > .sc-skye { order: 7; }
+  .cd-page .sc-grid > .sc-finn { order: 4; }
+  .cd-page .sc-grid > .sc-paige { order: 5; }
+  .cd-page .sc-grid > .sc-bill { order: 8; }
+}
