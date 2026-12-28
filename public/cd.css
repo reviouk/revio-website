@@ -489,12 +489,28 @@
   .cd-page .ac-cap b { font-size: 12.5px; }
 }
 
-/* Home hero: the agent carousel sits top right, in place of the Flo picture (Rob, 28 Dec 2026). */
-.cd-page .ai-hero-carousel { min-width: 0; align-self: center; }
-.cd-page .ai-hero-carousel .ac { padding: 6px 0; }
-@media (min-width: 900px) {
-  .cd-page .ai-hero-carousel .ac-card { width: 236px; height: 318px; border-radius: 28px; }
-  .cd-page .ai-hero-carousel .ac-card img { width: 236px; height: 236px; bottom: 76px; }
-  .cd-page .ai-hero-carousel .ac-cap { height: 78px; }
-  .cd-page .ai-hero-carousel .ac-cap b { font-size: 15px; }
+/* Home hero, top right: Flo and then each agent in turn, the same design as the
+   Flo picture (dotted cloud in its own colour, speech line), about 4.5 seconds
+   each, cross-fading (Rob, 28 Dec 2026). The keyframes assume 12 slides:
+   8.33% of the 54s loop each. build/blocks/carousel.js writes the slides. */
+.cd-page .ai-hero-carousel { min-width: 0; display: grid; place-items: center; }
+.cd-page .hs { position: relative; width: min(100%, 540px); aspect-ratio: 1; }
+.cd-page .hs-slide { position: absolute; inset: 0; display: grid; place-items: center; color: inherit; text-decoration: none;
+  opacity: 0; visibility: hidden; animation: hsTurn 54s linear infinite; animation-delay: calc((var(--i) - 12) * 4.5s); }
+.cd-page .hs .flo-fig { width: 100%; }
+.cd-page .hs:hover .hs-slide, .cd-page .hs:focus-within .hs-slide { animation-play-state: paused; }
+.cd-page .hs .flo-say b { display: block; font-family: var(--font-head); font-size: 15px; margin-bottom: 2px; }
+.cd-page .hs .flo-say small { display: block; margin-top: 4px; font-size: 12px; font-weight: 600; color: var(--tone, var(--muted)); }
+.cd-page .hs-slide:focus-visible { outline: none; }
+.cd-page .hs-slide:focus-visible .flo-say { box-shadow: 0 0 0 3px var(--mint); }
+@keyframes hsTurn {
+  0% { opacity: 1; visibility: visible; }
+  7.2% { opacity: 1; visibility: visible; }
+  8.33% { opacity: 0; visibility: hidden; }
+  98.9% { opacity: 0; visibility: hidden; }
+  100% { opacity: 1; visibility: visible; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cd-page .hs-slide { animation: none; }
+  .cd-page .hs-slide:first-child { opacity: 1; visibility: visible; }
 }
