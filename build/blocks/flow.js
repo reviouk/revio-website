@@ -41,7 +41,7 @@ module.exports = function flow(s, SITE, u) {
 
   /* A card shows an agent's small round face when it names one, else an icon. */
   const pic = (it) => (it.face
-    ? `<img class="ff-face" src="/img/agents/${esc(it.face)}-s.webp" alt="" width="44" height="44" loading="lazy" decoding="async">`
+    ? `<img class="ff-face" src="/img/agents/${esc(it.face)}-s.webp" data-big="/img/agents/${esc(it.face)}.webp" alt="" width="44" height="44" loading="lazy" decoding="async">`
     : `<span class="ff-ic">${ico(it.icon)}</span>`);
   const node = (rows) => (it, i) =>
     `<li style="--y:${rows[i]};--i:${i}">${pic(it)}` +

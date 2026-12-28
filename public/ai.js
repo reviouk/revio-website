@@ -337,6 +337,11 @@
       if (root.tagName === 'IMG') { watch(root); return; }
       if (root.querySelectorAll) Array.prototype.forEach.call(root.querySelectorAll('img'), watch);
     };
+    /* Phones show the team cards' faces large (Rob, 28 Dec 2026): use the full-size picture there,
+       before the blink starts, so the blink twin is the full-size one too. */
+    if (window.matchMedia && window.matchMedia('(max-width: 900px)').matches) {
+      Array.prototype.forEach.call(document.querySelectorAll('img[data-big]'), function (img) { img.setAttribute('src', img.getAttribute('data-big')); });
+    }
     scan(document);
     /* The menu and drawer are drawn by partials.js and can arrive later. */
     if (typeof MutationObserver === 'function') {

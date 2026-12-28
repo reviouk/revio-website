@@ -552,3 +552,10 @@ a.case-card { display: flex; }
 :root[data-theme="dark"] .calc-tile .v.good { color: var(--mint); }
 :root[data-theme="dark"] .ai-form-status.ok { color: var(--mint); }
 :root[data-theme="dark"] .art-chat .booked text, :root[data-theme="dark"] .art-chart .pill text, :root[data-theme="dark"] .art-clock .saved text, :root[data-theme="dark"] .art-code .pass text { fill: var(--mint); }
+/* Phones: the One team cards, two to a row, each with a large face in the middle (Rob, 28 Dec 2026). */
+@media (max-width: 900px) {
+  .ff-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ff-nodes li { flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 16px 10px 14px; }
+  .ff-nodes li .ff-face { width: 112px; height: 112px; }
+  .ff-tx b { font-size: 14px; }
+}
