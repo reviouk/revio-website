@@ -463,16 +463,21 @@ function floListen(a) {
 /* ------------------------------------------------------------- schema.org */
 function jsonld(p) {
   const url = SITE.ORIGIN + p.path;
+  const home = p.path === '/';
   const crumbs = [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE.ORIGIN + '/' }];
   (p.crumbs || []).forEach((c, i) => crumbs.push({ '@type': 'ListItem', position: i + 2, name: plain(c.label), item: SITE.ORIGIN + c.href }));
   crumbs.push({ '@type': 'ListItem', position: crumbs.length + 1, name: plain(p.h1 || p.title), item: url });
   const graph = [
-    { '@type': 'WebPage', '@id': url, url, name: plain(p.title), description: plain(p.description), isPartOf: { '@id': SITE.ORIGIN + '/#website' }, breadcrumb: { '@id': url + '#breadcrumb' } },
-    { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs },
+    Object.assign({ '@type': 'WebPage', '@id': url, url, name: plain(p.title), description: plain(p.description), isPartOf: { '@id': SITE.ORIGIN + '/#website' } }, home ? {} : { breadcrumb: { '@id': url + '#breadcrumb' } }),
+    home ? null : { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs },
+    { '@type': 'WebSite', '@id': SITE.ORIGIN + '/#website', url: SITE.ORIGIN + '/', name: p.site === 'cleardesk' ? 'Over to Flo' : 'Revio', inLanguage: 'en-GB', publisher: { '@id': SITE.ORIGIN + '/#org' } },
     p.site === 'cleardesk'
-      ? { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Over to Flo', legalName: 'Lead Signal AI Technologies Limited', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/img/flo/flo.webp', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' } }
+      ? { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Over to Flo', legalName: 'Lead Signal AI Technologies Limited', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/img/cleardesk/apple-touch-icon.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' } }
       : { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Revio', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/assets/revio-logo-white.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' }, sameAs: ['https://www.linkedin.com/company/revio-agency/'] },
   ];
+  if (p.site === 'cleardesk' && home) {
+    graph.push({ '@type': 'SoftwareApplication', '@id': SITE.ORIGIN + '/#app', name: 'Over to Flo', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: SITE.ORIGIN + '/', publisher: { '@id': SITE.ORIGIN + '/#org' }, offers: { '@type': 'Offer', price: '15', priceCurrency: 'GBP', url: SITE.ORIGIN + '/pricing/' } });
+  }
   if (p.service) {
     graph.push(Object.assign({ '@type': 'Service', '@id': url + '#service', name: plain(p.service.name || p.h1), serviceType: plain(p.service.type || p.service.name || p.h1), provider: { '@id': SITE.ORIGIN + '/#org' }, areaServed: 'GB', url, description: plain(p.description) },
       p.service.price != null ? { offers: { '@type': 'Offer', priceCurrency: 'GBP', price: p.service.price, priceSpecification: Object.assign({ '@type': 'PriceSpecification', priceCurrency: 'GBP', minPrice: p.service.price }, p.site === 'cleardesk' ? {} : { valueAddedTaxIncluded: false }), url } } : {}));
@@ -488,7 +493,7 @@ function jsonld(p) {
   if (faq && faq.items && faq.items.length) {
     graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faq.items.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain([].concat(f.a).join(' ')) } })) });
   }
-  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph })}</script>`;
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph.filter(Boolean) })}</script>`;
 }
 
 /* ------------------------------------------------------------- document */
@@ -534,11 +539,11 @@ function render(p) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.ORIGIN}${p.image || '/assets/og/default.png'}">
+<meta property="og:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg' : '/assets/og/default.png')}">${!p.image && cd ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Over to Flo: AI employees for small businesses">' : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || '/assets/og/default.png'}">
+<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg' : '/assets/og/default.png')}">
 <link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -3,9 +3,9 @@
 module.exports = {
   slug: 'cleardesk/index',
   meetingRows: false,
-  title: 'Over to Flo: AI Agents You Set Up Yourself | by LeadSignal',
-  description: 'Over to Flo is a team of AI agents for your business, your job or your home. Pick the ones you need, set them up yourself and stay in charge from your phone.',
-  keywords: ['ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'leadsignal'],
+  title: 'AI Employees for UK Small Businesses | Over to Flo', // keyword research 28 Dec 2026
+  description: 'Over to Flo gives UK small businesses AI employees. An AI receptionist answers missed calls and an AI social media manager writes your posts. Cancel any time.',
+  keywords: ['ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI agents', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
@@ -26,7 +26,7 @@ module.exports = {
 
   badge: 'Over to Flo by LeadSignal',
   h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
-  sub: 'Over to Flo is a team of AI agents that take work off your hands. Pick the agents you need, set them up yourself in a few minutes, and stay in charge from your phone.',
+  sub: 'Over to Flo is a team of AI employees for UK small businesses. Pick the agents you need, set them up yourself in a few minutes, and stay in charge from your phone.',
   ctas: [
     { label: 'Get started', href: '/book/', style: 'mint' },
     { label: 'Meet the agents', href: '#agents', style: 'ghost' },
@@ -35,7 +35,7 @@ module.exports = {
   sections: [
     {
       /* The animated picture: eleven employees round Flo, the built-in brain in the middle. */
-      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Eleven employees.',
+      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Eleven AI employees.',
       lede: 'Flo is the brain behind the team. It learns your business once and briefs every employee.',
       hub: { face: '/img/flo/flo.webp', name: 'Flo', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
@@ -67,7 +67,7 @@ module.exports = {
     },
     {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
-      type: 'showcase', id: 'agents', h2: 'Tell them what you need.',
+      type: 'showcase', id: 'agents', h2: 'Tell your AI agents what you need.',
       lede: 'Bella and Poppy are working today. The other agents are coming soon.',
       items: [
         { face: 'bella', name: 'Bella', href: '/agents/receptionist/', size: 'wide',
@@ -151,7 +151,7 @@ module.exports = {
       image: { src: '/img/agents/poppy.webp', tone: '#f04e6e', alt: 'Poppy, the social media manager', say: 'This week&rsquo;s posts are ready. Shall I go ahead?' },
     },
     {
-      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'For your business, your job or your home.', cols: 3,
+      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI agents for your small business, your job or your home.', cols: 3,
       items: [
         { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, new customers, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales assistant)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
         { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales assistant)', 'Lex (Legal)'] },
