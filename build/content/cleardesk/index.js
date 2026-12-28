@@ -5,7 +5,7 @@ module.exports = {
   meetingRows: false,
   title: 'AI Employees for UK Small Businesses | Over to Flo', // keyword research 28 Dec 2026
   description: 'Over to Flo gives UK small businesses AI employees. An AI receptionist answers missed calls and an AI social media manager writes your posts. Cancel any time.',
-  keywords: ['ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'leadsignal'],
+  keywords: ['ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI agents', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
@@ -15,7 +15,7 @@ module.exports = {
     { face: 'iris', name: 'Iris', role: 'Personal assistant', say: 'I will sort your inbox and draft your replies.', href: '/agents/personal-assistant/', soon: true, tone: '#c9925f' },
     { face: 'poppy', name: 'Poppy', role: 'Social media manager', say: 'I write your posts for the week.', href: '/agents/marketing/', tone: '#ff4f8b' },
     { face: 'ellie', name: 'Ellie', role: 'Email marketing manager', say: 'I will write your newsletters.', href: '/agents/email/', soon: true, tone: '#ff5a6e' },
-    { face: 'skye', name: 'Skye', role: 'Sales assistant', say: 'I will find new customers and follow up.', href: '/agents/sales/', soon: true, tone: '#ffb020' },
+    { face: 'skye', name: 'Skye', role: 'Sales assistant', say: 'I will find you new leads and follow them up.', href: '/agents/sales/', soon: true, tone: '#ffb020' },
     { face: 'bill', name: 'Bill', role: 'Accounts', say: 'I will send your invoices and chase them.', href: '/agents/accounts/', soon: true, tone: '#22c58b' },
     { face: 'rev', name: 'Rev', role: 'Revenue operations', say: 'I will keep track of every enquiry and quote.', href: '/agents/revops/', soon: true, tone: '#c050d8' },
     { face: 'paige', name: 'Paige', role: 'Website', say: 'I will build your website.', href: '/agents/website/', soon: true, tone: '#22c3c9' },
@@ -43,7 +43,7 @@ module.exports = {
         { face: 'bella', title: 'Bella (Receptionist)', text: 'Answers your calls' },
         { face: 'iris', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
         { face: 'poppy', title: 'Poppy (Social media manager)', text: 'A week of posts every Monday' },
-        { face: 'skye', title: 'Skye (Sales assistant)', text: 'New customers found and followed up. Coming soon' },
+        { face: 'skye', title: 'Skye (Sales assistant)', text: 'Lead generation: new customers found and followed up. Coming soon' },
         { face: 'bill', title: 'Bill (Accounts)', text: 'Invoices sent and chased. Coming soon' },
         { face: 'rev', title: 'Rev (Revenue operations)', text: 'Every enquiry tracked. Coming soon' },
       ],
@@ -89,8 +89,8 @@ module.exports = {
           line: 'Iris (Personal assistant) will draft each reply. You check it and send it.',
           mock: { kind: 'draft', title: 'Inbox', rows: [['Alex (sample)', 'Can you do Thursday?', 'Draft ready']], text: 'Hi Alex, Thursday works. Does the morning suit you?', foot: 'Waiting for you to check and send' } },
         { face: 'skye', name: 'Skye', href: '/agents/sales/', soon: true,
-          say: 'Skye, find me new customers and follow up.',
-          line: 'Skye (Sales assistant) will email from your own inbox and book calls in your diary.',
+          say: 'Skye, find me new leads and follow them up.',
+          line: 'Skye (Sales assistant) does your lead generation. It finds businesses that fit, emails them from your own inbox and books calls in your diary.',
           phone: { role: 'Sales assistant', title: 'Follow-ups due', cards: [
             { rows: [['Sample Cafe', 'Replied. Call booked'], ['Example Studio', 'First email. Needs your yes'], ['Demo Lettings', 'No reply yet. Follow-up next']] },
             { top: 'For Example Studio', text: 'Hello, would a short call this week suit you?', buttons: ['Approve', 'Ask for a change'] },
@@ -153,7 +153,7 @@ module.exports = {
     {
       type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI agents for your small business, your job or your home.', cols: 3,
       items: [
-        { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, new customers, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales assistant)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
+        { icon: 'brief', title: 'For your business', text: 'All eleven agents suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales assistant)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
         { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These agents suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales assistant)', 'Lex (Legal)'] },
         { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two agents suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
       ],
