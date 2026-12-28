@@ -302,3 +302,11 @@
   .cd-page .cd-hero-tall .sub { font-size: 19px; }
   .cd-page .cd-hero-tall .flo-fig { width: min(100%, 540px); }
 }
+
+/* Dark theme: the logo is all white (Rob, 28 Dec 2026). */
+:root[data-theme="dark"] .cd-logo .cd-word, :root[data-theme="dark"] .cd-logo .cd-word span,
+:root[data-theme="dark"] .cd-logo .cd-word .cd-to, :root[data-theme="dark"] .cd-logo .cd-strap { color: #fff; }
+:root[data-theme="dark"] .cd-logo .cd-mark > rect:first-child { fill: #fff; }
+:root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
+:root[data-theme="dark"] .cd-logo .cdm-knob circle { fill: #fff; }
+:root[data-theme="dark"] .cd-logo .cdm-tick { stroke: #151235; }
