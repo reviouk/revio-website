@@ -164,7 +164,7 @@ module.exports = {
         {
           "href": "/agents/sales/",
           "icon": "handshake",
-          "title": "Skye (Sales assistant)",
+          "title": "Skye (Sales rep)",
           "text": "Will find new customers and follow up. Coming soon.",
           "meta": "See the agent"
         },
