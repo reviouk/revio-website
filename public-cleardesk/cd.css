@@ -528,9 +528,7 @@
 :root[data-theme="dark"] .cd-logo .cd-word, :root[data-theme="dark"] .cd-logo .cd-word span,
 :root[data-theme="dark"] .cd-logo .cd-word .cd-to, :root[data-theme="dark"] .cd-logo .cd-strap { color: #fff; }
 :root[data-theme="dark"] .cd-logo .cd-wm { color: #fff; }
-:root[data-theme="dark"] .cd-logo .cd-mark .cdm-bg { fill: #fff; }
-:root[data-theme="dark"] .cd-logo .cd-mark .cdm-f { fill: #151235; }
-:root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
+ :root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
 :root[data-theme="dark"] .cd-logo .cdm-knob circle { fill: #fff; }
 :root[data-theme="dark"] .cd-logo .cdm-tick { stroke: #151235; }
 
