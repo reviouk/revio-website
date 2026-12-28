@@ -542,7 +542,7 @@ function render(p) {
 <link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900${cd ? '&family=Poppins:wght@500;600;700;800' : ''}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/ai.css">
 ${cd ? '<link rel="stylesheet" href="/cd.css">' : ''}
