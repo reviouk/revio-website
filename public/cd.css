@@ -469,33 +469,36 @@
 .cd-page .ph-btns { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
 .cd-page .ph-btns span { padding: 7px 12px; border: 1px solid #c4c6d0; border-radius: 10px; font-weight: 600; }
 .cd-page .ph-btns span:first-child { border-color: #3f48d9; background: #3f48d9; color: #fff; }
-/* side by side with the agent: a whole phone in the wide tiles, one rising from
-   the bottom edge in the half tiles */
+/* Every phone rises from the bottom edge of its tile and is cut off there: wider and
+   shorter, the way a phone is shown on a card (Rob, 28 Dec 2026). */
+.cd-page .sc-has-ph .ph { width: 316px; height: 410px; padding: 9px 9px 0; border-radius: 46px 46px 0 0; box-shadow: 0 0 0 1.5px #4a4a5c, 0 -10px 40px rgba(0,0,0,.28); }
+.cd-page .sc-has-ph .ph-screen { min-height: 0; height: 100%; border-radius: 37px 37px 0 0; }
+.cd-page .sc-has-ph .sc-stage { display: flex; align-items: flex-end; min-height: 0; padding: 0 34px; }
+.cd-page .sc-wide.sc-has-ph .sc-stage { padding: 52px 40px 0; }
+.cd-page .sc-wide.sc-has-ph .ph { height: 440px; }
+.cd-page .sc-half.sc-has-ph .sc-stage { margin-top: 30px; }
+.cd-page .sc-half.sc-has-ph .ph { height: 380px; }
 .cd-page .sc-flip .ph { margin-left: auto; }
-.cd-page .sc-wide.sc-has-ph .sc-stage { display: flex; align-items: center; }
-.cd-page .sc-half.sc-has-ph .sc-stage { display: flex; align-items: flex-start; min-height: 510px; padding-bottom: 0; }
-.cd-page .sc-half .ph { position: absolute; top: 0; bottom: 0; left: 30px; padding-bottom: 0; border-radius: 46px 46px 0 0; }
-.cd-page .sc-half .ph-screen { min-height: 0; border-radius: 37px 37px 0 0; }
-.cd-page .sc-half.sc-has-ph .sc-face { right: -24px; width: 240px; height: 240px; }
+.cd-page .sc-half.sc-has-ph .sc-face { right: -24px; width: 230px; height: 230px; }
 @media (min-width: 901px) and (max-width: 1100px) {
   .cd-page .sc-wide.sc-has-ph .sc-face { width: 230px; height: 230px; right: -30px; }
   .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: auto; left: -30px; }
-  .cd-page .sc-half .ph { left: 16px; width: 250px; }
+  .cd-page .sc-half .ph { width: 270px; }
+  .cd-page .sc-half.sc-has-ph .sc-stage { padding: 0 20px; }
   .cd-page .sc-half.sc-has-ph .sc-face { width: 170px; height: 170px; right: -30px; }
 }
 /* stacked: the tiles are one column, wide enough for phone and agent together */
 @media (max-width: 900px) {
-  .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: row; align-items: flex-end; min-height: 0; padding: 0 28px 28px; }
-  .cd-page .sc-has-ph .ph { position: relative; top: auto; bottom: auto; left: auto; margin: 0; padding-bottom: 9px; border-radius: 46px; }
-  .cd-page .sc-has-ph .ph-screen { min-height: 520px; border-radius: 37px; }
-  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face { position: absolute; right: -14px; left: auto; bottom: 0; width: 290px; height: 290px; margin: 0; }
+  .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: row; justify-content: flex-start; align-items: flex-end; margin-top: 30px; padding: 0 28px; }
+  .cd-page .sc-has-ph .ph, .cd-page .sc-wide.sc-has-ph .ph, .cd-page .sc-half.sc-has-ph .ph { width: 316px; height: 400px; }
+  .cd-page .sc-wide.sc-has-ph.sc-flip .ph { margin-left: 0; }
+  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { position: absolute; right: -14px; left: auto; bottom: 0; width: 290px; height: 290px; margin: 0; }
 }
-/* narrow: phone in the middle, the agent standing under its lower corner */
+/* narrow: the phone in the middle, the agent over its lower corner */
 @media (max-width: 640px) {
-  .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: column; align-items: center; padding: 0 16px; }
-  .cd-page .sc-has-ph .ph { width: min(272px, 100%); }
-  .cd-page .sc-has-ph .ph-screen { padding-bottom: 30px; }
-  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face { position: relative; align-self: flex-end; width: 200px; height: 200px; margin: -46px -16px 0 0; }
+  .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: row; justify-content: center; padding: 0 16px; }
+  .cd-page .sc-has-ph .ph, .cd-page .sc-wide.sc-has-ph .ph, .cd-page .sc-half.sc-has-ph .ph { width: min(300px, calc(100% - 40px)); height: 380px; margin: 0 auto; }
+  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: -10px; width: 160px; height: 160px; }
 }
 
 /* ---------- the sample beside "Meet your team" ---------- */
