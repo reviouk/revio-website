@@ -10,7 +10,8 @@
 .cd-logo .cd-word span { color: var(--purple); }
 .cd-logo .cd-word span + span { margin-left: .28em; }
 .cd-logo .cd-word .cd-to { color: var(--ink); font-weight: 500; }
-.cd-logo .cd-text { display: flex; flex-direction: column; gap: 5px; }
+.cd-logo .cd-text { display: flex; flex-direction: column; gap: 6px; }
+.cd-logo .cd-wm { display: block; height: 22px; width: auto; color: var(--ink); }
 .cd-logo .cd-strap { font-family: 'Inter', -apple-system, 'Segoe UI', sans-serif; font-weight: 700; font-size: 8.5px; line-height: 1; letter-spacing: .21em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 .cd-logo .cd-word sup { font-size: 8px; letter-spacing: 0; margin-left: 1px; vertical-align: top; position: relative; top: -1px; }
 
@@ -38,6 +39,7 @@
 @media (max-width: 860px) {
   .cd-nav, .cd-topbar .navtalk { display: none; }
   .cd-logo .cd-word { font-size: 17px; }
+  .cd-logo .cd-wm { height: 18px; }
   .cd-logo .cd-strap { font-size: 7px; letter-spacing: .19em; }
   .cd-logo .cd-text { gap: 4px; }
   .cd-logo .cd-mark { width: 40px; height: 40px; }
@@ -340,8 +342,8 @@
 /* the stage: the example on one side, the agent standing over its corner */
 .cd-page .sc-stage { position: relative; flex: 1; min-height: 340px; margin-top: 26px; padding: 0 34px 30px; }
 .cd-page .sc-wide .sc-stage { margin: 0; min-height: 430px; padding: 40px; align-self: stretch; }
-.cd-page .sc-face { position: absolute; z-index: 2; right: -14px; bottom: 0; width: 260px; height: 260px; filter: drop-shadow(0 14px 22px rgba(0,0,0,.28)); pointer-events: none; }
-.cd-page .sc-wide .sc-face { width: 340px; height: 340px; right: -10px; }
+.cd-page .sc-face { position: absolute; z-index: 2; right: -14px; bottom: 0; width: 364px; height: 364px; filter: drop-shadow(0 14px 22px rgba(0,0,0,.28)); pointer-events: none; }
+.cd-page .sc-wide .sc-face { width: 476px; height: 476px; right: -10px; }
 .cd-page .sc-flip .sc-face { right: auto; left: -6px; }
 .cd-page .sc-mock { position: relative; z-index: 1; width: calc(100% - 180px); min-width: 250px; padding: 16px 18px 18px; border-radius: 20px;
   background: #fff; color: #191a2e; font-size: 14px; line-height: 1.45; text-align: left; box-shadow: 0 22px 44px rgba(0,0,0,.26); }
@@ -394,11 +396,11 @@
 .cd-page .sc-mini .sc-copy { padding: 24px 24px 0; }
 .cd-page .sc-mini h3 { font-size: 21px; }
 .cd-page .sc-mini p { font-size: 14.5px; }
-.cd-page .sc-mini .sc-face { position: static; display: block; width: 210px; height: 210px; margin: auto -8px 0 auto; padding-top: 8px; }
+.cd-page .sc-mini .sc-face { position: static; display: block; width: 294px; height: 294px; margin: auto -8px 0 auto; padding-top: 8px; }
 
 @media (max-width: 1100px) {
-  .cd-page .sc-face { width: 220px; height: 220px; }
-  .cd-page .sc-wide .sc-face { width: 270px; height: 270px; }
+  .cd-page .sc-face { width: 308px; height: 308px; }
+  .cd-page .sc-wide .sc-face { width: 378px; height: 378px; }
   .cd-page .sc-wide .sc-mock { width: min(360px, calc(100% - 140px)); }
   .cd-page .sc-wide .sc-stage { padding: 32px 28px; }
   .cd-page .sc-wide .sc-copy { padding-left: 36px; }
@@ -412,10 +414,10 @@
   .cd-page .sc-wide .sc-copy, .cd-page .sc-flip .sc-copy { order: 0; align-self: stretch; padding: 30px 28px 0; }
   .cd-page .sc-stage, .cd-page .sc-wide .sc-stage { display: flex; flex-direction: column; min-height: 0; margin-top: 24px; padding: 0 28px; }
   .cd-page .sc-mock, .cd-page .sc-wide .sc-mock, .cd-page .sc-flip .sc-mock { width: 100%; max-width: 440px; min-width: 0; margin: 0; padding-bottom: 36px; }
-  .cd-page .sc-face, .cd-page .sc-wide .sc-face, .cd-page .sc-flip .sc-face { position: relative; align-self: flex-end; left: auto; right: auto; width: 250px; height: 250px; margin: -34px -24px 0 0; }
+  .cd-page .sc-face, .cd-page .sc-wide .sc-face, .cd-page .sc-flip .sc-face { position: relative; align-self: flex-end; left: auto; right: auto; width: 350px; height: 350px; margin: -34px -24px 0 0; }
   .cd-page .sc-mini { flex-direction: row; align-items: stretch; }
   .cd-page .sc-mini .sc-copy { flex: 1; min-width: 0; padding: 24px 0 24px 28px; }
-  .cd-page .sc-mini .sc-face { align-self: flex-end; width: 190px; height: 190px; margin: 0 -16px 0 0; }
+  .cd-page .sc-mini .sc-face { align-self: flex-end; width: 266px; height: 266px; margin: 0 -16px 0 0; }
 }
 @media (max-width: 520px) {
   .cd-page .sc-copy h3, .cd-page .sc-wide .sc-copy h3 { font-size: 25px; }
@@ -474,31 +476,33 @@
 .cd-page .sc-has-ph .ph { width: 316px; height: 410px; padding: 9px 9px 0; border-radius: 46px 46px 0 0; box-shadow: 0 0 0 1.5px #4a4a5c, 0 -10px 40px rgba(0,0,0,.28); }
 .cd-page .sc-has-ph .ph-screen { min-height: 0; height: 100%; border-radius: 37px 37px 0 0; }
 .cd-page .sc-has-ph .sc-stage { display: flex; align-items: flex-end; min-height: 0; padding: 0 34px; }
-.cd-page .sc-wide.sc-has-ph .sc-stage { padding: 52px 40px 0; }
+.cd-page .sc-wide.sc-has-ph .sc-stage { padding: 80px 0 0; }
+.cd-page .sc-wide.sc-has-ph .sc-face { right: -50px; }
+.cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: auto; left: -50px; }
 .cd-page .sc-wide.sc-has-ph .ph { height: 440px; }
 .cd-page .sc-half.sc-has-ph .sc-stage { margin-top: 30px; }
 .cd-page .sc-half.sc-has-ph .ph { height: 380px; }
 .cd-page .sc-flip .ph { margin-left: auto; }
-.cd-page .sc-half.sc-has-ph .sc-face { right: -24px; width: 230px; height: 230px; }
+.cd-page .sc-half.sc-has-ph .sc-face { right: -24px; width: 322px; height: 322px; }
 @media (min-width: 901px) and (max-width: 1100px) {
-  .cd-page .sc-wide.sc-has-ph .sc-face { width: 230px; height: 230px; right: -30px; }
+  .cd-page .sc-wide.sc-has-ph .sc-face { width: 322px; height: 322px; right: -30px; }
   .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: auto; left: -30px; }
   .cd-page .sc-half .ph { width: 270px; }
   .cd-page .sc-half.sc-has-ph .sc-stage { padding: 0 20px; }
-  .cd-page .sc-half.sc-has-ph .sc-face { width: 170px; height: 170px; right: -30px; }
+  .cd-page .sc-half.sc-has-ph .sc-face { width: 238px; height: 238px; right: -30px; }
 }
 /* stacked: the tiles are one column, wide enough for phone and agent together */
 @media (max-width: 900px) {
   .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: row; justify-content: flex-start; align-items: flex-end; margin-top: 30px; padding: 0 28px; }
   .cd-page .sc-has-ph .ph, .cd-page .sc-wide.sc-has-ph .ph, .cd-page .sc-half.sc-has-ph .ph { width: 316px; height: 400px; }
   .cd-page .sc-wide.sc-has-ph.sc-flip .ph { margin-left: 0; }
-  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { position: absolute; right: -14px; left: auto; bottom: 0; width: 290px; height: 290px; margin: 0; }
+  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { position: absolute; right: -14px; left: auto; bottom: 0; width: 406px; height: 406px; margin: 0; }
 }
 /* narrow: the phone in the middle, the agent over its lower corner */
 @media (max-width: 640px) {
   .cd-page .sc-has-ph .sc-stage, .cd-page .sc-wide.sc-has-ph .sc-stage, .cd-page .sc-half.sc-has-ph .sc-stage { flex-direction: row; justify-content: center; padding: 0 16px; }
   .cd-page .sc-has-ph .ph, .cd-page .sc-wide.sc-has-ph .ph, .cd-page .sc-half.sc-has-ph .ph { width: min(300px, calc(100% - 40px)); height: 380px; margin: 0 auto; }
-  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: -10px; width: 160px; height: 160px; }
+  .cd-page .sc-has-ph.sc-tile .sc-stage .sc-face, .cd-page .sc-wide.sc-has-ph.sc-flip .sc-face { right: -10px; width: 190px; height: 190px; }
 }
 
 /* ---------- the sample beside "Meet your team" ---------- */
@@ -520,7 +524,9 @@
 /* Dark theme: the logo is all white (Rob, 28 Dec 2026). */
 :root[data-theme="dark"] .cd-logo .cd-word, :root[data-theme="dark"] .cd-logo .cd-word span,
 :root[data-theme="dark"] .cd-logo .cd-word .cd-to, :root[data-theme="dark"] .cd-logo .cd-strap { color: #fff; }
-:root[data-theme="dark"] .cd-logo .cd-mark > rect:first-child { fill: #fff; }
+:root[data-theme="dark"] .cd-logo .cd-wm { color: #fff; }
+:root[data-theme="dark"] .cd-logo .cd-mark .cdm-bg { fill: #fff; }
+:root[data-theme="dark"] .cd-logo .cd-mark .cdm-f { fill: #151235; }
 :root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
 :root[data-theme="dark"] .cd-logo .cdm-knob circle { fill: #fff; }
 :root[data-theme="dark"] .cd-logo .cdm-tick { stroke: #151235; }
