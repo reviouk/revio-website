@@ -423,7 +423,8 @@ const SECTION = {
 
 /* ------------------------------------------------------------------ hero */
 function hero(p) {
-  const badge = p.badge ? `<span class="badge">${rich(p.badge)}</span>` : '';
+  /* Over to Flo pages have no pill above the headline (Rob, 28 Dec 2026). */
+  const badge = p.badge && p.site !== 'cleardesk' ? `<span class="badge">${rich(p.badge)}</span>` : '';
   const ctas = ctaRow(p.ctas || [
     { label: 'Book a meeting', href: SITE.BOOK_URL, style: 'mint' },
     { label: 'See pricing', href: SITE.PRICING_URL, style: 'ghost' }]);
