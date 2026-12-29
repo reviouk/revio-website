@@ -123,7 +123,7 @@
         { href: 'https://overtoflo.ai/', icon: ICON.chat, img: '/img/flo/flo.webp', title: 'Over to Flo',
           blurb: 'A team of AI employees for a business of any size. Missed calls answered and social posts written.',
           label: 'AI employees',
-          items: ['Over to Flo packages from &pound;295', 'Live in days, cancel any time'] }
+          items: ['Set up yourself in minutes', 'No setup fee, cancel any time'] }
       ],
       rowsTitle: 'Every AI service',
       rows: [
@@ -142,7 +142,7 @@
         { href: '/ai-strategy/', icon: ICON.growth, title: 'AI strategy', desc: 'A one-page plan with the first three builds' },
         { href: '/funded-ai-projects/', icon: ICON.data, title: 'Funded AI projects', desc: 'R&amp;D relief, KTP, grants' },
         { href: '/ai-roi-calculator/', icon: ICON.growth, title: 'AI ROI calculator', desc: 'What it would return for you' },
-        { href: 'https://overtoflo.ai/pricing/', icon: ICON.grid, title: 'Over to Flo pricing', desc: 'Flo Solo, Team and Business' },
+        { href: 'https://overtoflo.ai/pricing/', icon: ICON.grid, title: 'Over to Flo pricing', desc: 'One employee or a bundle' },
         { href: '/ai-services/', icon: ICON.grid, title: 'All AI services', desc: 'The whole list, with prices' }
       ]
     },
