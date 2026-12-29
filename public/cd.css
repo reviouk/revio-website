@@ -807,3 +807,18 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 /* ---------- Ticks in lists: a plain tick, yellow on dark and deep purple on light (Rob, 29 Dec 2026) ---------- */
 .cd-page .checks li::before, .cd-page .section-deep .checks li::before, .cd-page .hero .checks li::before { content: ""; position: absolute; left: 5px; top: 4px; width: 7px; height: 13px; border: solid #3b34a8; border-width: 0 3px 3px 0; border-radius: 0; background: none; transform: rotate(42deg); }
 :root[data-theme="dark"] .cd-page .checks li::before { border-color: #ffd054; }
+
+/* ---------- Light sections and yellow headings on the dark site (Rob picked number 1, 29 Dec 2026) ----------
+   A light section turns the colours round for everything inside it. In the light theme it is simply the pale wash. */
+.cd-page .section-light { background: #f6f7fb; }
+:root[data-theme="dark"] .cd-page .section-light {
+  --ink: #0b081c; --ink-2: #0b081c; --muted: #565b70; --prose-ink: #2b2e3d;
+  --bg: #f6f7fb; --page: #f6f7fb; --wash: #f6f7fb; --panel: #fff; --line: #e2e4ee; --tile: rgba(11,8,28,.05);
+  --purple: #4a45d6; --mint-ink: #0b7f57; color: #0b081c;
+}
+:root[data-theme="dark"] .cd-page .section-light h2, :root[data-theme="dark"] .cd-page .section-light h3 { color: #0b081c; }
+:root[data-theme="dark"] .cd-page .page-hero h1 em, :root[data-theme="dark"] .cd-page h1 em.mint { color: #ffd054; }
+:root[data-theme="dark"] .cd-page .kicker { color: #ffd054; }
+:root[data-theme="dark"] .cd-page .section-light .kicker { color: #0b7f57; }
+:root[data-theme="dark"] .cd-page .section-light .checks li::before { border-color: #3b34a8; }
+.cd-page .section-light .flo-say { background: #fff; color: #0b081c; border-color: #e2e4ee; }

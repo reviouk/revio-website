@@ -123,7 +123,7 @@ module.exports = {
       ],
     },
     {
-      type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
+      type: 'tasks', id: 'jobs', tone: 'light', h2: 'Jobs you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in a <a href="/book/">demo</a>.',
       groups: require('../../jobs'),
     },
@@ -137,7 +137,7 @@ module.exports = {
       ],
     },
     {
-      type: 'split', reverse: true,
+      type: 'split', reverse: true, tone: 'light',
       kicker: 'Waiting for your approval',
       h2: 'Anything that needs you waits in one place.',
       body: [

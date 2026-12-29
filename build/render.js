@@ -209,7 +209,7 @@ const head2 = (s, opts = {}) => {
 const paras = (arr, cls = '') => (arr || []).map((p) => `<p class="${cls}">${rich(p)}</p>`).join('');
 const wrapCls = (s) => (s.narrow ? 'wrap wrap-narrow' : 'wrap');
 const secCls = (s, extra = '') => {
-  const tone = { wash: 'section-wash', deep: 'section-deep', plain: '' }[s.tone || 'plain'];
+  const tone = { wash: 'section-wash', deep: 'section-deep', light: 'section-light', plain: '' }[s.tone || 'plain'];
   return ['ai-sec', tone, s.tight ? 'tight' : '', extra].filter(Boolean).join(' ');
 };
 
@@ -516,7 +516,8 @@ function render(p) {
   const sections = list.map((s, i) => {
     const fn = SECTION[s.type];
     if (!fn) throw new Error(`${p.slug}: unknown section type "${s.type}"`);
-    let out = fn(s);
+    // Questions are always a light section on the Over to Flo site.
+    let out = fn(cd && s.type === 'faq' ? { ...s, tone: 'light' } : s);
     const next = list[i + 1];
     if (p.meetingRows !== false && MEETING_AFTER.has(s.type) && !(s.ctas && s.ctas.length) && !(next && ['cta', 'band', 'booking', 'form'].includes(next.type))) {
       out += `<div class="meeting-row"><div class="wrap reveal"><p>${rich(s.meetingText || 'Not sure which of these fits? Twenty minutes on a call usually settles it.')}</p>${ctaRow([{ label: 'Book a meeting', href: SITE.BOOK_URL, style: 'mint' }])}</div></div>`;
