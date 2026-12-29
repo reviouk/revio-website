@@ -669,3 +669,30 @@
 .cd-page .cta-band::after { content: none; }
 .cd-page .cta-band h2 { max-width: 30ch; }
 .cd-page .cta-band p { color: rgba(255, 255, 255, .86); }
+
+/* ---------- jobs in tabs (build/blocks/tasks.js) ---------- */
+.tk { margin-top: 34px; }
+.tk-tabs { display: flex; flex-wrap: wrap; gap: 6px 34px; border-bottom: 1px solid var(--line); margin-bottom: 30px; }
+.tk-tabs[hidden], .tk-panel[hidden] { display: none; }
+.tk-tabs button { padding: 12px 0 14px; margin-bottom: -1px; border: 0; border-bottom: 3px solid transparent; background: none; font-family: var(--fh); font-size: 18px; font-weight: 600; color: var(--muted); cursor: pointer; }
+.tk-tabs button:hover { color: var(--ink); }
+.tk-tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--purple); }
+.tk-tabs button:focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; border-radius: 4px; }
+.tk-panel h3 { margin: 26px 0 14px; }
+.tk-on .tk-panel h3 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.tk-panel ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 26px; }
+.tk-job { display: flex; flex-direction: column; gap: 14px; color: var(--ink); text-decoration: none; }
+.tk-job img { width: 72px; height: 72px; border-radius: 50%; background: var(--tile); object-fit: cover; }
+.tk-job > span { display: flex; flex-direction: column; gap: 5px; }
+.tk-job strong { font-family: var(--fh); font-size: 18px; line-height: 1.35; font-weight: 600; }
+.tk-job:hover strong { color: var(--purple); }
+.tk-job:focus-visible { outline: 2px solid var(--purple); outline-offset: 6px; border-radius: 10px; }
+.tk-who, .tk-soon { font-size: 14px; color: var(--muted); }
+@media (max-width: 1000px) { .tk-panel ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) {
+  .tk-tabs { gap: 0 22px; flex-wrap: nowrap; justify-content: space-between; }
+  .tk-tabs button { font-size: 15.5px; text-align: left; }
+  .tk-panel ul { grid-template-columns: 1fr; gap: 22px; }
+  .tk-job { flex-direction: row; align-items: center; }
+  .tk-job img { flex: none; width: 64px; height: 64px; }
+}

@@ -418,6 +418,7 @@ const SECTION = {
   calculator(s) { return require('./blocks/calculator')(s, SITE, { rich, esc, head2, secCls }); },
   booking(s) { return require('./blocks/booking')(s, SITE, { rich, esc, head2, secCls }); },
   prices(s) { return require('./blocks/prices')(s, SITE, { rich, esc, head2, secCls, icon }); },
+  tasks(s) { return require('./blocks/tasks')(s, SITE, { rich, esc, head2, secCls }); },
   flow(s) { return require('./blocks/flow')(s, SITE, { rich, esc, head2, secCls, icon }); },
   showcase(s) { return require('./blocks/showcase')(s, SITE, { rich, esc, head2, secCls }); },
 };
@@ -563,8 +564,8 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261229" defer></script>
-<script src="/ai.js?v=20261227b" defer></script>
+<script src="/partials.js?v=20261229b" defer></script>
+<script src="/ai.js?v=20261229b" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>
 </html>

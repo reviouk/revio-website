@@ -1,6 +1,3 @@
-const S = require('../../site');
-const P = S.PRICE;
-const C = S.CLEARDESK;
 
 /* The Over to Flo booking page: a short, friendly demo with a person. Same
    Microsoft Bookings diary as the main site, no links back to it. */
@@ -21,14 +18,40 @@ module.exports = {
   heroProof: ['Microsoft Teams or a phone call, your choice', 'Free, no obligation', 'With a real person'],
   meetingRows: false,
   sections: [
-    { type: 'booking', kicker: 'The diary', h2: 'Choose a slot.', lede: 'Times are shown in your own time zone. The invitation arrives by email the moment you book.' },
     {
-      type: 'cards', kicker: 'In the demo', h2: 'What we will show you.', cols: 3,
+      type: 'cards', id: 'start', h2: 'What brings you here?', cols: 3,
       items: [
-        { icon: 'phone', title: 'Bella and Poppy at work', text: 'Bella answering a call, and Poppy writing a week of posts in your own voice.' },
-        { icon: 'clock', title: 'What is coming', text: 'Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto, and what is next for Poppy.' },
-        { icon: 'tick', title: 'You stay in charge', text: 'How "How much it does alone" and "Waiting for your approval" work on your phone.' },
+        { href: '#diary', face: 'bella', title: 'I have a job in mind', text: 'Tell us about it when you book. We will show you which employee does it, and how.', meta: 'Pick a time' },
+        { href: '#diary', face: 'rev', title: 'I am choosing for my team', text: 'Bring the others along. You see it live and everyone can ask their own questions.', meta: 'Pick a time' },
+        { href: '/#agents', face: 'poppy', title: 'I would like to look round first', text: 'Meet all twelve employees and see an example of what each one does.', meta: 'Meet the employees' },
       ],
+      note: 'Have a quick question? Open the chat in the corner of this page. It answers at any time.',
+    },
+    { type: 'booking', tone: 'wash', kicker: 'The diary', h2: 'Choose a time.', lede: 'Times are shown in your own time zone. The invitation arrives by email the moment you book.' },
+    {
+      type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
+      lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in the demo.',
+      groups: [
+        { title: 'Marketing and content', jobs: [
+          ['poppy', 'Write a week of social posts in your voice'], ['poppy', 'Suggest a photo for every post'],
+          ['ellie', 'Turn your news into a newsletter'], ['ellie', 'Welcome new leads by email'],
+          ['paige', 'Build a website of up to five pages'], ['finn', 'Check your website every week'],
+          ['finn', 'Help you show up in search and AI answers'], ['ellie', 'Get back in touch with past customers'],
+        ] },
+        { title: 'Admin, day to day', jobs: [
+          ['bella', 'Answer the calls you miss'], ['bella', 'Reply to visitors on your website chat'],
+          ['iris', 'Sort your inbox and draft the replies'], ['iris', 'Keep your diary in order'],
+          ['bill', 'Send invoices and chase the late ones'], ['lex', 'Draft simple agreements in plain English'],
+          ['roberto', 'Write a job advert'], ['roberto', 'Put applications in order for you'],
+        ] },
+        { title: 'Sales and growth', jobs: [
+          ['skye', 'Find businesses that suit yours'], ['skye', 'Email them from your own inbox and follow up'],
+          ['skye', 'Book calls in your diary'], ['bella', 'Take the details of every new enquiry'],
+          ['rev', 'Keep track of every enquiry and quote'], ['ellie', 'Follow up a quote that has gone quiet'],
+          ['bill', 'Remind customers at 7, 14 and 21 days'], ['tally', 'Send you a plain report every Monday'],
+        ] },
+      ],
+      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       type: 'steps', tone: 'wash', kicker: 'How it goes', h2: 'Three easy steps.',
@@ -46,12 +69,6 @@ module.exports = {
         { q: 'Can I ask about an employee that is coming soon?', a: 'Yes. Say which one when you book and we will tell you what we can, and let you know when it is ready.' },
         { q: 'What if I need to move it?', a: 'The booking email has a reschedule link. Use it as often as you need.' },
       ],
-    },
-    {
-      type: 'cta', h2: 'Rather read the prices first?',
-      text: 'See pricing, or meet the employees. No form to fill in.',
-      ctas: [{ label: 'See pricing', href: C.PRICING_URL, style: 'mint' }, { label: 'Meet the employees', href: '/#agents', style: 'ghost' }],
-      note: 'Cancel any time.',
     },
   ],
 };

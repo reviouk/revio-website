@@ -265,6 +265,25 @@
     }
   }
 
+  /* ---------- jobs in tabs (build/blocks/tasks.js) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tabs]'), function (box) {
+    var bar = box.querySelector('.tk-tabs'), tabs = [].slice.call(bar.children), panels = tabs.map(function (t) { return document.getElementById(t.getAttribute('aria-controls')); });
+    var show = function (n, focus) {
+      tabs.forEach(function (t, i) { var on = i === n; t.setAttribute('aria-selected', on ? 'true' : 'false'); t.tabIndex = on ? 0 : -1; panels[i].hidden = !on; });
+      if (focus) tabs[n].focus();
+    };
+    bar.setAttribute('role', 'tablist'); bar.hidden = false; box.classList.add('tk-on');
+    tabs.forEach(function (t, i) {
+      t.setAttribute('role', 'tab'); panels[i].setAttribute('role', 'tabpanel'); panels[i].setAttribute('aria-labelledby', t.id);
+      t.addEventListener('click', function () { show(i); });
+      t.addEventListener('keydown', function (e) {
+        var to = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+        if (to !== null) { e.preventDefault(); show((to + tabs.length) % tabs.length, true); }
+      });
+    });
+    show(0);
+  });
+
   /* ---------- booking embed ---------- */
   var book = document.querySelector('.ai-book[data-src]');
   if (book) {
@@ -287,7 +306,7 @@
      untouched. */
   var stillPlease = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (!stillPlease) {
-    var FACE = /^(.*\/img\/(?:agents|flo)\/[a-z]+(?:-s)?)\.webp(\?.*)?$/;
+    var FACE = /^(.*\/img\/(?:agents|flo)\/[a-z]+(?:-[sm])?)\.webp(\?.*)?$/;
     var seen = typeof WeakSet === 'function' ? new WeakSet() : null;
     var onScreen = typeof IntersectionObserver === 'function'
       ? new IntersectionObserver(function (list) {
