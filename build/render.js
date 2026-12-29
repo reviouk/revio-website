@@ -544,7 +544,7 @@ function render(p) {
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg' : '/assets/og/default.png')}">
-<link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg?v=2' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png?v=2">' : ''}
+<link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg?v=3' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png?v=3">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900${cd ? '&family=Poppins:wght@500;600;700;800' : ''}&display=swap" rel="stylesheet">
