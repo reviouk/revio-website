@@ -232,7 +232,7 @@ module.exports = {
       "items": [
         {
           "q": "Do I need to set anything up?",
-          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business once (it can read your website), and forward your missed calls. There is nothing to install and nobody has to visit."
+          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business (it can read your website), and forward your missed calls. There is nothing to install and nobody has to visit."
         },
         {
           "q": "Do I need a new phone number?",

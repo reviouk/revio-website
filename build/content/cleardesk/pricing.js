@@ -55,7 +55,7 @@ module.exports = {
           { key: 'finn', name: 'Finn (SEO specialist)', href: '/agents/search/', status: 'soon', text: 'Will check your website every week, fix what it finds and show which searches bring people to you.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'tally', name: 'Tally (Data analyst)', href: '/agents/data/', status: 'soon', text: 'Will tell you what visitors do on your website, with a plain report every Monday.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'lex', name: 'Lex (Legal)', href: '/agents/legal/', status: 'soon', text: 'Will draft simple agreements and explain contracts in plain English.', price: { gbp: 15, usd: 19, eur: 18 } },
-          { key: 'roberto', name: 'Roberto (HR and recruitment)', href: '/agents/recruitment/', status: 'soon', text: 'Will write your job adverts, put applications in order and get interviews booked.', price: null },
+          { key: 'roberto', name: 'Roberto (HR and recruitment)', href: '/agents/recruitment/', status: 'soon', text: 'Will write your job adverts, keep every application in one list and get interviews booked.', price: null },
         ],
         bundlesTitle: 'Bundles: the whole team in every one',
         bundlesText: 'Every bundle includes all twelve employees, with Iris (Personal assistant) and Roberto (HR and recruitment) coming soon. They differ by how much you use: the minutes of calls Bella answers and the texts your employees send to your customers. Each bundle opens when all of its employees are working. Flo, the brain behind the team, is built in to every bundle.',

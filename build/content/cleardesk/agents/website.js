@@ -173,7 +173,7 @@ module.exports = {
         },
         {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business once and choose your domain."
+          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and choose your domain."
         },
         {
           "q": "Will the website be on my own domain?",

@@ -420,6 +420,7 @@ const SECTION = {
   prices(s) { return require('./blocks/prices')(s, SITE, { rich, esc, head2, secCls, icon }); },
   tasks(s) { return require('./blocks/tasks')(s, SITE, { rich, esc, head2, secCls }); },
   flow(s) { return require('./blocks/flow')(s, SITE, { rich, esc, head2, secCls, icon }); },
+  fit(s) { return require('./blocks/fit')(s, SITE, { rich, esc, head2, secCls, ctaRow }); },
   showcase(s) { return require('./blocks/showcase')(s, SITE, { rich, esc, head2, secCls }); },
 };
 

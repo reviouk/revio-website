@@ -204,7 +204,7 @@ module.exports = {
       "items": [
         {
           "q": "Do I need to set anything up?",
-          "a": "A few minutes of it, and you do it yourself. You sign up and tell Flo about your business once. Flo can read your website. Poppy then uses it every week."
+          "a": "A few minutes of it, and you do it yourself. You sign up and tell Flo about your business. Flo can read your website. Poppy then uses it every week."
         },
         {
           "q": "Will Poppy post for me?",

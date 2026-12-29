@@ -198,7 +198,7 @@ module.exports = {
         },
         {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business once and sign in with Google."
+          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and sign in with Google."
         },
         {
           "q": "Do I need a Google account?",

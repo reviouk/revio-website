@@ -3,10 +3,16 @@ Over to Flo website facts v1
 ## Hand it over. Over to Flo. (https://overtoflo.ai/)
 Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the employees you need, set them up in minutes and stay in charge from your phone.
 Four steps, all done by you.
-- Tell Flo about you: Tell Flo about yourself once. It can read your website to save you typing. Every employee uses what it learns.
+- Tell Flo about you: Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.
 - Pick your employees: Choose the employees you want, one at a time. Add another whenever you like.
 - Decide how much each does alone: Every employee has a setting called "How much it does alone". You choose it employee by employee.
 - Say yes from your phone: When an employee needs your approval, it waits for you on your phone. One tap and it carries on.
+Jobs you can hand over.
+Pick a part of your business and see who takes care of what. Ask us about any of them in a demo.
+- Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Turn your news into a newsletter (Ellie); Welcome new leads by email (Ellie); Build a website of up to five pages (Paige); Check your website every week (Finn); Help you show up in search and AI answers (Finn); Get back in touch with past customers (Ellie)
+- Admin, day to day: Answer the calls you miss (Bella); Reply to visitors on your website chat (Bella); Sort your inbox and draft the replies (Iris); Keep your diary in order (Iris); Send invoices and chase the late ones (Bill); Draft simple agreements in plain English (Lex); Write a job advert (Roberto); Keep every application in one list (Roberto)
+- Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
+Bella and Poppy are ready now. The others are coming soon.
 You decide how much each employee does alone.
 Each employee has the same setting, with three choices. Change it whenever you like.
 - Asks me first: The employee does the work, then waits for your approval before anything goes out.
@@ -15,16 +21,14 @@ Each employee has the same setting, with three choices. Change it whenever you l
 Anything that needs you waits in one place.
 When an employee has something that needs your approval, it appears under "Waiting for your approval" on your phone. A post from Poppy is one example.
 Read it, say yes, or ask for a change. If you would rather an employee did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.
-AI employees for your business, your job or your home.
-- For your business: All twelve employees suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors, the paperwork and the hiring.
-- For your job: Working for yourself or building a name in a job? These employees suit you.
-- For your home: Home life has admin too. Two employees suit it.
+Is Over to Flo right for you?
+It suits trades, salons, shops, cafes, trainers, consultants, lettings and accountancy practices. It also suits people who work for themselves.
 Meet your team before you sign up.
 When you start, you meet your team first. You also see a real post that Poppy has written for you.
 You see all of it before you are asked for your contact details. Look first, then decide.
 Questions people ask before they start.
 Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.
-Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself once, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
+Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
 Q: Which employees work today? A: Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 Q: Can I stop whenever I want? A: Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.
@@ -68,10 +72,6 @@ What brings you here?
 Have a quick question? Open the chat in the corner of this page. It answers at any time.
 Jobs you can hand over.
 Pick a part of your business and see who takes care of what. Ask us about any of them in the demo.
-- Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Turn your news into a newsletter (Ellie); Welcome new leads by email (Ellie); Build a website of up to five pages (Paige); Check your website every week (Finn); Help you show up in search and AI answers (Finn); Get back in touch with past customers (Ellie)
-- Admin, day to day: Answer the calls you miss (Bella); Reply to visitors on your website chat (Bella); Sort your inbox and draft the replies (Iris); Keep your diary in order (Iris); Send invoices and chase the late ones (Bill); Draft simple agreements in plain English (Lex); Write a job advert (Roberto); Put applications in order for you (Roberto)
-- Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
-Bella and Poppy are ready now. The others are coming soon.
 Three easy steps.
 - Pick a time: Choose a day and time. The details arrive by email.
 - Have a look: We show you the employees and answer your questions. Bring anything you like.
@@ -104,7 +104,7 @@ Bill suits a business that does the work and then has to ask for the money. Bill
 - A good fit: 
 Questions about Bill.
 Q: When will it be ready? A: We do not have a date to give you yet. Use "Tell me when it is ready" and we will contact you once it is working.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business once.
+Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business.
 Q: Will the reminders upset my customers? A: They are polite. With "Asks me first" you see each one before it goes, so nothing leaves without your approval.
 Q: Does Bill give tax, investment or lending advice? A: No. Bill does not give tax, investment or lending advice. It sends invoices and reminders and summarises your numbers.
 Q: Can I stop it? A: Yes. Move the setting back to "Asks me first", or cancel any time.
@@ -207,7 +207,7 @@ Who Poppy is for.
 Poppy suits a business or a job that wants to be seen without writing every post. Poppy is for a business or a job, not for personal use.
 - A good fit: 
 Questions about Poppy.
-Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up and tell Flo about your business once. Flo can read your website. Poppy then uses it every week.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up and tell Flo about your business. Flo can read your website. Poppy then uses it every week.
 Q: Will Poppy post for me? A: Not yet. Today approved posts are ready to copy and post to Facebook, Instagram, LinkedIn or Google Business Profile. Posting by itself is coming later, one network at a time.
 Q: Does Poppy make videos or adverts? A: Not yet. Short videos are coming soon with Poppy with video, which will include 8 videos a month. Poppy will also write adverts for Facebook and Instagram, for you to place in your own advert account.
 Q: Will it make things up? A: No. Poppy never invents prices, offers, reviews or facts. It uses what you have told it.
@@ -272,7 +272,7 @@ Who Bella is for.
 Bella is for businesses that miss calls because the work comes first.
 - A good fit: 
 Questions about Bella.
-Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business once (it can read your website), and forward your missed calls. There is nothing to install and nobody has to visit.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business (it can read your website), and forward your missed calls. There is nothing to install and nobody has to visit.
 Q: Do I need a new phone number? A: No. Bella can answer on the number you already have: you forward the calls you miss, and callers ring the same number they always have. Bella also gets a UK number of its own, which you can give out if you want Bella to answer every call to it.
 Q: How do I put the chat on my website? A: Copy one line from My Flo and paste it into your website, or send it to whoever looks after it. The chat only works on the websites you list.
 Q: Is the website chat extra? A: No. It is included with Bella.
@@ -282,10 +282,10 @@ Q: What if it does not know the answer? A: It answers the usual questions from w
 Q: Can I stop it? A: Yes. Tell it you are away, pause it from your phone, or cancel any time. You can also change your opening hours and areas from your phone.
 
 ## Need a new starter? Hand it to Roberto. (https://overtoflo.ai/agents/recruitment/)
-Roberto is getting ready to write your job advert, put the applications in order and get the interviews in your diary. You decide who to meet and who to hire. Tell us you are interested and we will let you know when it is ready.
+Roberto is getting ready to write your job advert, keep every application in one list and get the interviews in your diary. You decide who to meet and who to hire. Tell us you are interested and we will let you know when it is ready.
 What Roberto will do for you.
 - Writes the job advert: Tell it who you need. It will write the advert, ready for you to check and post.
-- Puts applications in order: Every application in one list, next to the things you said matter for the job.
+- Keeps applications together: Every application in one list, next to the things you said matter for the job.
 - Drafts your replies: A reply for every applicant, for you to check before it goes.
 - Books the interviews: Offers times that suit your diary and sends a reminder.
 - Prepares your questions: Interview questions for the job, the same set for everyone you meet.
@@ -293,17 +293,17 @@ What Roberto will do for you.
 How it will work.
 - Say who you need: The job, the hours, the pay and what matters most.
 - Check the advert: Change anything you like, then post it where you want it seen.
-- See who applied: One list, in order, with the reasons next to each name.
+- See who applied: One list, showing how each person meets what you asked for.
 - Choose who to meet: Roberto will get the interviews booked. The hiring is up to you.
 People decide about people.
 - You make every decision: Roberto will never turn anyone down or offer anyone a job. That is always you.
-- Only what matters for the job: Applications are compared with the list you wrote, and you can see why each one sits where it does.
+- Only what matters for the job: Each application is set against the list you wrote, in the person's own words.
 - Nothing goes without your approval: Adverts and replies wait for you to read them first.
 Who Roberto is for.
 Roberto suits a business that hires without an HR department.
 - A good fit: 
 Questions about Roberto.
-Q: Will it decide who gets the job? A: No. Roberto will put applications in order and show you why. You decide who to meet and who to hire.
+Q: Will it decide who gets the job? A: No. Roberto will show you how each person meets what you asked for. You decide who to meet and who to hire.
 Q: Does it give employment law advice? A: No. Roberto will help with the everyday work of hiring. For advice about employment law, speak to a qualified adviser.
 Q: How is it different from Lex? A: Roberto will help you find and welcome new people. Lex (Legal) will draft simple agreements and explain contracts in plain English.
 
@@ -379,7 +379,7 @@ Who Finn is for.
 Finn suits a business that wants to be found by local customers. Finn is for a business.
 - A good fit: 
 Questions about Finn.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business once and sign in with Google.
+Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and sign in with Google.
 Q: Do I need a Google account? A: Yes. If you do not have one, Finn shows you how to make one with your own email address. Google asks you to make it yourself.
 Q: Will it fix my website? A: On a website Paige built, Finn fixes what it finds. On any other website, Finn gives you the exact fix to make.
 Q: Will it get me to the top of Google? A: Nobody can promise a ranking, and Finn does not. It does the work: weekly checks, articles and review requests.
@@ -405,7 +405,7 @@ Who Paige is for.
 Paige suits a business that needs a simple website without a project. Paige is for a business.
 - A good fit: 
 Questions about Paige.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business once and choose your domain.
+Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and choose your domain.
 Q: Will the website be on my own domain? A: Yes. It will live on your own domain, so the address is yours.
 Q: How big will the website be? A: Up to five pages. For example a home page, what you do, about you, your prices and how to reach you, with an enquiry form and a chat.
 Q: Can I ask for a change? A: Yes. Tell Paige what to change and it will make the change. With "Asks me first" you see it before it goes live.

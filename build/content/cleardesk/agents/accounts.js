@@ -173,7 +173,7 @@ module.exports = {
         },
         {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business once."
+          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
         },
         {
           "q": "Will the reminders upset my customers?",

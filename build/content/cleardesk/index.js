@@ -37,7 +37,7 @@ module.exports = {
     {
       /* The animated picture: twelve employees round Flo, the built-in brain in the middle. */
       type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Twelve AI employees.',
-      lede: 'Flo is the brain behind the team. It learns your business once and briefs every employee.',
+      lede: 'Flo is the brain behind the team. It gets to know your business, looks at what has been done every day, and gives every employee the same up-to-date picture.',
       hub: { face: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
       incoming: [
@@ -112,17 +112,23 @@ module.exports = {
         { face: 'rev', href: '/agents/revops/', soon: true, say: 'Rev, show me where the money is.', line: 'Rev (Revenue operations) will keep track of every enquiry and quote.' },
         { face: 'tally', href: '/agents/data/', soon: true, say: 'Tally, what are visitors doing?', line: 'Tally (Data analyst) will send a plain report every Monday.' },
         { face: 'lex', href: '/agents/legal/', soon: true, say: 'Lex, draft me a simple agreement.', line: 'Lex (Legal) will draft it in plain English. Lex is not a solicitor.' },
-        { face: 'roberto', href: '/agents/recruitment/', soon: true, say: 'Roberto, write me a job advert.', line: 'Roberto (HR and recruitment) will put applications in order. You choose who to meet.' },
+        { face: 'roberto', href: '/agents/recruitment/', soon: true, say: 'Roberto, write me a job advert.', line: 'Roberto (HR and recruitment) will keep every application in one list. You choose who to meet.' },
       ],
     },
     {
       type: 'steps', tone: 'wash', kicker: 'How it works', h2: 'Four steps, all done by you.',
       items: [
-        { title: 'Tell Flo about you', text: 'Tell Flo about yourself once. It can read your website to save you typing. Every employee uses what it learns.' },
+        { title: 'Tell Flo about you', text: 'Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.' },
         { title: 'Pick your employees', text: 'Choose the employees you want, one at a time. Add another whenever you like.' },
         { title: 'Decide how much each does alone', text: 'Every employee has a setting called "How much it does alone". You choose it employee by employee.' },
         { title: 'Say yes from your phone', text: 'When an employee needs your approval, it waits for you on your phone. One tap and it carries on.' },
       ],
+    },
+    {
+      type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
+      lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in a <a href="/book/">demo</a>.',
+      groups: require('../../jobs'),
+      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each employee does alone.', cols: 3,
@@ -145,12 +151,22 @@ module.exports = {
       image: { src: '/img/agents/poppy.webp', tone: '#f04e6e', alt: 'Poppy, the social media manager', say: 'This week&rsquo;s posts are ready. Shall I go ahead?' },
     },
     {
-      type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI employees for your business, your job or your home.', cols: 3,
-      items: [
-        { icon: 'brief', title: 'For your business', text: 'All twelve employees suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors, the paperwork and the hiring.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)', 'Roberto (HR and recruitment)'] },
-        { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These employees suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Lex (Legal)'] },
-        { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two employees suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
-      ],
+      /* In place of the three "Who it is for" cards (Rob, 29 Dec 2026). No list of what it cannot do: other needs get a link. */
+      type: 'fit', tone: 'wash', h2: 'Is Over to Flo right for you?',
+      lede: 'It suits trades, salons, shops, cafes, trainers, consultants, lettings and accountancy practices. It also suits people who work for themselves.',
+      yes: { title: 'Yes, when', items: [
+        'You do the work and the admin too',
+        'Calls and messages come in while you are busy',
+        'You mean to post every week, and the week gets away from you',
+        'You want to start with one employee and add more later',
+        'You want to be asked first, or have the job simply done',
+        'You want one clear monthly price',
+      ] },
+      other: { title: 'Need something else?', items: [
+        { title: 'AI built around your own systems', text: 'For larger companies, or a job no ready-made employee covers.', meta: 'See REVIO', href: 'https://revio.agency/' },
+        { title: 'Sales outreach that runs all by itself', text: 'New customers found and contacted without you checking each message.', meta: 'See LeadSignal', href: 'https://lead-signal.ai/' },
+      ] },
+      ctas: [{ label: 'Meet the employees', href: '#agents', style: 'mint' }, { label: 'See the prices', href: '/pricing/', style: 'dark' }],
     },
     {
       type: 'split',
@@ -173,7 +189,7 @@ module.exports = {
       type: 'faq', kicker: 'Straight answers', h2: 'Questions people ask before they start.',
       items: [
         { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
-        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
+        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
         { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.' },
