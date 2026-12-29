@@ -110,7 +110,7 @@ module.exports = {
       "h2": "A simple Monday routine.",
       "items": [
         {
-          "title": "Tell Flo about your business, once",
+          "title": "Tell Flo about your business",
           "text": "Poppy uses it to write about the right things in the right voice. Flo can read your website."
         },
         {

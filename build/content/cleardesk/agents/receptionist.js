@@ -142,7 +142,7 @@ module.exports = {
           "text": "Create your account for your business."
         },
         {
-          "title": "Tell Flo about you, once",
+          "title": "Tell Flo about your business",
           "text": "Add your opening hours, your areas and the usual questions. Flo can read your website to learn the rest."
         },
         {
