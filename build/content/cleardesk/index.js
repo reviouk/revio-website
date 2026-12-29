@@ -57,15 +57,6 @@ module.exports = {
       note: 'Bella and Poppy are working today. The others are coming soon.',
     },
     {
-      type: 'cards', id: 'brain', kicker: 'Built in', h2: 'Meet Flo, the brain behind your team.', cols: 3,
-      lede: 'Flo is not an employee you buy. It is built in to every employee and every bundle.',
-      items: [
-        { icon: 'doc', title: 'Learns your business', text: 'You tell Flo about your business once. It can read your website too.' },
-        { icon: 'chat', title: 'Briefs the team', text: 'Flo briefs every employee. Each one starts with what Flo knows about your business, so you never explain it twice.' },
-        { icon: 'shield', title: 'Keeps watch', text: 'Flo keeps watch over the team. Anything that needs you waits in one place, under "Waiting for your yes", and Flo tells you with one text or email.' },
-      ],
-    },
-    {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
       type: 'showcase', id: 'agents', h2: 'Tell your AI employees what you need.',
       lede: 'Bella and Poppy are working today. The other employees are coming soon.',
