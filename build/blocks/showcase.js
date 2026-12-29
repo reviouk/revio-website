@@ -11,14 +11,27 @@
  * Names in them are obvious samples. Colours per agent are in cd.css. */
 /* A sample beside a block of text (split block, "sample"): the agent large in
  * its colour, one example post card, and the team's faces underneath. */
+/* Every face links to its employee's page. */
+const PAGE = { flo: 'flo', bella: 'receptionist', iris: 'personal-assistant', poppy: 'marketing', ellie: 'email', skye: 'sales',
+  bill: 'accounts', rev: 'revops', paige: 'website', finn: 'search', tally: 'data', lex: 'legal' };
+const NAME = { flo: 'Flo', bella: 'Bella', iris: 'Iris', poppy: 'Poppy', ellie: 'Ellie', skye: 'Skye', bill: 'Bill', rev: 'Rev',
+  paige: 'Paige', finn: 'Finn', tally: 'Tally', lex: 'Lex' };
+const pageOf = (f) => (PAGE[f] ? '/agents/' + PAGE[f] + '/' : null);
+
 function sample(o, u) {
   const { rich, esc } = u;
-  return `<div class="sc-try reveal"><div class="sc-tile sc-${esc(o.face)}" aria-hidden="true">` +
+  const face = (f) => `<img src="/img/agents/${esc(f)}-s.webp" alt="" width="48" height="48" loading="lazy" decoding="async">`;
+  const own = pageOf(o.face);
+  return `<div class="sc-try reveal">` +
+    (own ? `<a class="sc-try-a" href="${esc(own)}" aria-label="See ${esc(NAME[o.face] || o.face)}">` : '') +
+    `<div class="sc-tile sc-${esc(o.face)}" aria-hidden="true">` +
     `<div class="sc-mock"><div class="sc-bar"><b>${rich(o.title)}</b><span>Sample</span></div>` +
     `<div class="sc-photo"><span>${rich(o.photo)}</span></div><p class="sc-text">${rich(o.text)}</p>` +
     `<div class="sc-btns">${o.buttons.map((b) => `<span>${rich(b)}</span>`).join('')}</div></div>` +
     `<img class="sc-face" src="/img/agents/${esc(o.face)}.webp" alt="" width="380" height="380" loading="lazy" decoding="async"></div>` +
-    `<div class="sc-team" role="img" aria-label="${esc(o.teamAlt)}">${o.team.map((f) => `<img src="/img/agents/${esc(f)}-s.webp" alt="" width="48" height="48" loading="lazy" decoding="async">`).join('')}</div></div>`;
+    (own ? '</a>' : '') +
+    `<ul class="sc-team" aria-label="${esc(o.teamAlt)}">${o.team.map((f) => `<li>${pageOf(f)
+      ? `<a href="${esc(pageOf(f))}" aria-label="${esc(NAME[f] || f)}">${face(f)}</a>` : face(f)}</li>`).join('')}</ul></div>`;
 }
 
 module.exports = function showcase(s, SITE, u) {

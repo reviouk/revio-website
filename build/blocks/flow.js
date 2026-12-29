@@ -45,7 +45,8 @@ module.exports = function flow(s, SITE, u) {
     : `<span class="ff-ic">${ico(it.icon)}</span>`);
   const node = (rows) => (it, i) =>
     `<li style="--y:${rows[i]};--i:${i}${it.tone ? ';--tone:' + esc(it.tone) : ''}">${pic(it)}` +
-    `<span class="ff-tx"><b>${rich(it.title)}</b><small>${rich(it.text)}</small></span></li>`;
+    `<span class="ff-tx"><b>${rich(it.title)}</b><small>${rich(it.text)}</small></span>` +
+    (it.href ? `<a class="ff-a" href="${esc(it.href)}" aria-label="${esc(String(it.title).replace(/<[^>]+>/g, ''))}"></a>` : '') + `</li>`;
 
   /* One curve per card. Left curves run card -> Flo, right curves Flo -> card,
      so the dots always travel in the direction the work does. */
@@ -106,7 +107,8 @@ module.exports = function flow(s, SITE, u) {
   const hubHtml = () => (s.hub && s.hub.face
     ? `<div class="ff-hub ff-hub-face${s.hub.neurons ? ' ff-hub-neurons' : ''}${s.hub.caption ? ' ff-hub-capped' : ''}" role="img" aria-label="${esc(s.hub.alt || (s.hub.name + ', the brain behind your team'))}">` +
       (s.hub.neurons ? neurons() : '') +
-      `<img src="${esc(s.hub.face)}" alt="" width="180" height="180" loading="lazy" decoding="async"><b>${rich(s.hub.name)}</b>` + sub() + `</div>`
+      `<img src="${esc(s.hub.face)}" alt="" width="180" height="180" loading="lazy" decoding="async"><b>${rich(s.hub.name)}</b>` + sub() +
+      (s.hub.href ? `<a class="ff-a" href="${esc(s.hub.href)}" aria-label="${esc(s.hub.alt || s.hub.name)}"></a>` : '') + `</div>`
     : s.hub
     ? `<div class="ff-hub ff-hub-brain" role="img" aria-label="${esc(s.hub.alt || (s.hub.name + ', the brain behind your team'))}">${BRAIN}<b>${rich(s.hub.name)}</b>` +
       (s.hub.caption ? `<small class="ff-sub">${rich(s.hub.caption)}</small>` : '') + `</div>`
