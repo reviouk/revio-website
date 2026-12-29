@@ -803,3 +803,7 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 .cd-page .ai-step h3 { color: #0b081c; }
 .cd-page .ai-step p { color: #4d5164; font-size: 16px; }
 .cd-page .ai-step-n { background: #ffd054; color: #0b081c; }
+
+/* ---------- Ticks in lists: a plain tick, yellow on dark and deep purple on light (Rob, 29 Dec 2026) ---------- */
+.cd-page .checks li::before, .cd-page .section-deep .checks li::before, .cd-page .hero .checks li::before { content: ""; position: absolute; left: 5px; top: 4px; width: 7px; height: 13px; border: solid #3b34a8; border-width: 0 3px 3px 0; border-radius: 0; background: none; transform: rotate(42deg); }
+:root[data-theme="dark"] .cd-page .checks li::before { border-color: #ffd054; }

@@ -60,7 +60,6 @@ module.exports = {
     {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
       type: 'showcase', id: 'agents', h2: 'Tell your AI employees what you need.',
-      lede: 'Bella and Poppy are ready now. The other employees are coming soon.',
       items: [
         { face: 'bella', name: 'Bella', href: '/agents/receptionist/', size: 'wide',
           say: 'Bella, answer my calls while I&rsquo;m out on a job.',
