@@ -311,7 +311,7 @@
 .cd-page .sc-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .cd-page .sc-bella { --a: #47821a; --b: #234d0d; }
 .cd-page .sc-poppy { --a: #d02c62; --b: #84154c; }
-.cd-page .sc-iris  { --a: #8b5e3c; --b: #4f311c; }
+.cd-page .sc-iris  { --a: #8e3b76; --b: #4a1c3f; }
 .cd-page .sc-skye  { --a: #9c6500; --b: #613d00; }
 .cd-page .sc-bill  { --a: #16845a; --b: #08482f; }
 .cd-page .sc-ellie { --a: #b4233f; --b: #650d20; }
