@@ -1,17 +1,19 @@
-/* Over to Flo agent page for Bella, the receptionist: it answers business calls.
+/* Over to Flo agent page for Bella, the receptionist: it answers business calls
+   and, since 29 Dec 2026, the chat on the customer's own website.
    Inbox and diary work moved to Iris (Personal assistant) on 27 Dec 2026. The old address,
    /agents/assistant/, is sent on here by build.js. */
 module.exports = {
   "slug": "cleardesk/agents/receptionist",
   "meetingRows": false,
-  "title": "Bella: AI Receptionist That Answers Missed Calls | Over to Flo",
-  "description": "Bella answers your missed business calls on the number you already have, takes the details and texts you a short summary. You set it up yourself.",
+  "title": "Bella: AI Receptionist for Calls and Website Chat | Over to Flo",
+  "description": "Bella answers your missed business calls and the chat on your website, takes the details and passes them to you. You set it up yourself.",
   "keywords": [
     "ai phone answering small business",
     "ai receptionist uk",
     "missed call answering",
     "ai receptionist for small business",
-    "call answering service"
+    "call answering service",
+    "ai chatbot for website uk"
   ],
   "art": "voice",
   "heroImage": {
@@ -29,7 +31,7 @@ module.exports = {
   "crumbLabel": "Bella (Receptionist)",
   "badge": "Bella (Receptionist)",
   "h1": "Missed calls, answered. <em class=\"mint\">Bella picks up.</em>",
-  "sub": "When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary.",
+  "sub": "When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary. It answers the chat on your website too.",
   "ctas": [
     {
       "label": "Get started",
@@ -45,6 +47,7 @@ module.exports = {
   "heroProof": [
     "Works on the number you already have",
     "You get a text summary after every call",
+    "Website chat included",
     "Made for businesses"
   ],
   "sections": [
@@ -102,6 +105,30 @@ module.exports = {
           "icon": "megaphone",
           "title": "Give out Bella&rsquo;s number",
           "text": "Put Bella&rsquo;s number on your website, your adverts or your Google listing, and Bella answers every call to it. Handy for a campaign, a second line or out of hours."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "kicker": "On your website too",
+      "h2": "Bella answers your website chat.",
+      "lede": "Add one line to your website and visitors can ask Bella a question day or night. It is included with Bella.",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Answers from what Flo knows",
+          "text": "What you do, where you work, when you are open and the prices you choose to share. If it is not sure, it says so and offers to pass the question on."
+        },
+        {
+          "icon": "people",
+          "title": "Turns chats into leads",
+          "text": "When a visitor leaves a phone number or email, they go into your CRM with the whole conversation, ready for you to follow up."
+        },
+        {
+          "icon": "spark",
+          "title": "Looks like yours",
+          "text": "Choose the name, the colour and the greeting, and use Bella&rsquo;s face or your own logo. Try it in My Flo before your visitors do."
         }
       ]
     },
@@ -212,12 +239,20 @@ module.exports = {
           "a": "No. Bella can answer on the number you already have: you forward the calls you miss, and callers ring the same number they always have. Bella also gets a UK number of its own, which you can give out if you want Bella to answer every call to it."
         },
         {
+          "q": "How do I put the chat on my website?",
+          "a": "Copy one line from My Flo and paste it into your website, or send it to whoever looks after it. The chat only works on the websites you list."
+        },
+        {
+          "q": "Is the website chat extra?",
+          "a": "No. It is included with Bella."
+        },
+        {
           "q": "Does it say it is automated?",
-          "a": "Yes. Bella tells callers it is automated. It does not pretend to be a person."
+          "a": "Yes. Bella tells callers it is automated, and the website chat is marked as an AI assistant. It does not pretend to be a person."
         },
         {
           "q": "Does Bella look after my inbox and diary?",
-          "a": "No. Bella answers your calls. Inbox and diary work belongs to <a href=\"/agents/personal-assistant/\">Iris (Personal assistant)</a>, which is coming soon."
+          "a": "No. Bella answers your calls and your website chat. Inbox and diary work belongs to <a href=\"/agents/personal-assistant/\">Iris (Personal assistant)</a>, which is coming soon."
         },
         {
           "q": "What if it does not know the answer?",

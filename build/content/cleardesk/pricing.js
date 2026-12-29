@@ -43,7 +43,7 @@ module.exports = {
           { id: 'year', label: 'Yearly', per: 'a year' },
         ],
         agents: [
-          { key: 'bella', name: 'Bella (Receptionist)', href: '/agents/receptionist/', status: 'live', text: 'Answers your missed calls and texts you a summary, with 100 minutes of calls a month.', price: { gbp: 49, usd: 65, eur: 57 } },
+          { key: 'bella', name: 'Bella (Receptionist)', href: '/agents/receptionist/', status: 'live', text: 'Answers your missed calls and texts you a summary, with 100 minutes of calls a month. Website chat included.', price: { gbp: 49, usd: 65, eur: 57 } },
           { key: 'iris', name: 'Iris (Personal assistant)', href: '/agents/personal-assistant/', status: 'soon', text: 'Will sort your inbox, draft replies for you to check and send, and keep your diary.', price: null },
           { key: 'poppy', name: 'Poppy (Social media manager)', href: '/agents/marketing/', status: 'live', text: 'Writes a week of social posts every Monday in your voice.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'poppy_video', name: 'Poppy (Social media manager) with video', href: '/agents/marketing/', status: 'soon', text: 'Everything Poppy does, and it will make 8 short videos a month for your posts.', price: { gbp: 49, usd: 65, eur: 57 } },
