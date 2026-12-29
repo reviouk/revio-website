@@ -578,4 +578,13 @@ a.case-card { display: flex; }
 .ff-nodes li:has(> .ff-a):hover .ff-face { transform: scale(1.05); }
 .ff-nodes li:has(> .ff-a):hover { box-shadow: 0 8px 22px color-mix(in srgb, var(--tone, #7c5cff) 35%, transparent); }
 @media (max-width: 900px) { .ff-nodes li:has(> .ff-a) { position: relative; top: auto; } }
+/* On a phone the two sides run on as one list, so five and six cards leave no gap in the middle;
+   an odd last card sits in the centre. */
+@media (max-width: 900px) {
+  .ff:has(.ff-face) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ff:has(.ff-face) > :not(.ff-nodes) { grid-column: 1 / -1; }
+  .ff:has(.ff-face) > .ff-nodes { display: contents; }
+  .ff:has(.ff-list-in li:nth-child(odd):last-child):has(.ff-list-out li:nth-child(even):last-child) .ff-list-out li:last-child,
+  .ff:has(.ff-list-in li:nth-child(even):last-child):has(.ff-list-out li:nth-child(odd):last-child) .ff-list-out li:last-child { grid-column: 1 / -1; justify-self: center; width: calc(50% - 6px); }
+}
 @media (prefers-reduced-motion: reduce) { .ff-nodes li:has(> .ff-a), .ff-hub:has(> .ff-a), .ff-nodes li .ff-face { transition: none; } .ff-nodes li:has(> .ff-a):hover .ff-face { transform: none; } }
