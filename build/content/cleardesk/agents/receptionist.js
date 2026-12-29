@@ -16,7 +16,7 @@ module.exports = {
   "art": "voice",
   "heroImage": {
     "src": "/img/agents/bella.webp",
-    "tone": "#93c23a",
+    "tone": "#8e3b76",
     "alt": "Bella, the receptionist who answers the phone",
     "say": "Hi, I&rsquo;m Bella. Shall I take that call?"
   },

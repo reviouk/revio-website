@@ -11,8 +11,8 @@ module.exports = {
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Hand it over to me.' },
   heroCarousel: [ // Flo, then every agent in the menu's order, one at a time (Rob, 28 Dec 2026)
     { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', say: 'Hi, I&rsquo;m Flo. Hand it over to me.', tone: '#7c5cff' },
-    { face: 'bella', name: 'Bella', role: 'Receptionist', say: 'I answer your calls and text you a summary.', href: '/agents/receptionist/', tone: '#6cc24a' },
-    { face: 'iris', name: 'Iris', role: 'Personal assistant', say: 'I will sort your inbox and draft your replies.', href: '/agents/personal-assistant/', soon: true, tone: '#9b4f86' },
+    { face: 'bella', name: 'Bella', role: 'Receptionist', say: 'I answer your calls and text you a summary.', href: '/agents/receptionist/', tone: '#9b4f86' },
+    { face: 'iris', name: 'Iris', role: 'Personal assistant', say: 'I will sort your inbox and draft your replies.', href: '/agents/personal-assistant/', soon: true, tone: '#6cc24a' },
     { face: 'poppy', name: 'Poppy', role: 'Social media manager', say: 'I write your posts for the week.', href: '/agents/marketing/', tone: '#ff4f8b' },
     { face: 'ellie', name: 'Ellie', role: 'Email marketing manager', say: 'I will write your newsletters.', href: '/agents/email/', soon: true, tone: '#ff5a6e' },
     { face: 'skye', name: 'Skye', role: 'Sales rep', say: 'I will find you new leads and follow them up.', href: '/agents/sales/', soon: true, tone: '#ffb020' },
@@ -40,8 +40,8 @@ module.exports = {
       hub: { face: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
       incoming: [
-        { face: 'bella', tone: '#6cc24a', href: '/agents/receptionist/', title: 'Bella (Receptionist)', text: 'Answers your calls' },
-        { face: 'iris', tone: '#9b4f86', href: '/agents/personal-assistant/', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
+        { face: 'bella', tone: '#9b4f86', href: '/agents/receptionist/', title: 'Bella (Receptionist)', text: 'Answers your calls' },
+        { face: 'iris', tone: '#6cc24a', href: '/agents/personal-assistant/', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
         { face: 'poppy', tone: '#ff4f8b', href: '/agents/marketing/', title: 'Poppy (Social media manager)', text: 'A week of posts every Monday' },
         { face: 'skye', tone: '#ffb020', href: '/agents/sales/', title: 'Skye (Sales rep)', text: 'Lead generation: new customers found and followed up. Coming soon' },
         { face: 'bill', tone: '#22c58b', href: '/agents/accounts/', title: 'Bill (Accounts)', text: 'Invoices sent and chased. Coming soon' },

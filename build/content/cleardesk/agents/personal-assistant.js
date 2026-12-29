@@ -15,7 +15,7 @@ module.exports = {
   "art": "chat",
   "heroImage": {
     "src": "/img/agents/iris.webp",
-    "tone": "#8e3b76",
+    "tone": "#93c23a",
     "alt": "Iris, the personal assistant",
     "say": "Hi, I&rsquo;m Iris. I will look after your inbox and your diary."
   },
