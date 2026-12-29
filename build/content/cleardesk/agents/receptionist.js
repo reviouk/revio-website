@@ -87,6 +87,25 @@ module.exports = {
       ]
     },
     {
+      "type": "cards",
+      "kicker": "Two ways to use Bella",
+      "h2": "Keep your number, or give out Bella&rsquo;s.",
+      "lede": "Bella gets a UK number of its own when you switch it on. Use it one way or both.",
+      "cols": 2,
+      "items": [
+        {
+          "icon": "phone",
+          "title": "Keep your number",
+          "text": "Callers ring the number they already know. When you do not pick up, or the line is busy, the call goes to Bella. You still take the calls you can."
+        },
+        {
+          "icon": "megaphone",
+          "title": "Give out Bella&rsquo;s number",
+          "text": "Put Bella&rsquo;s number on your website, your adverts or your Google listing, and Bella answers every call to it. Handy for a campaign, a second line or out of hours."
+        }
+      ]
+    },
+    {
       "type": "steps",
       "kicker": "How it works",
       "h2": "Four steps, a few minutes.",
@@ -100,8 +119,8 @@ module.exports = {
           "text": "Add your opening hours, your areas and the usual questions. Flo can read your website to learn the rest."
         },
         {
-          "title": "Forward your missed calls",
-          "text": "Switch on call forwarding for calls you do not pick up. Your number stays the same."
+          "title": "Forward your calls, or give out Bella&rsquo;s number",
+          "text": "Send the calls you miss to Bella (on a mobile it is three short codes), and your number stays the same. Or put Bella&rsquo;s own number wherever you like."
         },
         {
           "title": "Read your summaries",
@@ -190,7 +209,7 @@ module.exports = {
         },
         {
           "q": "Do I need a new phone number?",
-          "a": "No. Bella answers on the number you already have. You forward the calls you miss, and callers ring the same number they always have."
+          "a": "No. Bella can answer on the number you already have: you forward the calls you miss, and callers ring the same number they always have. Bella also gets a UK number of its own, which you can give out if you want Bella to answer every call to it."
         },
         {
           "q": "Does it say it is automated?",
@@ -214,7 +233,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Let Bella take the next missed call.",
-      "text": "Sign up, tell Flo about your business and forward your missed calls. You can be answering calls in minutes.",
+      "text": "Sign up, tell Flo about your business, then forward your missed calls or give out Bella&rsquo;s number. You can be answering calls in minutes.",
       "ctas": [
         {
           "label": "Get started",
