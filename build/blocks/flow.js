@@ -10,7 +10,7 @@
 const W = 1000, BASE_H = 560;
 const HUB0 = { x: 500, y: 235, r: 90 };
 const ROWS = [95, 205, 315, 425];      // card centres, top to bottom
-const CARD = 262;                       // card width on the grid
+const CARD0 = 262, CARD_BIG = 310;      // card width on the grid; the big one holds a large face
 const EDGE = [-36, -12, 12, 36];        // where each line meets the hub, around its middle
 
 const svgIcon = (paths) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
@@ -26,22 +26,23 @@ module.exports = function flow(s, SITE, u) {
   /* A brain hub sits level with the middle of five rows. */
   /* Six cards on a side need a taller picture, or they overlap on a narrow screen. */
   const six = Math.max((s.incoming || []).length, (s.outgoing || []).length) > 5;
-  const H = six ? 660 : BASE_H;
-  const HUB = s.hub ? { ...HUB0, y: six ? 330 : 270 } : HUB0;
+  const H = six ? 930 : BASE_H;
+  const CARD = six ? CARD_BIG : CARD0;
+  const HUB = s.hub ? { ...HUB0, y: six ? 465 : 270, r: six ? 120 : HUB0.r } : HUB0;
   const outward = !!s.outward;     /* dots travel from the hub out to both sides */
   const ico = (k) => EXTRA[k] || icon(k);
   const f = (n) => Math.round(n * 10) / 10;
 
   /* Up to four cards sit on the fixed rows. A side with five or six spreads them evenly. */
   const spread = (n, from, to) => Array.from({ length: n }, (_, i) => f(from + i * (to - from) / (n - 1)));
-  const rowsFor = (n) => (n <= 4 ? ROWS.slice(0, n) : n === 5 ? spread(n, 70, H - 90) : spread(n, 55, H - 55));
+  const rowsFor = (n) => (n <= 4 ? ROWS.slice(0, n) : n === 5 ? (six ? spread(n, 153, H - 153) : spread(n, 70, H - 90)) : spread(n, 75, H - 75));
   const edgeFor = (n) => (n <= 4 ? EDGE.slice(0, n) : spread(n, -40, 40));
   const incoming = (s.incoming || []).slice(0, 6), outgoing = (s.outgoing || []).slice(0, 6);
   const rowsIn = rowsFor(incoming.length), rowsOut = rowsFor(outgoing.length);
 
-  /* A card shows an agent's small round face when it names one, else an icon. */
+  /* A card shows an agent's large round face when it names one, else an icon. */
   const pic = (it) => (it.face
-    ? `<img class="ff-face" src="/img/agents/${esc(it.face)}-s.webp" data-big="/img/agents/${esc(it.face)}.webp" alt="" width="44" height="44" loading="lazy" decoding="async">`
+    ? `<img class="ff-face" src="/img/agents/${esc(it.face)}.webp" alt="" width="132" height="132" loading="lazy" decoding="async">`
     : `<span class="ff-ic">${ico(it.icon)}</span>`);
   const node = (rows) => (it, i) =>
     `<li style="--y:${rows[i]};--i:${i}${it.tone ? ';--tone:' + esc(it.tone) : ''}">${pic(it)}` +
@@ -115,7 +116,7 @@ module.exports = function flow(s, SITE, u) {
     : `<div class="ff-hub"><img src="${esc(s.image || '/img/flo/flo.webp')}" alt="Flo, who leads your team" width="180" height="180" loading="lazy" decoding="async"><b>Flo</b></div>`);
   const pct = (n, of) => f(100 * n / of) + '%';
   return `<section class="${secCls(s)}"${s.id ? ` id="${s.id}"` : ''}><div class="wrap">` + head2(s, { center: true }) +
-    `<div class="ff mt-lg reveal" style="--hx:${pct(HUB.x, W)};--hy:${pct(HUB.y, H)};--hd:${pct(HUB.r * 2, W)};--ay:${pct(approveY, H)}${six ? `;--ffh:${H}` : ''}">` +
+    `<div class="ff mt-lg reveal" style="--hx:${pct(HUB.x, W)};--hy:${pct(HUB.y, H)};--hd:${pct(HUB.r * 2, W)};--ay:${pct(approveY, H)}${six ? `;--ffh:${H};--cw:${CARD / 10}%` : ''}">` +
     `<svg class="ff-lines" viewBox="0 0 ${W} ${H}" aria-hidden="true" focusable="false">${lines}` +
     `<circle class="ff-ring" cx="${HUB.x}" cy="${HUB.y}" r="${HUB.r + 10}"/></svg>` +
     hubHtml() +

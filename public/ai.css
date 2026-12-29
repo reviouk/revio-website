@@ -53,7 +53,7 @@
 .ff-cap-in { left: 0; }
 .ff-cap-out { right: 0; text-align: right; }
 .ff-nodes { list-style: none; margin: 0; padding: 0; }
-.ff-nodes li { position: absolute; top: calc(var(--y) / var(--ffh, 560) * 100%); transform: translateY(-50%); width: 26.2%; box-sizing: border-box;
+.ff-nodes li { position: absolute; top: calc(var(--y) / var(--ffh, 560) * 100%); transform: translateY(-50%); width: var(--cw, 26.2%); box-sizing: border-box;
   display: flex; align-items: center; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
   padding: 12px 14px; box-shadow: var(--shadow-soft); }
 .ff-list-in li { left: 0; }
@@ -556,7 +556,7 @@ a.case-card { display: flex; }
 @media (max-width: 900px) {
   .ff-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ff-nodes li { flex-direction: column; align-items: center; text-align: center; gap: 10px; padding: 16px 10px 14px; }
-  .ff-nodes li .ff-face { width: 112px; height: 112px; }
+  .ff-nodes li .ff-face { width: min(100%, 140px); height: auto; aspect-ratio: 1; }
   .ff-tx b { font-size: 14px; }
 }
 /* One brain cards in each agent's own colour, with bigger faces on desktop (Rob, 28 Dec 2026). */
@@ -565,13 +565,17 @@ a.case-card { display: flex; }
 .ff-nodes li[style*="--tone"] .ff-face { background: color-mix(in srgb, var(--tone) 35%, var(--panel)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--tone) 75%, transparent); }
 @media (min-width: 901px) {
   .ff-nodes li { gap: 14px; padding: 10px 14px; }
-  .ff-nodes li .ff-face { width: 76px; height: 76px; }
+  .ff-nodes li .ff-face { width: 132px; height: 132px; }
+  .ff-tx b { font-size: 17px; }
+  .ff-tx small { font-size: 14px; }
 }
-@media (min-width: 901px) and (max-width: 1100px) { .ff-nodes li .ff-face { width: 56px; height: 56px; } }
+@media (min-width: 901px) and (max-width: 1100px) { .ff-nodes li { gap: 10px; padding: 8px 10px; } .ff-nodes li .ff-face { width: 98px; height: 98px; } .ff-tx b { font-size: 15px; } .ff-tx small { font-size: 12.5px; } }
 /* Home page: every face card links to its employee's page (the link covers the card). */
 .ff-nodes li:has(> .ff-a), .ff-hub:has(> .ff-a) { cursor: pointer; transition: transform .2s, box-shadow .2s; }
 .ff-a { position: absolute; inset: 0; z-index: 3; border-radius: inherit; }
 .ff-a:focus-visible { outline: 3px solid var(--mint); outline-offset: 3px; }
+.ff-nodes li .ff-face { transition: transform .2s; }
+.ff-nodes li:has(> .ff-a):hover .ff-face { transform: scale(1.05); }
 .ff-nodes li:has(> .ff-a):hover { box-shadow: 0 8px 22px color-mix(in srgb, var(--tone, #7c5cff) 35%, transparent); }
-@media (max-width: 900px) { .ff-nodes li:has(> .ff-a) { position: relative; } }
-@media (prefers-reduced-motion: reduce) { .ff-nodes li:has(> .ff-a), .ff-hub:has(> .ff-a) { transition: none; } }
+@media (max-width: 900px) { .ff-nodes li:has(> .ff-a) { position: relative; top: auto; } }
+@media (prefers-reduced-motion: reduce) { .ff-nodes li:has(> .ff-a), .ff-hub:has(> .ff-a), .ff-nodes li .ff-face { transition: none; } .ff-nodes li:has(> .ff-a):hover .ff-face { transform: none; } }
