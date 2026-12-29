@@ -565,7 +565,7 @@ ${sections}
 </main>
 <div id="site-footer"></div>
 <script src="/partials.js?v=20261229b" defer></script>
-<script src="/ai.js?v=20261229b" defer></script>
+<script src="/ai.js?v=20261229c" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>
 </html>

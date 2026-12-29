@@ -285,7 +285,7 @@
   });
 
   /* ---------- booking embed ---------- */
-  var book = document.querySelector('.ai-book[data-src]');
+  var book = document.querySelector('.ai-book[data-src]:not([data-own])');
   if (book) {
     var src = book.getAttribute('data-src');
     if (src && /^https:\/\//.test(src)) {

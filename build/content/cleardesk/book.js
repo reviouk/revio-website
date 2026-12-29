@@ -1,6 +1,6 @@
 
 /* The Over to Flo booking page: a short, friendly demo with a person. Same
-   Microsoft Bookings diary as the main site, no links back to it. */
+   people as the main site, our own calendar (public/book.js), no links back to it. */
 module.exports = {
   slug: 'cleardesk/book',
   title: 'Book a Demo of Over to Flo | Over to Flo by LeadSignal',
@@ -27,7 +27,7 @@ module.exports = {
       ],
       note: 'Have a quick question? Open the chat in the corner of this page. It answers at any time.',
     },
-    { type: 'booking', tone: 'wash', kicker: 'The diary', h2: 'Choose a time.', lede: 'Times are shown in your own time zone. The invitation arrives by email the moment you book.' },
+    { type: 'booking', own: true, tone: 'wash', kicker: 'The diary', h2: 'Choose a time.', lede: 'Pick a day, then a time. Meet us on Microsoft Teams or ask us to ring you.' },
     {
       type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in the demo.',
@@ -56,7 +56,7 @@ module.exports = {
     {
       type: 'steps', tone: 'wash', kicker: 'How it goes', h2: 'Three easy steps.',
       items: [
-        { title: 'Pick a time', text: 'Choose a slot in the diary. The invitation arrives by email.' },
+        { title: 'Pick a time', text: 'Choose a day and time. The details arrive by email.' },
         { title: 'Have a look', text: 'We show you the employees and answer your questions. Bring anything you like.' },
         { title: 'Decide in your own time', text: 'If you like it, sign up and set it up yourself in a few minutes. If not, no problem.' },
       ],
@@ -67,7 +67,7 @@ module.exports = {
         { q: 'Who will I be talking to?', a: 'A real person from the Over to Flo team, who can answer your questions about what the employees do today.' },
         { q: 'Is it really free?', a: 'Yes. No charge and no obligation.' },
         { q: 'Can I ask about an employee that is coming soon?', a: 'Yes. Say which one when you book and we will tell you what we can, and let you know when it is ready.' },
-        { q: 'What if I need to move it?', a: 'The booking email has a reschedule link. Use it as often as you need.' },
+        { q: 'What if I need to move it?', a: 'The booking email has a link to move or cancel it, up to the time it starts.' },
       ],
     },
   ],

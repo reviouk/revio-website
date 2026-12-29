@@ -5,7 +5,7 @@ const S = require('../../site');
    the same company that runs LeadSignal. Company details match LeadSignal's own
    published privacy page. No ICO registration number is published, so none is given. */
 const html = `
-<p class="updated">Last updated: 28 December 2026</p>
+<p class="updated">Last updated: 29 December 2026</p>
 
 <h2 id="who">1. Who we are</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>
@@ -72,6 +72,7 @@ const html = `
 <li>Flo does not make decisions that have a legal or similarly significant effect on a person. The client stays in charge.</li>
 </ul>
 <p><strong>The chat on this website.</strong> The chat is answered by Flo, an AI assistant. What you type is processed by an AI model provider on the same terms, and is stored so our team can read it and follow up. If you give an email address or a phone number, we use it to reply to your enquiry. Please do not put card or bank details in the chat.</p>
+<p id="demos"><strong>Booking a demo.</strong> When you book a demo on this website we keep your name, email address, the time you chose and anything else you tell us, such as your business name or phone number. We use them to run the demo and reply to you. The booking goes in our own Microsoft 365 diary. We delete it from our booking system within a year of the demo.</p>
 <p><strong>Poppy's weekly research.</strong> Before it writes a client's posts, Poppy (Social media manager) runs one web search for trends, using only the client's type of business and the areas it works in. If the client names other businesses' websites, Poppy reads the public pages of up to five of them, at most four pages each. It follows each website's instructions to automated readers (robots.txt) and does not read social networks. Poppy looks for business topics, not information about people. It keeps only page titles, web addresses and short summaries, for 12 weeks.</p>
 
 <h2 id="google">7. Google user data</h2>

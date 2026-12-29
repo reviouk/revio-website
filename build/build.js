@@ -16,7 +16,7 @@ const PUBLIC = path.join(ROOT, 'public');
 /* Second site: build/content/cleardesk/* -> public-cleardesk/, published
    as overtoflo.ai by its own Render static site. */
 const PUBLIC_CD = path.join(ROOT, 'public-cleardesk');
-const CD_STATIC = ['styles.css', 'ai.css', 'ai.js', 'partials.js', 'cd.css', 'favicon.svg', 'img/flo', 'img/agents', 'img/cleardesk', 'audio', 'assets/og', 'assets/revio-logo-white.png', 'assets/revio-logo-dark.png', 'assets/fonts'];
+const CD_STATIC = ['styles.css', 'ai.css', 'ai.js', 'book.js', 'partials.js', 'cd.css', 'favicon.svg', 'img/flo', 'img/agents', 'img/cleardesk', 'audio', 'assets/og', 'assets/revio-logo-white.png', 'assets/revio-logo-dark.png', 'assets/fonts'];
 const CONTENT = path.join(__dirname, 'content');
 
 const args = process.argv.slice(2);
@@ -142,6 +142,9 @@ function sitemap(root = PUBLIC, origin = SITE.ORIGIN, extraDisallow = '\nDisallo
       '<link rel="canonical" href="' + SITE.CLEARDESK.ORIGIN + to + '"><meta http-equiv="refresh" content="0; url=' + to + '">' +
       '</head><body><p><a href="' + to + '">This page has moved. Carry on to the new page.</a></p></body></html>\n');
   }
+  /* What every page says, for the website chat to read (build/facts.js). */
+  const cd = listContent(CONTENT, '').map((f) => loadPage(path.join(CONTENT, f))).filter((p) => p.site === 'cleardesk');
+  fs.writeFileSync(path.join(PUBLIC_CD, 'flo-facts.txt'), require('./facts')(cd, SITE.CLEARDESK.ORIGIN));
   const ncd = sitemap(PUBLIC_CD, SITE.CLEARDESK.ORIGIN, '');
   console.log(`\n${files.length} pages built, ${bad} with lint notes, sitemap has ${n} urls, cleardesk ${ncd}`);
 })();
