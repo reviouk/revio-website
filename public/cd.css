@@ -762,3 +762,8 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
   .bk-way span { padding: 12px 8px; text-align: center; }
   .bk .bk-chosen { font-size: 21px; }
 }
+
+/* ---------- "Coming soon" in the menu and at the top of an employee's page ---------- */
+.cd-soon { display: block; font-style: normal; font-weight: 600; color: var(--purple); }
+.cd-menu-wide .cd-menu-panel .cd-soon, .cd-drawer .cd-soon { margin-top: 3px; font-size: 13px; line-height: 1.3; }
+.cd-page .cd-soon-top { margin: 0 0 14px; font-family: var(--fh); font-size: 20px; }

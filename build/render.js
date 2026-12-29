@@ -426,7 +426,7 @@ const SECTION = {
 /* ------------------------------------------------------------------ hero */
 function hero(p) {
   /* Over to Flo pages have no pill above the headline (Rob, 28 Dec 2026). */
-  const badge = p.badge && p.site !== 'cleardesk' ? `<span class="badge">${rich(p.badge)}</span>` : '';
+  const badge = !p.badge ? '' : p.site !== 'cleardesk' ? `<span class="badge">${rich(p.badge)}</span>` : /^Coming soon/.test(p.badge) ? '<p class="cd-soon cd-soon-top">Coming soon</p>' : '';
   const ctas = ctaRow(p.ctas || [
     { label: 'Book a meeting', href: SITE.BOOK_URL, style: 'mint' },
     { label: 'See pricing', href: SITE.PRICING_URL, style: 'ghost' }]);
@@ -564,7 +564,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261229b" defer></script>
+<script src="/partials.js?v=20261229c" defer></script>
 <script src="/ai.js?v=20261229c" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>
