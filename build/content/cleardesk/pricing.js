@@ -8,7 +8,7 @@ const START = '/book/';
 /* Every bundle holds every agent (Rob, 24 Nov 2026). They differ by use.
    Eleven since Skye, Rev, Tally, Ellie and Iris were added; bundle prices were agreed for six.
    Iris has no price yet: price null shows "Coming soon". */
-const ALL_FACES = ['bella', 'iris', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'];
+const ALL_FACES = ['bella', 'iris', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex', 'roberto'];
 module.exports = {
   slug: 'cleardesk/pricing',
   meetingRows: false,
@@ -55,9 +55,10 @@ module.exports = {
           { key: 'finn', name: 'Finn (SEO specialist)', href: '/agents/search/', status: 'soon', text: 'Will check your website every week, fix what it finds and show which searches bring people to you.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'tally', name: 'Tally (Data analyst)', href: '/agents/data/', status: 'soon', text: 'Will tell you what visitors do on your website, with a plain report every Monday.', price: { gbp: 19, usd: 25, eur: 22 } },
           { key: 'lex', name: 'Lex (Legal)', href: '/agents/legal/', status: 'soon', text: 'Will draft simple agreements and explain contracts in plain English.', price: { gbp: 15, usd: 19, eur: 18 } },
+          { key: 'roberto', name: 'Roberto (HR and recruitment)', href: '/agents/recruitment/', status: 'soon', text: 'Will write your job adverts, put applications in order and get interviews booked.', price: null },
         ],
         bundlesTitle: 'Bundles: the whole team in every one',
-        bundlesText: 'Every bundle includes all eleven employees, with Iris (Personal assistant) coming soon. They differ by how much you use: the minutes of calls Bella answers and the texts your employees send to your customers. Each bundle opens when all of its employees are working. Flo, the brain behind the team, is built in to every bundle.',
+        bundlesText: 'Every bundle includes all twelve employees, with Iris (Personal assistant) and Roberto (HR and recruitment) coming soon. They differ by how much you use: the minutes of calls Bella answers and the texts your employees send to your customers. Each bundle opens when all of its employees are working. Flo, the brain behind the team, is built in to every bundle.',
         includedTitle: 'Included with every employee',
         included: [
           { icon: 'spark', title: 'Flo, the brain, built in', text: 'It comes with every employee and every bundle.' },
@@ -70,9 +71,9 @@ module.exports = {
         singleTitle: 'Or take one employee on its own.',
         singleText: 'Two employees are working today. The others are coming soon, and each row says which is which.',
         bundles: [
-          { key: 'solo', name: 'Solo', faces: ALL_FACES, text: 'The whole team, for lighter use.', includes: ['All eleven employees', '100 minutes of calls a month', '50 texts to your customers a month'], note: 'Opens when its employees are working.', price: { gbp: 59, usd: 79, eur: 69 } },
-          { key: 'team', name: 'Team', featured: true, faces: ALL_FACES, text: 'The whole team, with more calls and texts.', includes: ['All eleven employees', '200 minutes of calls a month', '150 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its employees are working.', price: { gbp: 89, usd: 119, eur: 105 } },
-          { key: 'business', name: 'Business', faces: ALL_FACES, text: 'The whole team, for a busy business.', includes: ['All eleven employees', '300 minutes of calls a month', '400 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its employees are working.', price: { gbp: 119, usd: 155, eur: 139 } },
+          { key: 'solo', name: 'Solo', faces: ALL_FACES, text: 'The whole team, for lighter use.', includes: ['All twelve employees', '100 minutes of calls a month', '50 texts to your customers a month'], note: 'Opens when its employees are working.', price: { gbp: 59, usd: 79, eur: 69 } },
+          { key: 'team', name: 'Team', featured: true, faces: ALL_FACES, text: 'The whole team, with more calls and texts.', includes: ['All twelve employees', '200 minutes of calls a month', '150 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its employees are working.', price: { gbp: 89, usd: 119, eur: 105 } },
+          { key: 'business', name: 'Business', faces: ALL_FACES, text: 'The whole team, for a busy business.', includes: ['All twelve employees', '300 minutes of calls a month', '400 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its employees are working.', price: { gbp: 119, usd: 155, eur: 139 } },
         ],
         extraLabel: 'Extra phone minutes',
         extraPer: 'for each extra 100 minutes',
@@ -120,8 +121,8 @@ module.exports = {
         { q: 'How do the three ways to pay work?', a: 'Monthly is the listed price, paid each month. Every three months is one payment that is 10% less than three monthly payments. Yearly is one payment for ten months, and you use all twelve. Use the switch at the top of the prices to see every amount.' },
         { q: 'What happens at renewal?', a: 'A renewal costs the same as your first payment, whichever way you pay.' },
         { q: 'What are the phone minutes?', a: 'They are the minutes of calls that Bella answers for you each month. Bella includes 100 minutes a month. If you need more, you can add extra minutes in blocks of 100. The price for each block is shown under the bundles.' },
-        { q: 'What is the difference between the bundles?', a: 'Every bundle includes all eleven employees. They differ by use: the minutes of calls Bella answers each month, and the texts your employees send to your customers, such as an invoice reminder from Bill. Poppy&rsquo;s videos can be added to Team and Business.' },
-        { q: 'What does Iris cost?', a: 'Iris (Personal assistant) does not have a price yet. It is coming soon, and it is part of every bundle.' },
+        { q: 'What is the difference between the bundles?', a: 'Every bundle includes all twelve employees. They differ by use: the minutes of calls Bella answers each month, and the texts your employees send to your customers, such as an invoice reminder from Bill. Poppy&rsquo;s videos can be added to Team and Business.' },
+        { q: 'What do Iris and Roberto cost?', a: 'Iris (Personal assistant) and Roberto (HR and recruitment) do not have a price yet. Both are coming soon, and both are part of every bundle.' },
         { q: 'Can I change my employees later?', a: 'Yes. You can add an employee or remove one whenever you like. Employees marked "Coming soon" open when they are working, and the bundles open when all of their employees are working.' },
         { q: 'Can I cancel?', a: 'Yes. You can cancel any time.' },
       ],

@@ -22,6 +22,7 @@ module.exports = {
     { face: 'finn', name: 'Finn', role: 'SEO specialist', say: 'I will help local customers find you.', href: '/agents/search/', soon: true, tone: '#ff8a3d' },
     { face: 'tally', name: 'Tally', role: 'Data analyst', say: 'I will tell you what visitors do on your website.', href: '/agents/data/', soon: true, tone: '#4aa3ff' },
     { face: 'lex', name: 'Lex', role: 'Legal', say: 'I will draft simple agreements.', href: '/agents/legal/', soon: true, tone: '#8b9bff' },
+    { face: 'roberto', name: 'Roberto', role: 'HR and recruitment', say: 'I will help you hire your next person.', href: '/agents/recruitment/', soon: true, tone: '#5f93c9' },
   ],
 
   badge: 'Over to Flo by LeadSignal',
@@ -34,8 +35,8 @@ module.exports = {
   heroProof: ['Set up by you, in minutes', 'Every employee asks before it acts, until you say otherwise', 'Cancel any time'],
   sections: [
     {
-      /* The animated picture: eleven employees round Flo, the built-in brain in the middle. */
-      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Eleven AI employees.',
+      /* The animated picture: twelve employees round Flo, the built-in brain in the middle. */
+      type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Twelve AI employees.',
       lede: 'Flo is the brain behind the team. It learns your business once and briefs every employee.',
       hub: { face: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
@@ -45,6 +46,7 @@ module.exports = {
         { face: 'skye', tone: '#ffb020', href: '/agents/sales/', title: 'Skye (Sales rep)', text: 'Lead generation: new customers found and followed up. Coming soon' },
         { face: 'bill', tone: '#22c58b', href: '/agents/accounts/', title: 'Bill (Accounts)', text: 'Invoices sent and chased. Coming soon' },
         { face: 'rev', tone: '#c050d8', href: '/agents/revops/', title: 'Rev (Revenue operations)', text: 'Every enquiry tracked. Coming soon' },
+        { face: 'roberto', tone: '#5f93c9', href: '/agents/recruitment/', title: 'Roberto (HR and recruitment)', text: 'Job adverts and applications. Coming soon' },
       ],
       outgoing: [
         { face: 'iris', tone: '#6cc24a', href: '/agents/personal-assistant/', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
@@ -110,6 +112,7 @@ module.exports = {
         { face: 'rev', href: '/agents/revops/', soon: true, say: 'Rev, show me where the money is.', line: 'Rev (Revenue operations) will keep track of every enquiry and quote.' },
         { face: 'tally', href: '/agents/data/', soon: true, say: 'Tally, what are visitors doing?', line: 'Tally (Data analyst) will send a plain report every Monday.' },
         { face: 'lex', href: '/agents/legal/', soon: true, say: 'Lex, draft me a simple agreement.', line: 'Lex (Legal) will draft it in plain English. Lex is not a solicitor.' },
+        { face: 'roberto', href: '/agents/recruitment/', soon: true, say: 'Roberto, write me a job advert.', line: 'Roberto (HR and recruitment) will put applications in order. You choose who to meet.' },
       ],
     },
     {
@@ -144,7 +147,7 @@ module.exports = {
     {
       type: 'cards', tone: 'wash', kicker: 'Who it is for', h2: 'AI employees for your business, your job or your home.', cols: 3,
       items: [
-        { icon: 'brief', title: 'For your business', text: 'All eleven employees suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors and the paperwork.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)'] },
+        { icon: 'brief', title: 'For your business', text: 'All twelve employees suit a business: the phone, the inbox and diary, the posts, the emails, lead generation, the invoices, the money, the website, the search, the visitors, the paperwork and the hiring.', bullets: ['Bella (Receptionist)', 'Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Bill (Accounts)', 'Rev (Revenue operations)', 'Paige (Website)', 'Finn (SEO specialist)', 'Tally (Data analyst)', 'Lex (Legal)', 'Roberto (HR and recruitment)'] },
         { icon: 'people', title: 'For your job', text: 'Working for yourself or building a name in a job? These employees suit you.', bullets: ['Iris (Personal assistant)', 'Poppy (Social media manager)', 'Ellie (Email marketing manager)', 'Skye (Sales rep)', 'Lex (Legal)'] },
         { icon: 'book', title: 'For your home', text: 'Home life has admin too. Two employees suit it.', bullets: ['Iris (Personal assistant)', 'Lex (Legal)'] },
       ],
@@ -162,8 +165,8 @@ module.exports = {
         face: 'poppy', title: 'A post from Poppy', photo: 'Photo idea: you at work, mid job',
         text: 'Monday again, and the diary is open. What would you like sorted at home this month?',
         buttons: ['Approve', 'Ask for a change'],
-        team: ['bella', 'iris', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex'],
-        teamAlt: 'The eleven employees in the team',
+        team: ['bella', 'iris', 'poppy', 'ellie', 'skye', 'bill', 'rev', 'paige', 'finn', 'tally', 'lex', 'roberto'],
+        teamAlt: 'The twelve employees in the team',
       },
     },
     {
@@ -171,7 +174,7 @@ module.exports = {
       items: [
         { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
-        { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally and Lex are coming soon.' },
+        { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
         { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },

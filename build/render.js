@@ -539,7 +539,7 @@ function render(p) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg' : '/assets/og/default.png')}">${!p.image && cd ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Over to Flo: AI employees for small businesses">' : ''}
+<meta property="og:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg' : '/assets/og/default.png')}">${!p.image && cd ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Over to Flo: hand it over to your AI employees">' : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
