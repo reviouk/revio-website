@@ -7,6 +7,7 @@
  * cards; the cards are placed with the same numbers, so they always meet.
  * Under 900px the lines are dropped and the cards stack under Flo.
  * All motion is CSS (ai.css) and stops under prefers-reduced-motion. */
+const floMark = require('./flomark');
 const W = 1000, BASE_H = 560;
 const HUB0 = { x: 500, y: 235, r: 90 };
 const ROWS = [95, 205, 315, 425];      // card centres, top to bottom
@@ -105,15 +106,16 @@ module.exports = function flow(s, SITE, u) {
     return `<svg class="ff-neurons" viewBox="-180 -180 360 360" aria-hidden="true" focusable="false">${out}</svg>`;
   };
   const sub = () => (s.hub && s.hub.caption ? `<small class="ff-sub">${rich(s.hub.caption)}</small>` : '');
+  const name = () => (s.hub.name === 'Flo' ? `<b class="flo-b">${floMark()}</b>` : `<b>${rich(s.hub.name)}</b>`);
   const hubHtml = () => (s.hub && s.hub.face
     ? `<div class="ff-hub ff-hub-face${s.hub.neurons ? ' ff-hub-neurons' : ''}${s.hub.caption ? ' ff-hub-capped' : ''}" role="img" aria-label="${esc(s.hub.alt || (s.hub.name + ', the brain behind your team'))}">` +
       (s.hub.neurons ? neurons() : '') +
-      `<img src="${esc(s.hub.face)}" alt="" width="180" height="180" loading="lazy" decoding="async"><b>${rich(s.hub.name)}</b>` + sub() +
+      `<img src="${esc(s.hub.face)}" alt="" width="180" height="180" loading="lazy" decoding="async">${name()}` + sub() +
       (s.hub.href ? `<a class="ff-a" href="${esc(s.hub.href)}" aria-label="${esc(s.hub.alt || s.hub.name)}"></a>` : '') + `</div>`
     : s.hub
     ? `<div class="ff-hub ff-hub-brain" role="img" aria-label="${esc(s.hub.alt || (s.hub.name + ', the brain behind your team'))}">${BRAIN}<b>${rich(s.hub.name)}</b>` +
       (s.hub.caption ? `<small class="ff-sub">${rich(s.hub.caption)}</small>` : '') + `</div>`
-    : `<div class="ff-hub"><img src="${esc(s.image || '/img/flo/flo.webp')}" alt="Flo, who leads your team" width="180" height="180" loading="lazy" decoding="async"><b>Flo</b></div>`);
+    : `<div class="ff-hub"><img src="${esc(s.image || '/img/flo/flo.webp')}" alt="Flo, who leads your team" width="180" height="180" loading="lazy" decoding="async"><b class="flo-b">${floMark()}</b></div>`);
   const pct = (n, of) => f(100 * n / of) + '%';
   return `<section class="${secCls(s)}"${s.id ? ` id="${s.id}"` : ''}><div class="wrap">` + head2(s, { center: true }) +
     `<div class="ff mt-lg reveal" style="--hx:${pct(HUB.x, W)};--hy:${pct(HUB.y, H)};--hd:${pct(HUB.r * 2, W)};--ay:${pct(approveY, H)}${six ? `;--ffh:${H};--cw:${CARD / 10}%` : ''}">` +

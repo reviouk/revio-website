@@ -3,6 +3,7 @@
  * is rendered here as plain HTML in the default view (GBP, monthly), and the
  * same data is embedded as JSON so the small script in public/ai.js can switch
  * view without any new request. The maths below is mirrored in ai.js. */
+const floMark = require('./flomark');
 module.exports = function prices(s, SITE, u) {
   const { rich, esc, head2, secCls } = u;
   const d = s.data;
@@ -48,7 +49,7 @@ module.exports = function prices(s, SITE, u) {
     `<p class="setup">${rich(b.note)}</p></div>`).join('');
 
   const included = (d.included || []).map((x) =>
-    `<li><span class="ic">${u.icon(x.icon || 'tick')}</span><strong>${rich(x.title)}</strong><span class="t">${rich(x.text)}</span></li>`).join('');
+    `<li><span class="ic">${u.icon(x.icon || 'tick')}</span><strong>${x.flo ? floMark() : ''}${rich(x.title)}</strong><span class="t">${rich(x.text)}</span></li>`).join('');
 
   const seg = (label, attr, list, active) =>
     `<div class="pr-group" role="group" aria-label="${esc(label)}"><span class="pr-label">${esc(label)}</span><div class="pr-seg">` +

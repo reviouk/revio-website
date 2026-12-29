@@ -61,7 +61,7 @@ module.exports = {
         bundlesText: 'Every bundle includes all twelve employees, with Iris (Personal assistant) and Roberto (HR and recruitment) coming soon. They differ by how much you use: the minutes of calls Bella answers and the texts your employees send to your customers. Each bundle opens when all of its employees are working. Flo, the brain behind the team, is built in to every bundle.',
         includedTitle: 'Included with every employee',
         included: [
-          { icon: 'spark', title: 'Flo, the brain, built in', text: 'It comes with every employee and every bundle.' },
+          { icon: 'spark', flo: true, title: ', the brain, built in', text: 'It comes with every employee and every bundle.' },
           { icon: 'rocket', title: 'Set up by yourself', text: 'In a few minutes, on your phone or computer.' },
           { icon: 'shield', title: 'Asks before it acts', text: 'You choose how much each employee does alone.' },
           { icon: 'people', title: 'Add or remove employees', text: 'Change your team whenever you like.' },

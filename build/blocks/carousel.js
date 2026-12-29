@@ -3,12 +3,13 @@
  * speech line). A sideways slider (cd.css .hs) with arrows; partials.js moves it
  * on every few seconds and stops once someone scrolls, swipes or clicks.
  * items: { face, src?, name, role?, say, href?, soon?, tone } */
+const floMark = require('./flomark');
 module.exports = function carousel(items, u) {
   const { rich, esc } = u;
   const n = items.length;
   const slides = items.map((a, i) => {
     const src = a.src || `/img/agents/${a.face}.webp`;
-    const who = a.role ? `${rich(a.name)} (${rich(a.role)})` : rich(a.name);
+    const who = a.role ? `${rich(a.name)} (${rich(a.role)})` : a.name === 'Flo' ? floMark() : rich(a.name);
     const state = a.role ? `<small>${a.soon ? 'Coming soon' : 'Working today'}</small>` : '';
     const inner = `<figure class="flo-fig" style="--tone:${esc(a.tone)}"><img src="${esc(src)}" alt="${esc(a.role ? a.name + ', ' + a.role : a.name)}" width="560" height="560" decoding="async"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy"'}>` +
       `<figcaption class="flo-say"><b>${who}</b>${rich(a.say)}${state}</figcaption></figure>`;
