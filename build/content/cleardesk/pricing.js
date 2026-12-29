@@ -69,7 +69,7 @@ module.exports = {
           { icon: 'chat', title: 'Help chat', text: 'Ask a question any time.' },
         ],
         singleTitle: 'Or take one employee on its own.',
-        singleText: 'Two employees are working today. The others are coming soon, and each row says which is which.',
+        singleText: 'Bella and Poppy are ready now. The others are marked coming soon.',
         bundles: [
           { key: 'solo', name: 'Solo', faces: ALL_FACES, text: 'The whole team, for lighter use.', includes: ['All twelve employees', '100 minutes of calls a month', '50 texts to your customers a month'], note: 'Opens when its employees are working.', price: { gbp: 59, usd: 79, eur: 69 } },
           { key: 'team', name: 'Team', featured: true, faces: ALL_FACES, text: 'The whole team, with more calls and texts.', includes: ['All twelve employees', '200 minutes of calls a month', '150 texts to your customers a month', 'Poppy&rsquo;s videos can be added'], note: 'Opens when its employees are working.', price: { gbp: 89, usd: 119, eur: 105 } },

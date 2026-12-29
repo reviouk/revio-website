@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Tally does alone.",
-      "lede": "Tally reports and does not change anything else on your website. Anything it wants to add or send waits for your yes, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Tally reports and does not change anything else on your website. Anything it wants to add or send waits for your approval, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -204,7 +204,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to know your visitors? Ask to be told.",
-      "text": "Leave your details and we will let you know when Tally is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Tally is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

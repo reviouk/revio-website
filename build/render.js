@@ -563,7 +563,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261228" defer></script>
+<script src="/partials.js?v=20261229" defer></script>
 <script src="/ai.js?v=20261227b" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

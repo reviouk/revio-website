@@ -45,7 +45,7 @@ module.exports = {
       items: [
         card('shield', 'You make every decision', 'Roberto will never turn anyone down or offer anyone a job. That is always you.'),
         card('target', 'Only what matters for the job', 'Applications are compared with the list you wrote, and you can see why each one sits where it does.'),
-        card('mail', 'Nothing goes without your yes', 'Adverts and replies wait for you to read them first.'),
+        card('mail', 'Nothing goes without your approval', 'Adverts and replies wait for you to read them first.'),
       ],
     },
     {
@@ -71,7 +71,7 @@ module.exports = {
       ],
     },
     {
-      type: 'cta', id: 'notify', h2: 'Hiring soon? Ask to be told.', text: 'Leave your details and we will let you know when Roberto is ready. The employees working today are ready to start now.',
+      type: 'cta', id: 'notify', h2: 'Hiring soon? Ask to be told.', text: 'Leave your details and we will let you know when Roberto is ready. Bella and Poppy are ready to start now.',
       ctas: [
         { label: 'Book a demo', href: '/book/', style: 'mint' },
         { label: 'Meet the employees working now', href: '/#agents', style: 'ghost' },

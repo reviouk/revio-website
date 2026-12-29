@@ -97,7 +97,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Lex does alone.",
-      "lede": "Lex never signs or sends anything, whatever you choose. Its drafts wait for you. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Lex never signs or sends anything, whatever you choose. Its drafts wait for you. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -198,7 +198,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want contracts explained? Ask to be told.",
-      "text": "Leave your details and we will let you know when Lex is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Lex is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

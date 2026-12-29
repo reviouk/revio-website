@@ -213,7 +213,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want less time in your inbox? Ask to be told.",
-      "text": "Leave your details and we will let you know when Iris is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Iris is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

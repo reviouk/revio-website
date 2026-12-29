@@ -53,8 +53,8 @@ module.exports = {
   "sections": [
     {
       "type": "cards",
-      "kicker": "Working today",
-      "h2": "What Bella does for you today.",
+      "kicker": "Calls and website chat",
+      "h2": "What Bella does for you.",
       "cols": 3,
       "items": [
         {
@@ -151,7 +151,7 @@ module.exports = {
         },
         {
           "title": "Read your summaries",
-          "text": "After each call you get a text. Anything that needs a yes waits for you under \"Waiting for your yes\"."
+          "text": "After each call you get a text. Anything that needs a yes waits for you under \"Waiting for your approval\"."
         }
       ],
       "tone": "wash"
@@ -160,7 +160,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Bella does alone.",
-      "lede": "Bella answers calls and passes on what it hears. You can tell it you are away, pause it, or change your hours and areas whenever you like. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Bella answers calls and passes on what it hears. You can tell it you are away, pause it, or change your hours and areas whenever you like. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {

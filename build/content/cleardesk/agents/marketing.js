@@ -22,7 +22,7 @@ module.exports = {
   "crumbLabel": "Poppy (Social media manager)",
   "badge": "Poppy (Social media manager)",
   "h1": "A week of posts every Monday. <em class=\"mint\">Poppy writes them.</em>",
-  "sub": "Poppy plans a week of social posts for you and writes them in your own voice, each with an idea for a photo. Every post waits for your yes. You can change the words or say no. Then you copy it and post. Short videos, and adverts for Facebook and Instagram, are coming soon.",
+  "sub": "Poppy plans a week of social posts for you and writes them in your own voice, each with an idea for a photo. Every post waits for your approval. You can change the words or say no. Then you copy it and post. Short videos, and adverts for Facebook and Instagram, are coming soon.",
   "ctas": [
     {
       "label": "Get started",
@@ -37,7 +37,7 @@ module.exports = {
   ],
   "heroProof": [
     "A new week of posts every Monday",
-    "Every post waits for your yes",
+    "Every post waits for your approval",
     "Never invents prices, offers, reviews or facts"
   ],
   "sections": [
@@ -64,7 +64,7 @@ module.exports = {
         },
         {
           "icon": "tick",
-          "title": "Waits for your yes",
+          "title": "Waits for your approval",
           "text": "Nothing is final until you approve it. You can change the words or say no."
         },
         {
@@ -83,7 +83,7 @@ module.exports = {
       "type": "cards",
       "kicker": "Coming soon",
       "h2": "Coming soon to Poppy.",
-      "lede": "Poppy is getting ready to do more for your social media. Each of these will wait for your yes, like every post.",
+      "lede": "Poppy is getting ready to do more for your social media. Each of these will wait for your approval, like every post.",
       "cols": 3,
       "items": [
         {
@@ -119,7 +119,7 @@ module.exports = {
         },
         {
           "title": "You say yes, change it or say no",
-          "text": "Posts appear under \"Waiting for your yes\" on your phone."
+          "text": "Posts appear under \"Waiting for your approval\" on your phone."
         },
         {
           "title": "Copy it and post",
@@ -131,7 +131,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Poppy does alone.",
-      "lede": "Poppy writes. You decide. Each post waits for your yes, and you can change the words or say no. Posting by itself is coming later, one network at a time. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Poppy writes. You decide. Each post waits for your approval, and you can change the words or say no. Posting by itself is coming later, one network at a time. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -220,7 +220,7 @@ module.exports = {
         },
         {
           "q": "Can I change a post?",
-          "a": "Yes. Each post waits for your yes. You can change the words, or say no and it is not used."
+          "a": "Yes. Each post waits for your approval. You can change the words, or say no and it is not used."
         },
         {
           "q": "Can I stop it?",

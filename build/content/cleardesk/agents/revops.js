@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Rev does alone.",
-      "lede": "Rev reports to you and never writes to your customers. When it hands a follow-up to Skye or an unpaid invoice to Bill, that employee prepares the message and waits. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Rev reports to you and never writes to your customers. When it hands a follow-up to Skye or an unpaid invoice to Bill, that employee prepares the message and waits. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -204,7 +204,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to see where the money is? Ask to be told.",
-      "text": "Leave your details and we will let you know when Rev is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Rev is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

@@ -518,7 +518,7 @@
       '<p>A team of AI employees you set up yourself. Pick the ones you need: calls answered, posts written, and more on the way. For your business, your job or your home.</p>' +
       '</div>' +
       '<div><h4>AI Employees</h4><ul>' +
-      CD_AGENTS.map(function (a) { return '<li><a href="' + a[0] + '">' + a[1] + ', ' + a[2].charAt(0).toLowerCase() + a[2].slice(1) + '</a></li>'; }).join('') +
+      CD_AGENTS.map(function (a) { return '<li><a href="' + a[0] + '">' + a[1] + ' (' + a[2] + ')</a></li>'; }).join('') +
       '</ul></div>' +
       '<div><h4>Talk to us</h4><ul>' +
       '<li><a href="/pricing/">Pricing</a></li><li><a href="/#integrations">Works with</a></li>' +
@@ -526,7 +526,7 @@
       '<li><a href="' + CD_BOOK + '">Book a demo</a></li>' +
       '<li><a href="mailto:hello@overtoflo.ai">hello@overtoflo.ai</a></li>' +
       '<li><span class="muted">Imperial Place, 4 Maxwell Rd, Borehamwood WD6 1JN</span></li></ul></div>' +
-      '</div><div class="wrap cd-bot"><span>&copy; <span id="revio-yr">2026</span> Lead Signal AI Technologies Limited. Over to Flo is a LeadSignal product. Registered in England and Wales, company number 17361862. Registered office: 22 The Ridgeway, Flitwick, Bedford, MK45 1DH.</span>' +
+      '</div><div class="wrap cd-bot"><span>&copy; <span id="revio-yr">2026</span> Lead Signal AI Technologies Limited. Over to Flo is a LeadSignal product. Registered in England and Wales, company number 17361862. Office: Imperial Place, 4 Maxwell Rd, Borehamwood WD6 1JN.</span>' +
       '<span class="sp"></span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></footer>';
   }
 

@@ -43,7 +43,7 @@ module.exports = {
       "narrow": true,
       "items": [
         {
-          "title": "Look under Waiting for your yes",
+          "title": "Look under Waiting for your approval",
           "text": "Each post is a card. It shows the network, the day, the words and a <strong>Photo idea</strong>."
         },
         {

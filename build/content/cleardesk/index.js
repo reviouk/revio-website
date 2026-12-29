@@ -56,12 +56,12 @@ module.exports = {
         { face: 'tally', tone: '#4aa3ff', href: '/agents/data/', title: 'Tally (Data analyst)', text: 'A plain report every Monday. Coming soon' },
         { face: 'lex', tone: '#8b9bff', href: '/agents/legal/', title: 'Lex (Legal)', text: 'Simple agreements drafted. Coming soon' },
       ],
-      note: 'Bella and Poppy are working today. The others are coming soon.',
+      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
       type: 'showcase', id: 'agents', h2: 'Tell your AI employees what you need.',
-      lede: 'Bella and Poppy are working today. The other employees are coming soon.',
+      lede: 'Bella and Poppy are ready now. The other employees are coming soon.',
       items: [
         { face: 'bella', name: 'Bella', href: '/agents/receptionist/', size: 'wide',
           say: 'Bella, answer my calls while I&rsquo;m out on a job.',
@@ -73,7 +73,7 @@ module.exports = {
         { face: 'poppy', name: 'Poppy', href: '/agents/marketing/', size: 'wide',
           say: 'Poppy, write this week&rsquo;s posts for me.',
           line: 'Poppy (Social media manager) writes them every Monday in your voice. You say yes, then copy and post.',
-          phone: { role: 'Social media manager', title: 'Waiting for your yes', cards: [
+          phone: { role: 'Social media manager', title: 'Waiting for your approval', cards: [
             { top: 'Monday', photo: 'Photo idea: your latest kitchen in daylight', text: 'Thinking about a new kitchen? Tell us what you would change about yours.', buttons: ['Approve', 'Ask for a change'] },
             { rows: [['Wednesday', 'A tip from the workshop'], ['Friday', 'Before and after']] },
           ] } },
@@ -85,7 +85,7 @@ module.exports = {
           say: 'Skye, find me new leads and follow them up.',
           line: 'Skye (Sales rep) does your lead generation. It finds businesses that fit, emails them from your own inbox and books calls in your diary.',
           phone: { role: 'Sales rep', title: 'Follow-ups due', cards: [
-            { rows: [['Sample Cafe', 'Replied. Call booked'], ['Example Studio', 'First email. Needs your yes'], ['Demo Lettings', 'No reply yet. Follow-up next']] },
+            { rows: [['Sample Cafe', 'Replied. Call booked'], ['Example Studio', 'First email. Needs your approval'], ['Demo Lettings', 'No reply yet. Follow-up next']] },
             { top: 'For Example Studio', text: 'Hello, would a short call this week suit you?', buttons: ['Approve', 'Ask for a change'] },
           ] } },
         { face: 'bill', name: 'Bill', href: '/agents/accounts/', soon: true,
@@ -121,24 +121,24 @@ module.exports = {
         { title: 'Tell Flo about you', text: 'Tell Flo about yourself once. It can read your website to save you typing. Every employee uses what it learns.' },
         { title: 'Pick your employees', text: 'Choose the employees you want, one at a time. Add another whenever you like.' },
         { title: 'Decide how much each does alone', text: 'Every employee has a setting called "How much it does alone". You choose it employee by employee.' },
-        { title: 'Say yes from your phone', text: 'When an employee needs your yes, it waits for you on your phone. One tap and it carries on.' },
+        { title: 'Say yes from your phone', text: 'When an employee needs your approval, it waits for you on your phone. One tap and it carries on.' },
       ],
     },
     {
       type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each employee does alone.', cols: 3,
       lede: 'Each employee has the same setting, with three choices. Change it whenever you like.',
       items: [
-        { icon: 'tick', title: 'Asks me first', text: 'The employee does the work, then waits for your yes before anything goes out.' },
+        { icon: 'tick', title: 'Asks me first', text: 'The employee does the work, then waits for your approval before anything goes out.' },
         { icon: 'target', title: 'Acts within my limits', text: 'The employee gets on with the jobs you have allowed. Anything outside your limits comes to you.' },
         { icon: 'rocket', title: 'Acts on its own', text: 'The employee handles the job from start to finish and tells you what it did.' },
       ],
     },
     {
       type: 'split', reverse: true,
-      kicker: 'Waiting for your yes',
+      kicker: 'Waiting for your approval',
       h2: 'Anything that needs you waits in one place.',
       body: [
-        'When an employee has something that needs your yes, it appears under "Waiting for your yes" on your phone. A post from Poppy is one example.',
+        'When an employee has something that needs your approval, it appears under "Waiting for your approval" on your phone. A post from Poppy is one example.',
         'Read it, say yes, or ask for a change. If you would rather an employee did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.',
       ],
       bullets: ['One list, on your phone', 'Say yes, or ask for a change', 'A help chat, and a real person if you need one'],
@@ -176,8 +176,8 @@ module.exports = {
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself once, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
         { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
-        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your yes before it does anything.' },
-        { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your yes" on your phone.' },
+        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.' },
+        { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your approval" on your phone.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
         { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],

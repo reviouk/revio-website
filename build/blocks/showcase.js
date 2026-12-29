@@ -75,7 +75,7 @@ module.exports = function showcase(s, SITE, u) {
     '</div></div>';
 
   const img = (a, cls, size) => `<img class="${cls}" src="/img/agents/${esc(a.face)}.webp" alt="" width="${size}" height="${size}" loading="lazy" decoding="async">`;
-  const state = (a) => `<p class="sc-state">${a.soon ? 'Coming soon' : 'Working today'}</p>`;
+  const state = (a) => (a.soon ? '<p class="sc-state">Coming soon</p>' : '');
   const link = (a) => `<a class="sc-link" href="${esc(a.href)}">${rich(a.say)}</a>`;
 
   let wide = 0;

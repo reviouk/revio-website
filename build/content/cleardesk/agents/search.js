@@ -109,7 +109,7 @@ module.exports = {
         },
         {
           "title": "Finn does the work each month",
-          "text": "It writes an article and finds what local customers search for. Drafts wait for your yes."
+          "text": "It writes an article and finds what local customers search for. Drafts wait for your approval."
         },
         {
           "title": "Finn asks for a review",
@@ -121,7 +121,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Finn does alone.",
-      "lede": "Finn will show you what it wants to publish or send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Finn will show you what it wants to publish or send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -234,7 +234,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to be found locally? Ask to be told.",
-      "text": "Leave your details and we will let you know when Finn is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Finn is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

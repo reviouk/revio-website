@@ -7,14 +7,14 @@ const C = S.CLEARDESK;
 module.exports = {
   slug: 'cleardesk/book',
   title: 'Book a Demo of Over to Flo | Over to Flo by LeadSignal',
-  description: 'Book a short, friendly demo of Over to Flo with a real person. See the employees working today, ask anything, and decide in your own time. No pressure.',
+  description: 'Book a short, friendly demo of Over to Flo with a real person. See Bella and Poppy at work, ask anything, and decide in your own time. No pressure.',
   keywords: ['book over to flo demo', 'ai assistant demo uk', 'ai agents for small business demo'],
   utility: true,
   art: 'clock',
   heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team', say: 'Come and have a look. I&rsquo;ll be listening in.' },
   badge: 'Book a demo',
   h1: 'A friendly look at Flo, <em class="mint">with a person.</em>',
-  sub: 'Would you like to see it before you sign up? Pick a time and we will show you the employees working today, answer your questions and tell you what is coming.',
+  sub: 'Would you like to see it before you sign up? Pick a time and we will show you Bella and Poppy at work, answer your questions and tell you what is coming.',
   ctas: [
     { label: 'Pick a time below', href: '#diary', style: 'mint' },
   ],
@@ -25,9 +25,9 @@ module.exports = {
     {
       type: 'cards', kicker: 'In the demo', h2: 'What we will show you.', cols: 3,
       items: [
-        { icon: 'phone', title: 'The employees working today', text: 'Bella answering a call, and Poppy writing a week of posts in your own voice.' },
+        { icon: 'phone', title: 'Bella and Poppy at work', text: 'Bella answering a call, and Poppy writing a week of posts in your own voice.' },
         { icon: 'clock', title: 'What is coming', text: 'Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto, and what is next for Poppy.' },
-        { icon: 'tick', title: 'You stay in charge', text: 'How "How much it does alone" and "Waiting for your yes" work on your phone.' },
+        { icon: 'tick', title: 'You stay in charge', text: 'How "How much it does alone" and "Waiting for your approval" work on your phone.' },
       ],
     },
     {

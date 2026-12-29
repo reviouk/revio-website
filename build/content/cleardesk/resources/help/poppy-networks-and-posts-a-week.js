@@ -68,7 +68,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Want posts now rather than on Monday? Choose <strong>Write some posts now</strong>. You will see \"Poppy is writing...\" and new posts appear under <strong>Waiting for your yes</strong>.</li><li>A day that already has a post waiting is left alone, so pressing the button twice does not double up.</li><li>There are limits. Poppy can write for you on demand up to three times a day, and up to 40 posts in a month. My Flo shows how many it has written this month.</li><li>Poppy plans posts across the coming days, starting tomorrow.</li><li>If Poppy is paused, <strong>Write some posts now</strong> is hidden. Switch Poppy back on to get new posts.</li></ul>"
+      "html": "<ul><li>Want posts now rather than on Monday? Choose <strong>Write some posts now</strong>. You will see \"Poppy is writing...\" and new posts appear under <strong>Waiting for your approval</strong>.</li><li>A day that already has a post waiting is left alone, so pressing the button twice does not double up.</li><li>There are limits. Poppy can write for you on demand up to three times a day, and up to 40 posts in a month. My Flo shows how many it has written this month.</li><li>Poppy plans posts across the coming days, starting tomorrow.</li><li>If Poppy is paused, <strong>Write some posts now</strong> is hidden. Switch Poppy back on to get new posts.</li></ul>"
     },
     {
       "type": "faq",

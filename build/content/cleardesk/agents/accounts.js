@@ -64,7 +64,7 @@ module.exports = {
         },
         {
           "icon": "tick",
-          "title": "Waits for your yes",
+          "title": "Waits for your approval",
           "text": "You choose how much Bill does alone, from asking first to acting on its own."
         }
       ]
@@ -97,7 +97,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Bill does alone.",
-      "lede": "Bill will not send anything you have not allowed. Start with \"Asks me first\" and see each invoice and reminder before it goes. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Bill will not send anything you have not allowed. Start with \"Asks me first\" and see each invoice and reminder before it goes. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -177,7 +177,7 @@ module.exports = {
         },
         {
           "q": "Will the reminders upset my customers?",
-          "a": "They are polite. With \"Asks me first\" you see each one before it goes, so nothing leaves without your yes."
+          "a": "They are polite. With \"Asks me first\" you see each one before it goes, so nothing leaves without your approval."
         },
         {
           "q": "Does Bill give tax, investment or lending advice?",
@@ -197,7 +197,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want invoices that chase themselves? Ask to be told.",
-      "text": "Leave your details and we will let you know when Bill is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Bill is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

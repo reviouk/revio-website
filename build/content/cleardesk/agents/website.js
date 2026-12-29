@@ -89,7 +89,7 @@ module.exports = {
         },
         {
           "title": "Ask for changes",
-          "text": "Tell Paige what to change. Changes can wait for your yes."
+          "text": "Tell Paige what to change. Changes can wait for your approval."
         }
       ]
     },
@@ -97,7 +97,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Paige does alone.",
-      "lede": "Paige will show you the website and any change before it goes live, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Paige will show you the website and any change before it goes live, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -197,7 +197,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Need a website? Ask to be told.",
-      "text": "Leave your details and we will let you know when Paige is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Paige is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

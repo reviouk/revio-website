@@ -96,7 +96,7 @@ module.exports = {
         },
         {
           "title": "Skye finds them and writes",
-          "text": "A list of good fits, with the first email and the follow-ups ready for your yes."
+          "text": "A list of good fits, with the first email and the follow-ups ready for your approval."
         },
         {
           "title": "You talk to the keen ones",
@@ -108,7 +108,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide how much Skye does alone.",
-      "lede": "Skye will show you what it wants to send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Skye will show you what it wants to send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "cols": 3,
       "items": [
         {
@@ -185,7 +185,7 @@ module.exports = {
         },
         {
           "q": "Does it send emails without asking?",
-          "a": "No. Skye prepares each email and waits for your yes, unless you choose to let it act on its own."
+          "a": "No. Skye prepares each email and waits for your approval, unless you choose to let it act on its own."
         },
         {
           "q": "Whose email address does it send from?",
@@ -213,7 +213,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want more customers to talk to? Ask to be told.",
-      "text": "Leave your details and we will let you know when Skye is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Skye is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

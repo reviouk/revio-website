@@ -31,7 +31,7 @@ module.exports = function prices(s, SITE, u) {
   const rows = d.agents.map((a, i) => {
     const live = a.status === 'live';
     return `<li class="pr-row reveal" style="--d:${i}"><div class="pr-main">${face(a.key, 48)}<div>` +
-      `<div class="pr-title"><a href="${esc(a.href)}">${rich(a.name)}</a><span class="pr-badge ${live ? 'live' : 'soon'}">${live ? 'Working today' : 'Coming soon'}</span></div>` +
+      `<div class="pr-title"><a href="${esc(a.href)}">${rich(a.name)}</a>${live ? '' : '<span class="pr-badge soon">Coming soon</span>'}</div>` +
       `<p>${rich(a.text)}</p></div></div>` +
       (a.price ? priceBlock(a.key, a.price, 'pr-price')
         : '<div class="pr-price"><div class="pr-amt-line"><span class="pr-per">Coming soon</span></div></div>') +

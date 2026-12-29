@@ -100,7 +100,7 @@ module.exports = {
         },
         {
           "title": "Ellie plans and writes",
-          "text": "A plan, with each email ready for your yes."
+          "text": "A plan, with each email ready for your approval."
         },
         {
           "title": "See how it went",
@@ -113,7 +113,7 @@ module.exports = {
       "kicker": "You stay in charge",
       "h2": "You decide how much Ellie does alone.",
       "cols": 3,
-      "lede": "Each email will wait for your yes, unless you choose otherwise. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your yes\" on your phone.",
+      "lede": "Each email will wait for your approval, unless you choose otherwise. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
       "items": [
         {
           "icon": "tick",
@@ -189,7 +189,7 @@ module.exports = {
         },
         {
           "q": "Does it send emails without asking?",
-          "a": "No. Each email will wait for your yes, unless you choose otherwise."
+          "a": "No. Each email will wait for your approval, unless you choose otherwise."
         },
         {
           "q": "Whose address does it send from?",
@@ -209,7 +209,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to stay in touch with less effort? Ask to be told.",
-      "text": "Leave your details and we will let you know when Ellie is ready. The employees working today are ready to start now.",
+      "text": "Leave your details and we will let you know when Ellie is ready. Bella and Poppy are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",
