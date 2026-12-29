@@ -128,7 +128,7 @@ module.exports = {
     },
     {
       type: 'intro', narrow: true, tone: 'wash',
-      body: ['Over to Flo is made for individuals and small businesses. Larger companies are looked after by <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a>.'],
+      body: ['Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.'],
     },
     {
       type: 'cta', h2: 'Ready to hand something over?',

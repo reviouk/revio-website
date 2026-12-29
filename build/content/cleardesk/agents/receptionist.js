@@ -144,7 +144,7 @@ module.exports = {
           "title": "A good fit",
           "items": [
             "A business where calls go unanswered while you are on a job or with a customer",
-            "A sole trader or a small team with one phone number",
+            "A business with one main phone number, whether you work alone or with a team",
             "Anyone who would rather have a short summary after each call than a voicemail"
           ]
         }

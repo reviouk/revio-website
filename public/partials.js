@@ -121,8 +121,8 @@
           label: 'Fixed price',
           items: ['Agents, automations, apps from &pound;4,500', 'Code and accounts in your name'] },
         { href: 'https://overtoflo.ai/', icon: ICON.chat, img: '/img/flo/flo.webp', title: 'Over to Flo',
-          blurb: 'Flo, a personal assistant for sole traders and companies up to forty staff. Missed calls answered and social posts written.',
-          label: 'Small businesses',
+          blurb: 'A team of AI employees for a business of any size. Missed calls answered and social posts written.',
+          label: 'AI employees',
           items: ['Over to Flo packages from &pound;295', 'Live in days, cancel any time'] }
       ],
       rowsTitle: 'Every AI service',
@@ -142,7 +142,7 @@
         { href: '/ai-strategy/', icon: ICON.growth, title: 'AI strategy', desc: 'A one-page plan with the first three builds' },
         { href: '/funded-ai-projects/', icon: ICON.data, title: 'Funded AI projects', desc: 'R&amp;D relief, KTP, grants' },
         { href: '/ai-roi-calculator/', icon: ICON.growth, title: 'AI ROI calculator', desc: 'What it would return for you' },
-        { href: 'https://overtoflo.ai/pricing/', icon: ICON.grid, title: 'Small business pricing', desc: 'Flo Solo, Team and Business' },
+        { href: 'https://overtoflo.ai/pricing/', icon: ICON.grid, title: 'Over to Flo pricing', desc: 'Flo Solo, Team and Business' },
         { href: '/ai-services/', icon: ICON.grid, title: 'All AI services', desc: 'The whole list, with prices' }
       ]
     },
@@ -336,7 +336,7 @@
       ['/voice-ai/', 'Voice AI'],
       ['/ai-enablement/', 'Training &amp; Enablement'],
       ['/ai-governance-compliance/', 'Governance &amp; Compliance'],
-      ['https://overtoflo.ai/', 'Over to Flo: an AI assistant for small businesses'],
+      ['https://overtoflo.ai/', 'Over to Flo: AI employees for your business'],
       ['/ai-services/', 'All AI services']
     ] },
     { h: 'Industries', links: [

@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources",
   "meetingRows": false,
   "title": "Resources: Help Guides and Blog | Over to Flo",
-  "description": "Help guides for My Flo and practical posts for small businesses. Learn to switch on an employee, approve Poppy's posts, and handle everyday jobs.",
+  "description": "Help guides for My Flo and practical posts for your business. Learn to switch on an employee, approve Poppy's posts, and handle everyday jobs.",
   "keywords": [
     "over to flo resources",
     "my flo help guides",
@@ -14,7 +14,7 @@ module.exports = {
   "crumbLabel": "Resources",
   "badge": "Resources",
   "h1": "Resources. <em class=\"mint\">Help guides and practical reading.</em>",
-  "sub": "Step by step help for My Flo, and short posts for people who run a small business.",
+  "sub": "Step by step help for My Flo, and short posts for people who run a business.",
   "ctas": [
     {
       "label": "Help guides",
@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "Here you will find two things. The help guides show you how to use My Flo, one job at a time. The blog has practical posts for sole traders and small businesses."
+        "Here you will find two things. The help guides show you how to use My Flo, one job at a time. The blog has practical posts for anyone running a business."
       ]
     },
     {
@@ -96,7 +96,7 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "Blog",
-      "h2": "Practical posts for small business.",
+      "h2": "Practical posts for your business.",
       "cols": 3,
       "items": [
         {

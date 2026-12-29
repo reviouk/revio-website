@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources/blog",
   "meetingRows": false,
   "title": "Over to Flo Blog: Practical Help for Small Business",
-  "description": "Practical reading for sole traders and small businesses: what to post on social media, how to chase an unpaid invoice politely, and handling missed calls.",
+  "description": "Practical reading for anyone running a business: what to post on social media, how to chase an unpaid invoice politely, and handling missed calls.",
   "keywords": [
     "small business blog uk",
     "sole trader tips",
@@ -13,8 +13,8 @@ module.exports = {
   "art": "book",
   "crumbLabel": "Blog",
   "badge": "Blog",
-  "h1": "The blog. <em class=\"mint\">Practical help for small business.</em>",
-  "sub": "Short, plain posts for sole traders and small businesses, with wording you can use today.",
+  "h1": "The blog. <em class=\"mint\">Practical help for your business.</em>",
+  "sub": "Short, plain posts for anyone running a business, with wording you can use today.",
   "ctas": [
     {
       "label": "Help guides",
@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "Running a small business means doing everything yourself. These posts take three everyday jobs and make them simpler. Each one gives you a pattern, or words you can copy."
+        "Running a business comes with plenty of small jobs. These posts take three of them and make them simpler. Each one gives you a pattern, or words you can copy."
       ]
     },
     {
@@ -81,7 +81,7 @@ module.exports = {
       "items": [
         {
           "q": "Who is the blog for?",
-          "a": "Sole traders and owners of small businesses who want practical help with everyday jobs."
+          "a": "Anyone running a business who wants practical help with everyday jobs, whether you work alone or with a team."
         },
         {
           "q": "Is it advice?",
@@ -120,7 +120,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of employees for small businesses. Each one asks before it acts.",
+      "text": "Over to Flo is a team of AI employees for businesses of any size. Each one asks before it acts.",
       "ctas": [
         {
           "label": "Meet the employees",
