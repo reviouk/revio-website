@@ -748,6 +748,7 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 .bk-link { padding: 10px 0; border: 0; background: none; color: var(--purple); font-size: 16px; font-weight: 600; cursor: pointer; }
 .bk-link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .bk-pick > .bk-link { margin-top: 18px; }
+.bk-ask h3 { font-size: 24px; }
 .bk-done, .bk-empty { padding: 52px 36px; text-align: center; }
 .bk-done > * + *, .bk-empty > * + * { margin-top: 10px; }
 .bk-done .bk-zone { margin-top: 2px; }

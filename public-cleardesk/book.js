@@ -1,12 +1,12 @@
 /* Our own demo calendar on the Over to Flo booking page (29 Dec 2026).
  * It asks the app for free times, books one, and moves or cancels it from the
- * private link in the visitor's email. If the app cannot offer times, the
- * Microsoft diary is shown in its place. Everything goes in as text, never as HTML. */
+ * private link in the visitor's email. If the app cannot offer times, our own
+ * form asks which times suit instead. Everything goes in as text, never as HTML. */
 (function () {
   'use strict';
   var box = document.querySelector('.ai-book[data-own]');
   if (!box || !window.fetch) return;
-  var API = box.getAttribute('data-own'), SPARE = box.getAttribute('data-src') || '';
+  var API = box.getAttribute('data-own');
   var MAIL = 'hello@overtoflo.ai';
   var zone = 'Europe/London';
   try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || zone; } catch (e) { /* UK time */ }
@@ -203,11 +203,42 @@
   }
 
   // ---------------------------------------------------------------- start
+  /* No diary to offer: our own form, straight into our own CRM. */
   function spare() {
-    if (!/^https:\/\//.test(SPARE)) { show('empty', h('h3', null, 'Tell us when suits you.'), h('p', null, 'Email ', h('a', { href: 'mailto:' + MAIL }, MAIL), ' with two or three times and we will confirm one.')); return; }
-    var f = document.createElement('iframe');
-    f.src = SPARE; f.title = 'Book a demo'; f.loading = 'lazy'; f.setAttribute('allow', 'clipboard-write');
-    box.textContent = ''; box.appendChild(f);
+    var title = h('h3', null, 'Tell us when suits you.');
+    var note = h('p', { class: 'bk-warn', role: 'alert', hidden: true });
+    var go = h('button', { type: 'submit', class: 'btn btn-purple' }, 'Send');
+    var trap = h('input', { type: 'text', name: 'website_url', tabindex: '-1', autocomplete: 'off' });
+    var form = h('form', { class: 'bk-form', onsubmit: function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      go.disabled = true; go.textContent = 'Sending...'; note.hidden = true;
+      send({ form_id: 'demo', contact_name: typed.name, contact_email: typed.email, company_name: typed.company, phone: typed.phone,
+        main_problem: 'Times that suit: ' + typed.when + (typed.about ? '\n\nWhat they would like to see: ' + typed.about : ''),
+        page: location.origin + location.pathname, website_url: trap.value })
+        .then(function () {
+          var thanks = h('h3', null, 'Thank you. We have your times.');
+          show('done', thanks, h('p', null, 'We will reply by email to agree one.'));
+          focusOn(thanks);
+        })
+        .catch(function (err) {
+          go.disabled = false; go.textContent = 'Send'; note.textContent = err.message; note.hidden = false; note.scrollIntoView({ block: 'nearest' });
+        });
+    } },
+    field('name', 'Your name', { type: 'text', autocomplete: 'name', required: true, maxlength: 80 }), field('email', 'Email', { type: 'email', autocomplete: 'email', required: true, maxlength: 200 }),
+    field('company', 'Business name', { type: 'text', autocomplete: 'organization', maxlength: 120 }), field('phone', 'Phone number', { type: 'tel', autocomplete: 'tel', maxlength: 30 }),
+    field('when', 'Days and times that suit you', { rows: 2, required: true, maxlength: 500, wide: true, placeholder: 'For example, Tuesday or Wednesday morning' }),
+    field('about', 'What would you like to see?', { rows: 3, maxlength: 1000, wide: true }),
+    h('div', { class: 'bk-trap', 'aria-hidden': 'true' }, trap),
+    h('div', { class: 'bk-wide' }, note, h('div', { class: 'bk-acts' }, go),
+      h('p', { class: 'bk-hint' }, 'We use these details to arrange your demo and reply to you. ', h('a', { href: '/privacy/' }, 'Privacy'), '.')));
+    show('ask', title, form);
+  }
+  function send(body) {
+    return fetch(API.replace(/\/demos$/, '/enquiries'), { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(function (r) {
+      if (r.ok) return null;
+      throw new Error(r.status === 429 ? 'That is a lot of tries. Please wait a while, or email ' + MAIL + '.' : 'That did not send. Please check your email address and try again, or write to ' + MAIL + '.');
+    }, function () { throw new Error('We could not send that. Check your connection and try again.'); });
   }
   function fresh() {
     state.booking = null; state.moving = false;
