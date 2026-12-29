@@ -56,7 +56,6 @@ module.exports = {
         { face: 'tally', tone: '#4aa3ff', href: '/agents/data/', title: 'Tally (Data analyst)', text: 'A plain report every Monday. Coming soon' },
         { face: 'lex', tone: '#8b9bff', href: '/agents/legal/', title: 'Lex (Legal)', text: 'Simple agreements drafted. Coming soon' },
       ],
-      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       /* One large tile per agent. Facts come from each agent's own page; names in the examples are samples. */
@@ -128,7 +127,6 @@ module.exports = {
       type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in a <a href="/book/">demo</a>.',
       groups: require('../../jobs'),
-      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each employee does alone.', cols: 3,

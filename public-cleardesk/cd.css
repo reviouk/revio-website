@@ -796,3 +796,10 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
   .ft-yes ul { max-width: none; }
   .ft-yes img { width: auto; height: 200px; right: 50%; transform: translateX(50%); }
 }
+
+/* ---------- The numbered steps: white cards with a yellow number, in both themes (Rob, 29 Dec 2026) ---------- */
+.cd-page .ai-step { background: #fff; border-color: #e4e5ef; color: #0b081c; }
+.cd-page .ai-step::before { display: none; }
+.cd-page .ai-step h3 { color: #0b081c; }
+.cd-page .ai-step p { color: #4d5164; font-size: 16px; }
+.cd-page .ai-step-n { background: #ffd054; color: #0b081c; }

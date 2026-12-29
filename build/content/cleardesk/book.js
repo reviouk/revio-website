@@ -32,7 +32,6 @@ module.exports = {
       type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in the demo.',
       groups: require('../../jobs'),
-      note: 'Bella and Poppy are ready now. The others are coming soon.',
     },
     {
       type: 'steps', tone: 'wash', kicker: 'How it goes', h2: 'Three easy steps.',

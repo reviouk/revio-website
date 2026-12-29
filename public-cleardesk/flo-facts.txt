@@ -12,7 +12,6 @@ Pick a part of your business and see who takes care of what. Ask us about any of
 - Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Turn your news into a newsletter (Ellie); Welcome new leads by email (Ellie); Build a website of up to five pages (Paige); Check your website every week (Finn); Help you show up in search and AI answers (Finn); Get back in touch with past customers (Ellie)
 - Admin, day to day: Answer the calls you miss (Bella); Reply to visitors on your website chat (Bella); Sort your inbox and draft the replies (Iris); Keep your diary in order (Iris); Send invoices and chase the late ones (Bill); Draft simple agreements in plain English (Lex); Write a job advert (Roberto); Keep every application in one list (Roberto)
 - Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
-Bella and Poppy are ready now. The others are coming soon.
 You decide how much each employee does alone.
 Each employee has the same setting, with three choices. Change it whenever you like.
 - Asks me first: The employee does the work, then waits for your approval before anything goes out.
@@ -157,6 +156,26 @@ Q: Does it send emails without asking? A: No. Each email will wait for your appr
 Q: Whose address does it send from? A: Yours. Ellie will send from your own inbox, or through your email platform if you connect it.
 Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie will look after email.
 Q: How is it different from Skye? A: Skye will write to new prospects to win customers. Ellie will write to people who have already signed up to hear from you.
+
+## Meet Flo. The brain behind your team. (https://overtoflo.ai/agents/flo/)
+Flo gets to know your business, looks at what has been done every day and tells you what matters. It comes with every employee, at no extra charge.
+What Flo does for you.
+- Gets to know your business: Tell it what you do, or let it read your website. Add anything new whenever you like, and your employees use it.
+- Sends your daily brief: A few lines each morning on what your team did, at the time you choose.
+- Suggests what to do next: Up to three ideas, based on what is happening in your business.
+- Turns an idea into a plan: Say what you would like to do. Flo sets out the steps and waits for your go ahead.
+- Keeps approvals together: Anything an employee needs from you waits in one list, on your phone.
+- Answers your questions: Ask Flo how something works, or what needs you today.
+A day with Flo.
+- Read your brief: Calls answered, posts sent and new contacts, in a few lines.
+- See what needs you: Say yes, or ask for a change.
+- Tell Flo your idea: An offer, an event, or something you keep putting off.
+- Give the go ahead: Flo turns the plan into a list of tasks for you to tick off.
+Questions about Flo.
+Q: Does Flo cost extra? A: No. Flo comes with every employee. You only pay for the employees you choose.
+Q: What does Flo know about my business? A: What you tell it, what it reads on your website if you let it, and the work your employees have done. You can see your business details and change them at any time.
+Q: Can I turn the daily brief off? A: Yes. You can change its time or switch it off in My Flo.
+Q: Does Flo act without asking? A: Flo suggests, plans and reports. Each employee has its own setting for how much it does alone, and you choose it.
 
 ## Contracts in plain English. Lex reads them. (https://overtoflo.ai/agents/legal/)
 Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. It is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.
