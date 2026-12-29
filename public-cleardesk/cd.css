@@ -48,9 +48,11 @@
 .cd-foot { margin-top: 60px; border-top: 1px solid var(--line); background: var(--panel); }
 .cd-foot .wrap { padding: 40px 24px 28px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 32px; }
 .cd-foot p { color: var(--muted); font-size: 14px; max-width: 42ch; margin-top: 12px; }
+.cd-foot p.cd-strap { color: var(--ink); font-family: var(--fh); font-size: 19px; font-weight: 700; line-height: 1.3; max-width: none; margin-top: 14px; }
 .cd-foot h4 { font-family: var(--fh); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
 .cd-foot ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 7px; }
 .cd-foot li a { color: var(--ink); font-size: 14.5px; }
+.cd-foot li span { color: var(--muted); font-size: 14.5px; line-height: 1.5; }
 .cd-foot li a:hover { color: var(--purple); }
 .cd-foot .cd-flo { display: flex; align-items: center; gap: 12px; margin-top: 16px; font-size: 13.5px; color: var(--muted); }
 .cd-foot .cd-flo img { width: 44px; height: 44px; border-radius: 50%; background: rgba(88,98,255,.12); object-fit: cover; object-position: 50% 12%; }
