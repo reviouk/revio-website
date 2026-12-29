@@ -2,19 +2,19 @@
 module.exports = {
   "slug": "cleardesk/resources/help/switch-on-an-agent",
   "meetingRows": false,
-  "title": "Switch On an Employee and Pay by Card | Over to Flo Help",
-  "description": "How to switch on an employee in My Flo, choose to pay monthly, every three months or yearly, and pay by card. Includes what you see afterwards. Step by step.",
+  "title": "Switch On an Employee | Over to Flo Help",
+  "description": "Your plan has the whole team in it. How to switch an employee on in My Flo, and how to see the hours of work it has done. Step by step.",
   "keywords": [
     "switch on ai agent",
-    "over to flo pay by card",
+    "over to flo hours of work",
     "my flo more agents",
-    "pay monthly or yearly ai agent"
+    "over to flo plans"
   ],
   "art": "calc",
   "crumbLabel": "Switch on an employee",
   "badge": "Help guide",
-  "h1": "Switch on an employee. <em class=\"mint\">Pay by card.</em>",
-  "sub": "You switch on an employee yourself, in a few minutes. You choose how often to pay.",
+  "h1": "Switch on an employee. <em class=\"mint\">It is in your plan.</em>",
+  "sub": "Every plan has the whole team. You switch on the employees you want, whenever you like.",
   "ctas": [
     {
       "label": "Open My Flo",
@@ -32,31 +32,27 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "There is no setup fee. You pick an employee, pay by card and it appears on your page. Only the account owner can switch an employee on."
+        "There is nothing extra to pay when you switch an employee on. It shares the hours of work in your plan. Only the account owner can switch an employee on."
       ]
     },
     {
       "type": "steps",
       "tone": "wash",
       "kicker": "Step by step",
-      "h2": "Switch on in four steps.",
+      "h2": "Switch on in three steps.",
       "narrow": true,
       "items": [
         {
           "title": "Open More employees",
-          "text": "On My Flo, scroll to <strong>More employees</strong>. Each employee has a short note about what it does. An employee you cannot switch on yet says <strong>Coming soon</strong> or <strong>Not on sale yet</strong>."
+          "text": "On My Flo, open <strong>Billing</strong> and scroll to <strong>More employees</strong>. Each one has a short note about what it does. An employee you cannot switch on yet says <strong>Coming soon</strong> or <strong>Not on sale yet</strong>."
         },
         {
-          "title": "Choose how often to pay",
-          "text": "Under <strong>How often do you want to pay?</strong> choose <strong>Monthly</strong>, <strong>Every three months</strong> or <strong>Yearly</strong>. The cost sits beside each one. Monthly is chosen to begin with. Poppy is £19 a month. The pricing page shows the rest."
+          "title": "Choose Switch on",
+          "text": "The employee moves up to <strong>Your employees</strong>."
         },
         {
-          "title": "Choose Pay and switch on",
-          "text": "This takes you to a page where you pay by card. When you have paid, you come back to My Flo."
-        },
-        {
-          "title": "Wait a moment",
-          "text": "My Flo says \"Thank you. Poppy is being switched on.\" It checks every few seconds. When it is ready, the employee appears under <strong>Your employees</strong>."
+          "title": "Say hello",
+          "text": "Open <strong>Team</strong> and choose the employee. It asks a few short questions, then gets to work."
         }
       ]
     },
@@ -64,7 +60,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Each employee is its own payment. To add a second employee, switch it on the same way.</li><li>A renewal costs the same as your first payment, whichever way you pay.</li><li>Under <strong>Your employees</strong> you will see <strong>Next payment on</strong> and the date. Choose <strong>Change card</strong> to update your card or see past payments.</li><li>If the last payment did not go through, the employee shows a message and a <strong>Change card</strong> button.</li><li>If switching on takes longer than usual, My Flo says so. Refresh in a minute, or ask in the help chat.</li></ul>"
+      "html": "<ul><li>Under <strong>Hours this month</strong> on Billing you can see the hours each employee has worked, and the hours of phone calls.</li><li>Choose <strong>What each job counts as</strong> to see the set time for every job.</li><li>Flo is free, and so are its ideas and daily summary.</li></ul>"
     },
     {
       "type": "faq",
@@ -73,12 +69,12 @@ module.exports = {
       "h2": "Quick answers.",
       "items": [
         {
-          "q": "Can I pay for a year at once?",
-          "a": "Yes. Choose Yearly. You pay once and use all twelve months. Every three months is also an option."
+          "q": "Does another employee cost more?",
+          "a": "No. The whole team is in your plan. If you need more hours, you can move to a bigger plan."
         },
         {
           "q": "Where are all the prices?",
-          "a": "On the pricing page. It shows every employee and every way to pay."
+          "a": "On the pricing page. It shows each plan, its hours and every way to pay."
         }
       ]
     },
@@ -105,7 +101,7 @@ module.exports = {
           "href": "/pricing/",
           "icon": "pound",
           "title": "Pricing",
-          "text": "Every employee and every way to pay.",
+          "text": "Each plan, its hours and every way to pay.",
           "meta": "See pricing"
         }
       ]

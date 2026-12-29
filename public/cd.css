@@ -822,3 +822,12 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 :root[data-theme="dark"] .cd-page .section-light .kicker { color: #0b7f57; }
 :root[data-theme="dark"] .cd-page .section-light .checks li::before { border-color: #3b34a8; }
 .cd-page .section-light .flo-say { background: #fff; color: #0b081c; border-color: #e2e4ee; }
+
+/* Whole-team plans (29 Dec 2026): prices line up, small buttons */
+.pr-bundle { display: flex; flex-direction: column; }
+.pr-bundle .desc { min-height: 3.4em; margin: 10px 0 0; }
+.pr-bundle .checks { flex: 1; }
+.price-card.pr-bundle .btn.pr-go { align-self: flex-start; width: auto; min-height: 42px; padding: 9px 20px; font-size: 15px; }
+.pr-bundle .setup { margin: 12px 0 0; }
+.pr-single + .pr-list { margin-top: 28px; }
+@media (max-width: 760px) { .pr-bundle .desc { min-height: 0; } }

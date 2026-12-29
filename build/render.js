@@ -479,7 +479,7 @@ function jsonld(p) {
       : { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Revio', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/assets/revio-logo-white.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' }, sameAs: ['https://www.linkedin.com/company/revio-agency/'] },
   ];
   if (p.site === 'cleardesk' && home) {
-    graph.push({ '@type': 'SoftwareApplication', '@id': SITE.ORIGIN + '/#app', name: 'Over to Flo', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: SITE.ORIGIN + '/', publisher: { '@id': SITE.ORIGIN + '/#org' }, offers: { '@type': 'Offer', price: '15', priceCurrency: 'GBP', url: SITE.ORIGIN + '/pricing/' } });
+    graph.push({ '@type': 'SoftwareApplication', '@id': SITE.ORIGIN + '/#app', name: 'Over to Flo', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: SITE.ORIGIN + '/', publisher: { '@id': SITE.ORIGIN + '/#org' }, offers: { '@type': 'Offer', price: '29', priceCurrency: 'GBP', url: SITE.ORIGIN + '/pricing/' } });
   }
   /* One entry per employee, from the one table of prices. A price is given only
      for an employee that is working now. */

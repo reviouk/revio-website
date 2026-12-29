@@ -32,7 +32,7 @@ module.exports = {
       "type": "intro",
       "narrow": true,
       "body": [
-        "Running a business comes with plenty of small jobs. These posts take three of them and make them simpler. Each one gives you a pattern, or words you can copy."
+        "Running a business comes with plenty of small jobs. These posts make them simpler. Each one answers a question, or gives you a pattern or words you can copy."
       ]
     },
     {
@@ -42,6 +42,9 @@ module.exports = {
       "h2": "Read the latest.",
       "cols": 3,
       "items": [
+        {"icon": "spark", "title": "What is an AI employee?", "text": "What it can do today, and what to check.", "href": "/resources/blog/what-is-an-ai-employee/", "meta": "Read the guide"},
+        {"icon": "pound", "title": "How much does an AI receptionist cost in the UK?", "text": "Public prices and a worked example.", "href": "/resources/blog/how-much-does-an-ai-receptionist-cost-uk/", "meta": "Read the guide"},
+        {"icon": "phone", "title": "AI receptionist or answering service?", "text": "A side by side comparison for small teams.", "href": "/resources/blog/ai-receptionist-or-answering-service/", "meta": "Read the guide"},
         {
           "icon": "calendar",
           "title": "What to post on social media",

@@ -27,7 +27,7 @@ module.exports = {
 
   badge: 'Over to Flo by LeadSignal',
   h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
-  sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the employees you need, set them up in minutes and stay in charge from your phone.',
+  sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Get the whole team, set it up in minutes and stay in charge from your phone.',
   ctas: [
     { label: 'Get started', href: '/book/', style: 'mint' },
     { label: 'Meet the employees', href: '#agents', style: 'ghost' },
@@ -117,7 +117,7 @@ module.exports = {
       type: 'steps', tone: 'wash', kicker: 'How it works', h2: 'Four steps, all done by you.',
       items: [
         { title: 'Tell Flo about you', text: 'Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.' },
-        { title: 'Pick your employees', text: 'Choose the employees you want, one at a time. Add another whenever you like.' },
+        { title: 'Switch on your employees', text: 'The whole team is in your plan. Start with one, and bring in another whenever you like.' },
         { title: 'Decide how much each does alone', text: 'Every employee has a setting called "How much it does alone". You choose it employee by employee.' },
         { title: 'Say yes from your phone', text: 'When an employee needs your approval, it waits for you on your phone. One tap and it carries on.' },
       ],
@@ -185,14 +185,14 @@ module.exports = {
     {
       type: 'faq', kicker: 'Straight answers', h2: 'Questions people ask before they start.',
       items: [
-        { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.' },
+        { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.' },
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
         { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.' },
         { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your approval" on your phone.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
-        { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
+        { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],
     },
   ],

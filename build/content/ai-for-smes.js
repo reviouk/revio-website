@@ -29,7 +29,7 @@ module.exports = {
     },
     {
       type: 'band', h2: 'Want to start smaller? Hire AI employees by the month.',
-      text: 'Over to Flo is a team of AI employees you set up yourself in minutes: calls answered, social posts written, invoices chased. Pick one employee or a bundle, with no setup fee, and cancel any time.',
+      text: 'Over to Flo is a team of AI employees you set up yourself in minutes: calls answered, social posts written, invoices chased. Every plan has the whole team, with no setup fee, and you can cancel any time.',
       ctas: [{ label: 'See Over to Flo', href: 'https://overtoflo.ai/', style: 'mint' }, { label: 'Over to Flo pricing', href: 'https://overtoflo.ai/pricing/', style: 'ghost' }],
     },
     {

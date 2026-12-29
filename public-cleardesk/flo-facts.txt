@@ -1,10 +1,10 @@
 Over to Flo website facts v1
 
 ## Hand it over. Over to Flo. (https://overtoflo.ai/)
-Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Pick the employees you need, set them up in minutes and stay in charge from your phone.
+Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Get the whole team, set it up in minutes and stay in charge from your phone.
 Four steps, all done by you.
 - Tell Flo about you: Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.
-- Pick your employees: Choose the employees you want, one at a time. Add another whenever you like.
+- Switch on your employees: The whole team is in your plan. Start with one, and bring in another whenever you like.
 - Decide how much each does alone: Every employee has a setting called "How much it does alone". You choose it employee by employee.
 - Say yes from your phone: When an employee needs your approval, it waits for you on your phone. One tap and it carries on.
 Jobs you can hand over.
@@ -26,41 +26,43 @@ Meet your team before you sign up.
 When you start, you meet your team first. You also see a real post that Poppy has written for you.
 You see all of it before you are asked for your contact details. Look first, then decide.
 Questions people ask before they start.
-Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You pick the employees you want, set them up yourself in a few minutes, and stay in charge from your phone.
+Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.
 Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
 Q: Which employees work today? A: Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 Q: Can I stop whenever I want? A: Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.
 Q: Will an employee ever act without asking me? A: Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your approval" on your phone.
 Q: Who is behind it? A: Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the privacy page and the terms page.
-Q: What if we are a larger company? A: Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, REVIO would be glad to help.
+Q: What if we are a larger company? A: Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, REVIO would be glad to help.
 
-## Simple prices. Pick your employees. (https://overtoflo.ai/pricing/)
-Take a bundle, or one employee on its own. Choose how you pay and your currency, and every price on the page changes with you.
+## The whole team. Pick your hours. (https://overtoflo.ai/pricing/)
+Every plan has every employee. The only choice is how many hours of work you want them to do each month.
 Every price is what you pay each time. A renewal costs the same as the first payment.
 Everything stays in your hands.
 - Sign up: Create your login with your mobile number or email.
 - Tell Flo about your business: What you do, where you work and how you like to sound.
-- Switch on an employee: Pick the employee you want and pay for it by card.
+- Pick a plan: Choose your hours, then switch on the employees you want to start with.
 - Say yes: The employee shows you its work, and it goes out when you say yes.
 - You stay in charge: Every employee asks before it acts, until you choose otherwise.
 - No setup fee: There is nothing to pay before you start.
-- Change your team any time: Add an employee or remove one whenever you like. Cancel any time.
+- Change your plan any time: Move to more hours or fewer whenever you like. Cancel any time.
 Pay monthly, every three months or yearly.
 - Monthly: The monthly price, each month: The simplest way to pay. Nothing is paid in advance.
 - Every three months: One payment, 10% less than three months: You pay once every three months and save a tenth.
 - Yearly: One payment for ten months: You pay once a year and use all twelve months.
 Use the switches at the top of the prices to see each amount in your currency.
 Questions about pricing.
-Q: What is included in the price? A: Each price covers one employee, ready to use. There is no setup fee, because you set it up yourself in a few minutes. Every employee asks before it acts, until you choose otherwise.
+Q: What is included in the price? A: Every employee, Flo, your My Flo dashboard and the help chat. There is no setup fee, because you set it up yourself in a few minutes. Every employee asks before it acts, until you choose otherwise.
 Q: How do the three ways to pay work? A: Monthly is the listed price, paid each month. Every three months is one payment that is 10% less than three monthly payments. Yearly is one payment for ten months, and you use all twelve. Use the switch at the top of the prices to see every amount.
 Q: What happens at renewal? A: A renewal costs the same as your first payment, whichever way you pay.
-Q: What are the phone minutes? A: They are the minutes of calls that Bella answers for you each month. Bella includes 100 minutes a month. If you need more, you can add extra minutes in blocks of 100. The price for each block is shown under the bundles.
-Q: What is the difference between the bundles? A: Every bundle includes all twelve employees. They differ by use: the minutes of calls Bella answers each month, and the texts your employees send to your customers, such as an invoice reminder from Bill. Poppy's videos can be added to Team and Business.
-Q: What do Iris and Roberto cost? A: Iris (Personal assistant) and Roberto (HR and recruitment) do not have a price yet. Both are coming soon, and both are part of every bundle.
-Q: Can I change my employees later? A: Yes. You can add an employee or remove one whenever you like. Employees marked "Coming soon" open when they are working, and the bundles open when all of their employees are working.
+Q: What is an hour of work? A: Every job counts as a set time, the same for everyone. A social post counts as 30 minutes, an article for your website as two hours and an invoice as 10 minutes. The whole list is in My Flo, so you always know what a job will use. Flo's own help and ideas are free.
+Q: Why are phone hours separate? A: Calls count by the clock, so they have their own hours. That keeps a busy phone from using up the hours for everything else.
+Q: What happens when my hours run out? A: You are never charged for going over. When your phone hours run out, calls go to your own voicemail, or you can choose to add another hour. For other work, you can move to a bigger plan or wait for your hours to start again next month.
+Q: What is the difference between the plans? A: Only the hours. Solo has 50 hours of work and one hour of phone calls a month, Team has 100 and two, and Business has 250 and five. The whole team is in every one.
+Q: Do I pay more when a new employee opens? A: No. Employees marked "Coming soon" join the plan you are already on, at no extra cost.
+Q: Do I have to use the whole team? A: No. Switch on the employees you want and leave the rest off. You can switch one on whenever you like.
 Q: Can I cancel? A: Yes. You can cancel any time.
-Over to Flo works for a business of any size: pick the employees you need. If you want something built around your own systems, REVIO would be glad to help.
+Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, REVIO would be glad to help.
 
 ## A friendly look at Flo, with a person. (https://overtoflo.ai/book/)
 Would you like to see it before you sign up? Pick a time and we will show you Bella and Poppy at work, answer your questions and tell you what is coming.
@@ -505,19 +507,18 @@ Quick answers.
 Q: What if I say no to a post? A: It is not used. You can add a short reason if you like, but you do not have to.
 Q: Can I ask for posts before Monday? A: Yes. The guide on networks and posts a week explains the Write some posts now button.
 
-## Switch on an employee. Pay by card. (https://overtoflo.ai/resources/help/switch-on-an-agent/)
-You switch on an employee yourself, in a few minutes. You choose how often to pay.
-There is no setup fee. You pick an employee, pay by card and it appears on your page. Only the account owner can switch an employee on.
-Switch on in four steps.
-- Open More employees: On My Flo, scroll to More employees. Each employee has a short note about what it does. An employee you cannot switch on yet says Coming soon or Not on sale yet.
-- Choose how often to pay: Under How often do you want to pay? choose Monthly, Every three months or Yearly. The cost sits beside each one. Monthly is chosen to begin with. Poppy is £19 a month. The pricing page shows the rest.
-- Choose Pay and switch on: This takes you to a page where you pay by card. When you have paid, you come back to My Flo.
-- Wait a moment: My Flo says "Thank you. Poppy is being switched on." It checks every few seconds. When it is ready, the employee appears under Your employees.
+## Switch on an employee. It is in your plan. (https://overtoflo.ai/resources/help/switch-on-an-agent/)
+Every plan has the whole team. You switch on the employees you want, whenever you like.
+There is nothing extra to pay when you switch an employee on. It shares the hours of work in your plan. Only the account owner can switch an employee on.
+Switch on in three steps.
+- Open More employees: On My Flo, open Billing and scroll to More employees. Each one has a short note about what it does. An employee you cannot switch on yet says Coming soon or Not on sale yet.
+- Choose Switch on: The employee moves up to Your employees.
+- Say hello: Open Team and choose the employee. It asks a few short questions, then gets to work.
 Good to know.
-Each employee is its own payment. To add a second employee, switch it on the same way. A renewal costs the same as your first payment, whichever way you pay. Under Your employees you will see Next payment on and the date. Choose Change card to update your card or see past payments. If the last payment did not go through, the employee shows a message and a Change card button. If switching on takes longer than usual, My Flo says so. Refresh in a minute, or ask in the help chat.
+Under Hours this month on Billing you can see the hours each employee has worked, and the hours of phone calls. Choose What each job counts as to see the set time for every job. Flo is free, and so are its ideas and daily summary.
 Quick answers.
-Q: Can I pay for a year at once? A: Yes. Choose Yearly. You pay once and use all twelve months. Every three months is also an option.
-Q: Where are all the prices? A: On the pricing page. It shows every employee and every way to pay.
+Q: Does another employee cost more? A: No. The whole team is in your plan. If you need more hours, you can move to a bigger plan.
+Q: Where are all the prices? A: On the pricing page. It shows each plan, its hours and every way to pay.
 
 ## Tell Flo about your business. Add to it any time. (https://overtoflo.ai/resources/help/tell-flo-about-your-business/)
 Every employee works from what you tell Flo. Start with a few details and add to them whenever you like.
@@ -580,6 +581,22 @@ Questions about the blog.
 Q: Who is the blog for? A: Anyone running a business who wants practical help with everyday jobs, whether you work alone or with a team.
 Q: Is it advice? A: It is general guidance. For legal, tax or financial questions, speak to a qualified adviser.
 
+## AI receptionist or answering service: which suits you? (https://overtoflo.ai/resources/blog/ai-receptionist-or-answering-service/)
+Choose an AI receptionist if most calls are routine, you want cover at any hour and you are happy for callers to speak to software. Choose an answering service if callers need a person who can listen, reassure and use judgement. Some providers offer both, with people stepping in when needed.
+What else do people ask when choosing?
+Q: Will callers mind speaking to software? A: Some will and some will not. It depends on your customers and why they ring. Make sure the service says it is automated, offer another way to reach you and listen to what callers tell you.
+Q: Can I keep my number? A: Usually you can. Both kinds of service commonly work by forwarding your calls, so the number you advertise stays the same. Check any forwarding charges with your phone provider.
+Q: Which is cheaper? A: It depends on your call numbers and the plan. Compare a typical month, including extra calls, forwarding, minimum term and features, rather than the starting price alone.
+Q: What should I check about privacy? A: Ask whether calls are recorded, where messages are kept, who can see them and how long they are held. Tell callers what they need to know.
+
+## How much does an AI receptionist cost in the UK? (https://overtoflo.ai/resources/blog/how-much-does-an-ai-receptionist-cost-uk/)
+In the UK public prices we checked on 29 December 2026, AI receptionist plans start at £39 to £49 a month and run to £249 a month. What you pay depends on the calls or minutes included, the charge for going over, and features such as appointment booking. Some providers quote individually.
+What else do people ask about the cost?
+Q: Is there a free AI receptionist? A: We did not check free plans. Among the providers above, IONOS and Ringmere showed free trials, which let you test with real calls before paying. Note the date the trial ends.
+Q: Is a per call or per minute price better? A: It depends on your calls. Short calls tend to suit per minute plans. Longer conversations tend to suit per call plans. A month of your phone records will show which you have.
+Q: Do I need a new phone number? A: Often not. Many services give you a number to forward calls to, so customers keep ringing the one they know. Ask your phone provider what forwarding costs.
+Q: What should I ask before signing up? A: Ask what counts as a call, what happens when you go over, how long you are tied in, whether calls are recorded and whether a caller can reach a person.
+
 ## How to chase an unpaid invoice politely. (https://overtoflo.ai/resources/blog/how-to-chase-an-unpaid-invoice-politely/)
 A calm order of steps, and wording you can copy and use today.
 Quick answers.
@@ -591,6 +608,14 @@ When you work alone, some calls will go unanswered. Here is how to make that fin
 Quick answers.
 Q: How long should a voicemail greeting be? A: Short enough to be said comfortably in one breath or two. If you can cut a sentence, cut it.
 Q: Should I use my name or the business name? A: Use both. Your name is friendly and the business name confirms they have the right number.
+
+## What is an AI employee? (https://overtoflo.ai/resources/blog/what-is-an-ai-employee/)
+An AI employee is software that takes on one named job in your business, such as answering missed calls or writing social posts. It works from what you tell it about your business, carries out the steps of that job, and can ask for your approval before anything goes out.
+What else do people ask about AI employees?
+Q: Is an AI employee a real employee? A: No. It is software that you subscribe to or buy. The word describes the job it takes on, not a legal relationship. You remain responsible for your business and for what it sends on your behalf.
+Q: Do I need to be technical to use one? A: That depends on the product. Some you set up yourself with a few details about your business, and others are set up for you. Ask to see the setup steps before you pay.
+Q: Will it act without asking me? A: Some do by default and some ask first. With Over to Flo, each employee asks first until you choose otherwise, and you can change that setting whenever you like.
+Q: Can customers tell they are dealing with software? A: They should be able to. Choose a product that says plainly that it is automated. Bella tells callers this, and its website chat is marked as an AI assistant.
 
 ## What to post on social media when you run a small business. (https://overtoflo.ai/resources/blog/what-to-post-on-social-media-small-business/)
 A simple weekly pattern, so Monday morning does not start with a blank box.

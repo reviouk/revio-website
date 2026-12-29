@@ -33,19 +33,18 @@ module.exports = function prices(s, SITE, u) {
     return `<li class="pr-row reveal" style="--d:${i}"><div class="pr-main">${face(a.key, 48)}<div>` +
       `<div class="pr-title"><a href="${esc(a.href)}">${rich(a.name)}</a>${live ? '' : '<span class="pr-badge soon">Coming soon</span>'}</div>` +
       `<p>${rich(a.text)}</p></div></div>` +
-      (a.price ? priceBlock(a.key, a.price, 'pr-price')
-        : '<div class="pr-price"><div class="pr-amt-line"><span class="pr-per">Coming soon</span></div></div>') +
-      `<div class="pr-act">${live ? `<a class="btn btn-mint btn-sm" href="${esc(d.startUrl)}">Get started</a>` : `<a class="pr-more" href="${esc(a.href)}">See the plan</a>`}</div></li>`;
+      `<div class="pr-act"><a class="pr-more" href="${esc(a.href)}">See what it does</a></div></li>`;
   }).join('');
 
   /* The packages come first on the page. Each shows the faces of the agents in it. */
   const bundles = d.bundles.map((b, i) =>
     `<div class="price-card pr-bundle${b.featured ? ' featured' : ''} reveal" style="--d:${i}">` +
-    `<div class="pr-b-top"><span class="tier-name">${rich(b.name)}</span><span class="pr-badge soon">Coming soon</span></div>` +
+    `<div class="pr-b-top"><span class="tier-name">${rich(b.name)}</span>${b.live ? '' : '<span class="pr-badge soon">Coming soon</span>'}</div>` +
     `<div class="pr-faces">${(b.faces || []).map((k) => face(k, 40)).join('')}</div>` +
     `<p class="desc">${rich(b.text)}</p>` +
     priceBlock(b.key, b.price, 'pr-price pr-price-b') +
     `<ul class="checks">${b.includes.map((x) => `<li>${rich(x)}</li>`).join('')}</ul>` +
+    `<a class="btn ${b.featured ? 'btn-mint' : 'btn-ghost-dark'} pr-go" href="${esc(d.startUrl)}" aria-label="Get started with ${esc(b.name)}">Get started</a>` +
     `<p class="setup">${rich(b.note)}</p></div>`).join('');
 
   const included = (d.included || []).map((x) =>
@@ -68,7 +67,7 @@ module.exports = function prices(s, SITE, u) {
   ${included ? `<div class="pr-inc reveal"><h3>${rich(d.includedTitle || 'Included with every employee')}</h3><ul>${included}</ul></div>` : ''}
   <div class="pr-single reveal"><h2>${rich(d.singleTitle)}</h2>${d.singleText ? `<p class="lede mt-md">${rich(d.singleText)}</p>` : ''}</div>
   <ul class="pr-list mt-md">${rows}</ul>
-  <p class="pr-extra reveal">${rich(d.extraLabel)}: <b data-extra>${cur.sym}${fmt(d.extra[cur.id])}</b> ${rich(d.extraPer)}</p>
+  <p class="pr-extra reveal">${rich(d.extraLabel)}: <b data-extra>${cur.sym}${fmt(d.extra[cur.id])}</b> ${rich(d.extraPer)}.</p>
   ${s.note ? `<p class="price-note">${rich(s.note)}</p>` : ''}
 </div>
 <script type="application/json" id="pr-data">${json}</script>
