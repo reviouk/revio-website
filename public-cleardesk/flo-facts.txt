@@ -519,8 +519,8 @@ Quick answers.
 Q: Can I pay for a year at once? A: Yes. Choose Yearly. You pay once and use all twelve months. Every three months is also an option.
 Q: Where are all the prices? A: On the pricing page. It shows every employee and every way to pay.
 
-## Tell Flo about your business. Once. (https://overtoflo.ai/resources/help/tell-flo-about-your-business/)
-Every employee works from what you tell Flo. Give the details once and change them whenever you like.
+## Tell Flo about your business. Add to it any time. (https://overtoflo.ai/resources/help/tell-flo-about-your-business/)
+Every employee works from what you tell Flo. Start with a few details and add to them whenever you like.
 Poppy writes your posts from these answers, and the other employees will use them too. Flo can read your website to fill in most of it. Only the account owner can change these answers.
 Tell Flo in five steps.
 - Find the section: On My Flo, look for Tell Flo about you. It sits near the top until you have finished. After that it is called About you.

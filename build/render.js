@@ -463,6 +463,7 @@ function floListen(a) {
 }
 
 /* ------------------------------------------------------------- schema.org */
+const employees = () => require('./content/cleardesk/pricing').sections.find((s) => s.type === 'prices').data.agents;
 function jsonld(p) {
   const url = SITE.ORIGIN + p.path;
   const home = p.path === '/';
@@ -474,11 +475,18 @@ function jsonld(p) {
     home ? null : { '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: crumbs },
     { '@type': 'WebSite', '@id': SITE.ORIGIN + '/#website', url: SITE.ORIGIN + '/', name: p.site === 'cleardesk' ? 'Over to Flo' : 'Revio', inLanguage: 'en-GB', publisher: { '@id': SITE.ORIGIN + '/#org' } },
     p.site === 'cleardesk'
-      ? { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Over to Flo', legalName: 'Lead Signal AI Technologies Limited', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/img/cleardesk/apple-touch-icon.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' } }
+      ? { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Over to Flo', legalName: 'Lead Signal AI Technologies Limited', description: 'Over to Flo is a team of AI employees for businesses: a receptionist, a social media manager and more, each with its own job, all briefed by Flo.', areaServed: ['GB', 'US', 'EU'], url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/img/cleardesk/apple-touch-icon.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' } }
       : { '@type': 'Organization', '@id': SITE.ORIGIN + '/#org', name: 'Revio', url: SITE.ORIGIN + '/', email: SITE.EMAIL, logo: SITE.ORIGIN + '/assets/revio-logo-white.png', address: { '@type': 'PostalAddress', streetAddress: 'Imperial Place, 4 Maxwell Rd', addressLocality: 'Borehamwood', postalCode: 'WD6 1JN', addressCountry: 'GB' }, sameAs: ['https://www.linkedin.com/company/revio-agency/'] },
   ];
   if (p.site === 'cleardesk' && home) {
     graph.push({ '@type': 'SoftwareApplication', '@id': SITE.ORIGIN + '/#app', name: 'Over to Flo', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', url: SITE.ORIGIN + '/', publisher: { '@id': SITE.ORIGIN + '/#org' }, offers: { '@type': 'Offer', price: '15', priceCurrency: 'GBP', url: SITE.ORIGIN + '/pricing/' } });
+  }
+  /* One entry per employee, from the one table of prices. A price is given only
+     for an employee that is working now. */
+  const staff = p.site === 'cleardesk' && employees().find((a) => a.href === p.path);
+  if (staff) {
+    graph.push(Object.assign({ '@type': 'Service', '@id': url + '#service', name: staff.name, serviceType: 'AI employee', description: plain(p.description), provider: { '@id': SITE.ORIGIN + '/#org' }, areaServed: ['GB', 'US', 'EU'], url },
+      staff.status === 'live' && staff.price ? { offers: Object.keys(staff.price).map((c) => ({ '@type': 'Offer', price: String(staff.price[c]), priceCurrency: c.toUpperCase(), url: SITE.ORIGIN + '/pricing/', priceSpecification: { '@type': 'UnitPriceSpecification', price: String(staff.price[c]), priceCurrency: c.toUpperCase(), unitText: 'month' } })) } : {}));
   }
   if (p.service) {
     graph.push(Object.assign({ '@type': 'Service', '@id': url + '#service', name: plain(p.service.name || p.h1), serviceType: plain(p.service.type || p.service.name || p.h1), provider: { '@id': SITE.ORIGIN + '/#org' }, areaServed: 'GB', url, description: plain(p.description) },

@@ -13,8 +13,8 @@ module.exports = {
   "art": "lead",
   "crumbLabel": "About your business",
   "badge": "Help guide",
-  "h1": "Tell Flo about your business. <em class=\"mint\">Once.</em>",
-  "sub": "Every employee works from what you tell Flo. Give the details once and change them whenever you like.",
+  "h1": "Tell Flo about your business. <em class=\"mint\">Add to it any time.</em>",
+  "sub": "Every employee works from what you tell Flo. Start with a few details and add to them whenever you like.",
   "ctas": [
     {
       "label": "Open My Flo",

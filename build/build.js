@@ -145,6 +145,10 @@ function sitemap(root = PUBLIC, origin = SITE.ORIGIN, extraDisallow = '\nDisallo
   /* What every page says, for the website chat to read (build/facts.js). */
   const cd = listContent(CONTENT, '').map((f) => loadPage(path.join(CONTENT, f))).filter((p) => p.site === 'cleardesk');
   fs.writeFileSync(path.join(PUBLIC_CD, 'flo-facts.txt'), require('./facts')(cd, SITE.CLEARDESK.ORIGIN));
+  fs.writeFileSync(path.join(PUBLIC_CD, 'llms.txt'), require('./llms')(cd, SITE.CLEARDESK.ORIGIN));
+  /* A public key that lets us tell search engines a page has changed (build/tell-search.js). */
+  const { KEY } = require('./tell-search');
+  fs.writeFileSync(path.join(PUBLIC_CD, KEY + '.txt'), KEY);
   const ncd = sitemap(PUBLIC_CD, SITE.CLEARDESK.ORIGIN, '');
   console.log(`\n${files.length} pages built, ${bad} with lint notes, sitemap has ${n} urls, cleardesk ${ncd}`);
 })();
