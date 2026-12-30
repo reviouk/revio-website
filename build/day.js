@@ -27,7 +27,7 @@ module.exports = {
     },
     {
       id: 'bella', time: '10:15', face: 'bella', who: 'Bella (Receptionist)', next: 'Bella', tab: 'Today',
-      title: 'A call you could not take',
+      title: 'A call you couldn&rsquo;t answer',
       text: 'You were busy, so Bella picked up. It answers calls by itself and texts you a summary.',
       card: 'Missed call handled',
       facts: [
