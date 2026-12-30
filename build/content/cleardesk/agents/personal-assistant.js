@@ -197,7 +197,7 @@ module.exports = {
         },
         {
           "q": "What will it cost?",
-          "a": "It does not have a price yet. We will share it when we can."
+          "a": "Nothing extra. Every plan has the whole team in it, so Iris will join the plan you are on at no extra cost."
         },
         {
           "q": "How is it different from Bella?",

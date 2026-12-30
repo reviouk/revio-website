@@ -213,7 +213,7 @@ module.exports = {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
-          "text": "Texts the invoice and sends polite reminders. Coming soon.",
+          "text": "Will text the invoice and send polite reminders. Coming soon.",
           "meta": "See the employee"
         },
         {

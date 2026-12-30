@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/sales",
   "meetingRows": false,
   "title": "Skye: AI Sales Rep That Finds New Leads | Over to Flo",
-  "description": "Coming soon: Skye finds the customers you want, writes the first email and the follow-ups from your own inbox, reads the replies and books calls in your diary.",
+  "description": "Coming soon: Skye will find the customers you want, write the first email and the follow-ups from your own inbox, read the replies and book calls in your diary.",
   "keywords": [
     "ai sales agent",
     "ai lead generation small business",
@@ -13,7 +13,7 @@ module.exports = {
     "ai sales rep for small business"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye (Sales rep), your AI employee", "say": "Hi, I&rsquo;m Skye. I find the customers and keep the conversation going." },
+  "heroImage": { "src": "/img/agents/skye.webp", "tone": "#d99a00", "alt": "Skye (Sales rep), your AI employee", "say": "Hi, I&rsquo;m Skye. I will find the customers and keep the conversation going." },
   "crumbs": [
     {
       "label": "The employees",
@@ -23,7 +23,7 @@ module.exports = {
   "crumbLabel": "Skye (Sales rep)",
   "badge": "Coming soon: Skye (Sales rep)",
   "h1": "New customers, found for you. <em class=\"mint\">Skye finds them and follows up.</em>",
-  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It still writes your quotes too. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -108,7 +108,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "No email goes out until you say yes.",
-      "lede": "Skye finds the people and writes the messages. You decide who hears from you.",
+      "lede": "Skye will find the people and write the messages. You decide who hears from you.",
       "cols": 3,
       "items": [
         {
@@ -154,14 +154,14 @@ module.exports = {
           "href": "/agents/revops/",
           "icon": "chart",
           "title": "Rev (Revenue operations)",
-          "text": "Shows where your money is and what is likely next. Coming soon.",
+          "text": "Will show where your money is and what is likely next. Coming soon.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
-          "text": "Texts the invoice and sends polite reminders. Coming soon.",
+          "text": "Will text the invoice and send polite reminders. Coming soon.",
           "meta": "See the employee"
         },
         {
@@ -184,12 +184,16 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
+          "q": "What will it cost?",
+          "a": "Nothing extra. Every plan has the whole team in it, so Skye will join the plan you are on at no extra cost."
+        },
+        {
           "q": "Does it send emails without asking?",
-          "a": "No. Skye prepares each email and waits for your approval."
+          "a": "No. Skye will prepare each email and wait for your approval."
         },
         {
           "q": "Whose email address does it send from?",
-          "a": "Yours. Skye sends from your own inbox, so replies come straight back to you."
+          "a": "Yours. Skye will send from your own inbox, so replies come straight back to you."
         },
         {
           "q": "Does it follow the rules on business email?",
@@ -201,11 +205,11 @@ module.exports = {
         },
         {
           "q": "Does it cold call?",
-          "a": "No. Skye writes, follows up and books calls. You make the call."
+          "a": "No. Skye will write, follow up and book calls. You make the call."
         },
         {
           "q": "Will it win me the work?",
-          "a": "Nobody can promise a sale, and Skye does not. It keeps new conversations starting so that you always have people to talk to."
+          "a": "Nobody can promise a sale, and Skye does not. It will keep new conversations starting so that you always have people to talk to."
         }
       ]
     },

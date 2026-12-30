@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/accounts",
   "meetingRows": false,
   "title": "Bill: AI Invoicing and Payment Reminders | Over to Flo",
-  "description": "Coming soon: Bill texts the invoice when the job is done, sends a polite reminder at 7, 14 and 21 days, and sends a monthly summary of your numbers.",
+  "description": "Coming soon: Bill will text the invoice when the job is done, send a polite reminder at 7, 14 and 21 days, and send a monthly summary of your numbers.",
   "keywords": [
     "ai invoice reminders",
     "chase unpaid invoices small business",
@@ -22,7 +22,7 @@ module.exports = {
   "crumbLabel": "Bill (Accounts)",
   "badge": "Coming soon: Bill (Accounts)",
   "h1": "Invoices sent and chased. <em class=\"mint\">Bill does the asking.</em>",
-  "sub": "Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month it sends a summary of your numbers. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month it will send a summary of your numbers. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -142,14 +142,14 @@ module.exports = {
           "href": "/agents/sales/",
           "icon": "handshake",
           "title": "Skye (Sales rep)",
-          "text": "Finds new customers, follows up and books calls. Coming soon.",
+          "text": "Will find new customers, follow up and book calls. Coming soon.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/revops/",
           "icon": "chart",
           "title": "Rev (Revenue operations)",
-          "text": "Shows where your money is and what is likely next. Coming soon.",
+          "text": "Will show where your money is and what is likely next. Coming soon.",
           "meta": "See the employee"
         },
         {
@@ -172,16 +172,20 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
+          "q": "What will it cost?",
+          "a": "Nothing extra. Every plan has the whole team in it, so Bill will join the plan you are on at no extra cost."
+        },
+        {
           "q": "Do I need to set anything up?",
           "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
         },
         {
           "q": "Will the reminders upset my customers?",
-          "a": "They are polite. Unless you choose otherwise, you see each one before it goes."
+          "a": "They will be polite. Unless you choose otherwise, you will see each one before it goes."
         },
         {
           "q": "Does Bill give tax, investment or lending advice?",
-          "a": "No. Bill does not give tax, investment or lending advice. It sends invoices and reminders and summarises your numbers."
+          "a": "No. Bill will not give tax, investment or lending advice. It will send invoices and reminders and summarise your numbers."
         },
         {
           "q": "Can I stop it?",
@@ -189,7 +193,7 @@ module.exports = {
         },
         {
           "q": "Will it get me paid by a certain date?",
-          "a": "Bill does the asking, politely and on time. It cannot decide when a customer pays."
+          "a": "Bill will do the asking, politely and on time. It cannot decide when a customer pays."
         }
       ]
     },

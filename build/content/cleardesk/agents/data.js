@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/data",
   "meetingRows": false,
   "title": "Tally: AI Data Analyst for Small Business | Over to Flo",
-  "description": "Coming soon: Tally sets up Google Analytics, then sends a plain report every Monday on who visits your website, where they come from and what they look at.",
+  "description": "Coming soon: Tally will set up Google Analytics, then send a plain report every Monday on who visits your website, where they come from and what they look at.",
   "keywords": [
     "ai data analyst small business",
     "google analytics setup help",
@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "Tally reports. You decide.",
-      "lede": "Tally reads your figures and explains them. It does not change your website without asking.",
+      "lede": "Tally will read your figures and explain them. It will not change your website without asking.",
       "cols": 3,
       "items": [
         {
@@ -183,6 +183,10 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
+          "q": "What will it cost?",
+          "a": "Nothing extra. Every plan has the whole team in it, so Tally will join the plan you are on at no extra cost."
+        },
+        {
           "q": "Do I need a Google account?",
           "a": "Yes. If you do not have one, Tally shows you how to make one with your own email address. Google asks you to make it yourself."
         },
@@ -192,11 +196,11 @@ module.exports = {
         },
         {
           "q": "Does Tally change my website?",
-          "a": "Only to add the tracking code. Tally reports. It does not change anything else."
+          "a": "Only to add the tracking code. It will not change anything else."
         },
         {
           "q": "How is it different from Finn?",
-          "a": "Finn plans and writes what helps people find you. Tally shows what visitors do once they arrive."
+          "a": "Finn plans and writes what helps people find you. Tally will show what visitors do once they arrive."
         }
       ]
     },

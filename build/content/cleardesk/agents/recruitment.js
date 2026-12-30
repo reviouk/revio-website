@@ -66,7 +66,7 @@ module.exports = {
         { q: 'When will it be ready?', a: 'We do not have a date to give you yet. Use "Tell me when it is ready" and we will contact you once it is working.' },
         { q: 'Will it decide who gets the job?', a: 'No. Roberto will show you how each person meets what you asked for. You decide who to meet and who to hire.' },
         { q: 'Does it give employment law advice?', a: 'No. Roberto will help with the everyday work of hiring. For advice about employment law, speak to a qualified adviser.' },
-        { q: 'What will it cost?', a: 'It does not have a price yet. We will share it when we can.' },
+        { q: 'What will it cost?', a: 'Nothing extra. Every plan has the whole team in it, so Roberto will join the plan you are on at no extra cost.' },
         { q: 'How is it different from Lex?', a: 'Roberto will help you find and welcome new people. Lex (Legal) will draft simple agreements and explain contracts in plain English.' },
       ],
     },

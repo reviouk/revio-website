@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/revops",
   "meetingRows": false,
   "title": "Rev: AI Revenue Operations for Small Business | Over to Flo",
-  "description": "Coming soon: Rev keeps track of every enquiry and quote so you can see where the money is, with a weekly money report and a simple forecast.",
+  "description": "Coming soon: Rev will keep track of every enquiry and quote so you can see where the money is, with a weekly money report and a simple forecast.",
   "keywords": [
     "ai revenue operations",
     "weekly sales report small business",
@@ -22,7 +22,7 @@ module.exports = {
   "crumbLabel": "Rev (Revenue operations)",
   "badge": "Coming soon: Rev (Revenue operations)",
   "h1": "See where the money is. <em class=\"mint\">Rev keeps track.</em>",
-  "sub": "Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. It reports to you and never writes to your customers. Tell us you are interested and we will let you know.",
+  "sub": "Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. It will report to you and never write to your customers. Tell us you are interested and we will let you know.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "Nothing is sent until you say yes.",
-      "lede": "Rev watches the numbers and tells you what needs attention. You decide what to do about it.",
+      "lede": "Rev will watch the numbers and tell you what needs attention. You decide what to do about it.",
       "cols": 3,
       "items": [
         {
@@ -153,21 +153,21 @@ module.exports = {
           "href": "/agents/sales/",
           "icon": "handshake",
           "title": "Skye (Sales rep)",
-          "text": "Finds new customers, follows up and books calls. Coming soon.",
+          "text": "Will find new customers, follow up and book calls. Coming soon.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
-          "text": "Texts the invoice and sends polite reminders. Coming soon.",
+          "text": "Will text the invoice and send polite reminders. Coming soon.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/data/",
           "icon": "data",
           "title": "Tally (Data analyst)",
-          "text": "Tells you what visitors do on your website. Coming soon.",
+          "text": "Will tell you what visitors do on your website. Coming soon.",
           "meta": "See the employee"
         }
       ]
@@ -183,16 +183,20 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
+          "q": "What will it cost?",
+          "a": "Nothing extra. Every plan has the whole team in it, so Rev will join the plan you are on at no extra cost."
+        },
+        {
           "q": "What does revenue operations mean?",
           "a": "It means keeping track of every enquiry and quote, so you can see where the money is and what to do next."
         },
         {
           "q": "Does it contact my customers?",
-          "a": "No. Rev reports to you. It never writes to your customers."
+          "a": "No. Rev will report to you. It will never write to your customers."
         },
         {
           "q": "Do I need any other software?",
-          "a": "No. To begin with, Rev works from a list you type in or upload."
+          "a": "No. To begin with, Rev will work from a list you type in or upload."
         },
         {
           "q": "Is the forecast a promise?",

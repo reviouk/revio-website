@@ -8,9 +8,9 @@ module.exports = {
   keywords: ['ai employees for business', 'ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
-  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Tell me what needs doing and I&rsquo;ll get your team on it.' },
+  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. What needs doing?' },
   heroCarousel: [ // Flo, then every agent in the menu's order, one at a time (Rob, 28 Dec 2026)
-    { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', say: 'Hi, I&rsquo;m Flo. Tell me what needs doing and I&rsquo;ll get your team on it.', tone: '#7c5cff' },
+    { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. What needs doing?', tone: '#7c5cff' },
     { face: 'bella', name: 'Bella', role: 'Receptionist', say: 'I answer your calls and your website chat.', href: '/agents/receptionist/', tone: '#9b4f86' },
     { face: 'iris', name: 'Iris', role: 'Personal assistant', say: 'I will sort your inbox and draft your replies.', href: '/agents/personal-assistant/', soon: true, tone: '#6cc24a' },
     { face: 'poppy', name: 'Poppy', role: 'Social media manager', say: 'I write your posts for the week.', href: '/agents/marketing/', tone: '#ff4f8b' },
@@ -187,7 +187,7 @@ module.exports = {
       type: 'faq', kicker: 'Straight answers', h2: 'Questions people ask before they start.',
       items: [
         { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.' },
-        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
+        { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and choose who to start with. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
         { q: 'Which employees can I start with?', a: 'Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes short sets of emails to your own contacts. Paige checks your website every week and designs new pages. Finn plans how you get found in search and writes the articles. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I get my money back?', a: 'Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the <a href="/terms/#moneyback">terms</a>.' },

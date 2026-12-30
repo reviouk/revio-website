@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/legal",
   "meetingRows": false,
   "title": "Lex: AI Contract Review and Legal Drafting | Over to Flo",
-  "description": "Coming soon: Lex drafts simple agreements and letters, and reads a contract and explains the risky parts in plain English. It is not a solicitor.",
+  "description": "Coming soon: Lex will draft simple agreements and letters, and read a contract and explain the risky parts in plain English. It is not a solicitor.",
   "keywords": [
     "ai contract review",
     "plain english contract explanation",
@@ -97,7 +97,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "Lex never signs or sends anything.",
-      "lede": "Lex reads and drafts. What happens next is always up to you.",
+      "lede": "Lex will read and draft. What happens next is always up to you.",
       "cols": 3,
       "items": [
         {
@@ -143,7 +143,7 @@ module.exports = {
           "href": "/agents/accounts/",
           "icon": "pound",
           "title": "Bill (Accounts)",
-          "text": "Texts the invoice and sends polite reminders. Coming soon.",
+          "text": "Will text the invoice and send polite reminders. Coming soon.",
           "meta": "See the employee"
         },
         {
@@ -173,16 +173,20 @@ module.exports = {
           "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
         },
         {
+          "q": "What will it cost?",
+          "a": "Nothing extra. Every plan has the whole team in it, so Lex will join the plan you are on at no extra cost."
+        },
+        {
           "q": "Do I need to set anything up?",
           "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
         },
         {
           "q": "Is Lex a solicitor?",
-          "a": "No. Lex is not a solicitor and does not give legal advice. It drafts and explains. For advice you rely on, speak to a solicitor."
+          "a": "No. Lex is not a solicitor and does not give legal advice. It will draft and explain. For advice you rely on, speak to a solicitor."
         },
         {
           "q": "Will it sign or send anything?",
-          "a": "Never. Lex never signs or sends anything. You read it, and you decide."
+          "a": "Never. Lex will not sign or send anything. You read it, and you decide."
         },
         {
           "q": "Can I stop it?",
