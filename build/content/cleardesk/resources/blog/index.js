@@ -10,7 +10,7 @@ module.exports = {
     "social media for small business",
     "chasing invoices politely"
   ],
-  "art": "book",
+  "picture": {"name": "the-blog", "alt": "Bill (Accounts), one of our AI employees, smiling over a newspaper made of our blog articles"},
   "crumbLabel": "Blog",
   "badge": "Blog",
   "h1": "The blog. <em class=\"mint\">Practical help for your business.</em>",
