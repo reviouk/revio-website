@@ -10,7 +10,7 @@ module.exports = {
     "business voicemail greeting example",
     "missed call text back wording"
   ],
-  "art": "voice",
+  "picture": {"name": "voicemail-and-missed-calls-when-you-work-alone", "alt": "A phone showing three missed calls, beside a short voicemail greeting"},
   "crumbLabel": "Voicemail and missed calls",
   "badge": "From the blog",
   "h1": "What to say on your voicemail <em class=\"mint\">and what to do about missed calls.</em>",

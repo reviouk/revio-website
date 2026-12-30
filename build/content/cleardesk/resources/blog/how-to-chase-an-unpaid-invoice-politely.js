@@ -10,7 +10,7 @@ module.exports = {
     "invoice reminder email example",
     "chase late payment sole trader uk"
   ],
-  "art": "calc",
+  "picture": {"name": "how-to-chase-an-unpaid-invoice-politely", "alt": "Bill with a calculator, beside an invoice and a friendly reminder note"},
   "crumbLabel": "Chasing an unpaid invoice",
   "badge": "From the blog",
   "h1": "How to chase an unpaid invoice <em class=\"mint\">politely.</em>",

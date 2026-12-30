@@ -11,7 +11,7 @@ module.exports = {
     "ai employee vs chatbot",
     "ai employees for small business"
   ],
-  "art": "chat",
+  "picture": {"name": "what-is-an-ai-employee", "alt": "A staff pass for Finn, an AI employee who works as an SEO specialist"},
   "crumbLabel": "What is an AI employee?",
   "badge": "Guide",
   "h1": "What is an <em class=\"mint\">AI employee?</em>",

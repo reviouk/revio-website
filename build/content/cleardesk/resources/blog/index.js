@@ -40,30 +40,30 @@ module.exports = {
       "tone": "wash",
       "kicker": "Posts",
       "h2": "Read the latest.",
-      "cols": 3,
+      "cols": 2,
       "items": [
-        {"icon": "spark", "title": "What is an AI employee?", "text": "What it can do today, and what to check.", "href": "/resources/blog/what-is-an-ai-employee/", "meta": "Read the guide"},
-        {"icon": "pound", "title": "How much does an AI receptionist cost in the UK?", "text": "Public prices and a worked example.", "href": "/resources/blog/how-much-does-an-ai-receptionist-cost-uk/", "meta": "Read the guide"},
-        {"icon": "phone", "title": "AI receptionist or answering service?", "text": "A side by side comparison for small teams.", "href": "/resources/blog/ai-receptionist-or-answering-service/", "meta": "Read the guide"},
+        {"icon": "spark", "title": "What is an AI employee?", "text": "What it can do today, and what to check.", "href": "/resources/blog/what-is-an-ai-employee/", "thumb": "what-is-an-ai-employee", "meta": "Read the guide"},
+        {"icon": "pound", "title": "How much does an AI receptionist cost in the UK?", "text": "Public prices and a worked example.", "href": "/resources/blog/how-much-does-an-ai-receptionist-cost-uk/", "thumb": "how-much-does-an-ai-receptionist-cost-uk", "meta": "Read the guide"},
+        {"icon": "phone", "title": "AI receptionist or answering service?", "text": "A side by side comparison for small teams.", "href": "/resources/blog/ai-receptionist-or-answering-service/", "thumb": "ai-receptionist-or-answering-service", "meta": "Read the guide"},
         {
           "icon": "calendar",
           "title": "What to post on social media",
           "text": "A simple weekly pattern for a small business, with three kinds of post.",
-          "href": "/resources/blog/what-to-post-on-social-media-small-business/",
+          "href": "/resources/blog/what-to-post-on-social-media-small-business/", "thumb": "what-to-post-on-social-media-small-business",
           "meta": "Read the post"
         },
         {
           "icon": "pound",
           "title": "How to chase an unpaid invoice politely",
           "text": "A calm order of steps, with wording you can copy.",
-          "href": "/resources/blog/how-to-chase-an-unpaid-invoice-politely/",
+          "href": "/resources/blog/how-to-chase-an-unpaid-invoice-politely/", "thumb": "how-to-chase-an-unpaid-invoice-politely",
           "meta": "Read the post"
         },
         {
           "icon": "phone",
           "title": "Voicemail and missed calls when you work alone",
           "text": "What to say on your voicemail and how to follow up.",
-          "href": "/resources/blog/voicemail-and-missed-calls-when-you-work-alone/",
+          "href": "/resources/blog/voicemail-and-missed-calls-when-you-work-alone/", "thumb": "voicemail-and-missed-calls-when-you-work-alone",
           "meta": "Read the post"
         }
       ]

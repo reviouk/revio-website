@@ -835,3 +835,11 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 /* Get started in the menu: white words, on a green deep enough to read them (Rob, 30 Dec 2026). */
 .cd-page .cd-topbar .navtalk.btn-mint, .cd-page .cd-drawer .btn.btn-mint { background: #08855a; color: #fff; }
 .cd-page .cd-topbar .navtalk.btn-mint:hover, .cd-page .cd-drawer .btn.btn-mint:hover { background: #0a9566; color: #fff; }
+/* ---------- blog pictures (Rob, 30 Dec 2026) ---------- */
+.cd-page .ai-hero-pic img { display: block; width: 100%; height: auto; border-radius: 24px; }
+.cd-page .card-pic { display: grid; grid-template-columns: minmax(0, 1fr) 176px; grid-template-rows: auto 1fr auto; column-gap: 24px; align-items: start; }
+.cd-page .card-pic > * { grid-column: 1; }
+.cd-page .card-pic .card-thumb { grid-column: 2; grid-row: 1 / -1; width: 100%; height: auto; border-radius: 14px; }
+.cd-page .card-pic h3 { margin-top: 0; }
+.cd-page .card-pic .svc-more { align-self: end; }
+@media (max-width: 1080px) { .cd-page .card-pic { grid-template-columns: minmax(0, 1fr) 108px; column-gap: 16px; } .cd-page .card-pic .card-thumb { border-radius: 10px; } .cd-page .ai-hero-pic img { max-width: 560px; } }

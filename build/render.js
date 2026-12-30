@@ -225,10 +225,12 @@ const SECTION = {
     const cols = s.cols || 3;
     const items = (s.items || []).map((it, i) => {
       const tag = it.href ? 'a' : 'div';
-      return `<${tag} class="card reveal" ${it.href ? `href="${esc(it.href)}"` : ''} style="--d:${i}">` +
+      return `<${tag} class="card reveal${it.thumb ? ' card-pic' : ''}" ${it.href ? `href="${esc(it.href)}"` : ''} style="--d:${i}">` +
         (it.letter ? `<div class="letter" aria-hidden="true">${esc(it.letter)}</div>` : '') +
+        /* A blog card has the article's picture on its right, in place of an icon (Rob, 30 Dec 2026). */
+        (it.thumb ? `<img class="card-thumb" src="/img/blog/${esc(it.thumb)}-s.webp" alt="" width="480" height="360" loading="lazy" decoding="async">` :
         /* A card that names an agent's face shows it top left, with the icon top right. */
-        (it.face
+        it.face
           ? `<div class="card-top"><img class="card-face" src="/img/agents/${esc(it.face)}-s.webp" alt="" width="56" height="56" loading="lazy" decoding="async">` +
             (it.icon ? `<div class="icon">${icon(it.icon)}</div>` : '') + '</div>'
           : (it.icon ? `<div class="icon">${icon(it.icon)}</div>` : '')) +
@@ -441,6 +443,8 @@ function hero(p) {
       `<img src="${esc(p.heroImage.src)}" alt="${esc(p.heroImage.alt || '')}" width="560" height="560" decoding="async" fetchpriority="high">` +
       (p.heroImage.say ? `<figcaption class="flo-say">${rich(p.heroImage.say)}</figcaption>` : '') + `</figure>` +
       (p.heroImage.audio && !p.heroImage.audio.hold ? floListen(p.heroImage.audio) : '') + `</aside>` :
+    /* Each blog article has its own picture (Rob, 30 Dec 2026). */
+    p.picture ? `<aside class="ai-hero-side ai-hero-pic"><img src="/img/blog/${esc(p.picture.name)}.webp" alt="${esc(p.picture.alt)}" width="1200" height="900" decoding="async" fetchpriority="high"></aside>` :
     `<aside class="ai-hero-side ai-hero-art" aria-hidden="true">${art(p.art || 'network')}</aside>`;
   /* A short, centred top for a page whose content should start straight away (pricing). */
   if (p.heroCompact) return `<div class="page-hero ai-hero ai-hero-compact"><div class="wrap"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1><p class="sub">${rich(p.sub)}</p>${proof}</div></div></div>`;
@@ -551,11 +555,11 @@ function render(p) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg?v=4' : '/assets/og/default.png')}">${!p.image && cd ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="Over to Flo: hand it over to your AI employees">' : ''}
+<meta property="og:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=4' : '/assets/og/default.png')}">${!p.image && cd ? `\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${p.picture ? esc(p.picture.alt) : 'Over to Flo: hand it over to your AI employees'}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (cd ? '/img/cleardesk/og.jpg?v=4' : '/assets/og/default.png')}">
+<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=4' : '/assets/og/default.png')}">
 <link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg?v=3' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png?v=3">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

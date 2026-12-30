@@ -11,7 +11,7 @@ module.exports = {
     "call answering service small business",
     "virtual receptionist uk"
   ],
-  "art": "voice",
+  "picture": {"name": "ai-receptionist-or-answering-service", "alt": "Two phones on a call: one to Bella, an AI receptionist, and one to Sam at an answering service"},
   "crumbLabel": "AI receptionist or answering service",
   "badge": "Guide",
   "h1": "AI receptionist or answering service: <em class=\"mint\">which suits you?</em>",
