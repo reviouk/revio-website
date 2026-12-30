@@ -11,9 +11,9 @@ Four steps, all done by you.
 - Say yes from your phone: When an employee needs your approval, it waits for you on your phone. One tap and it carries on.
 Jobs you can hand over.
 Pick a part of your business and see who takes care of what. Ask us about any of them in a demo.
-- Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Turn your news into a newsletter (Ellie); Welcome new leads by email (Ellie); Build a website of up to five pages (Paige); Check your website every week (Finn); Help you show up in search and AI answers (Finn); Get back in touch with past customers (Ellie)
+- Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Share your news or an offer by email (Ellie); Welcome new leads by email (Ellie); Design new pages for your website (Paige); Check your website every week (Paige); Help you show up in search and AI answers (Finn); Write articles for your website (Finn)
 - Admin, day to day: Answer the calls you miss (Bella); Reply to visitors on your website chat (Bella); Sort your inbox and draft the replies (Iris); Keep your diary in order (Iris); Send invoices and chase the late ones (Bill); Draft simple agreements in plain English (Lex); Write a job advert (Roberto); Keep every application in one list (Roberto)
-- Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
+- Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Get back in touch with past customers (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
 Nothing goes out until you say yes.
 Emails, posts, articles and web pages wait for you in Approvals. The phone is the one thing that never waits.
 - See it first: Each employee does the work, then shows you what it wants to send or publish.
@@ -30,7 +30,7 @@ You see all of it before you are asked for your contact details. Look first, the
 Questions people ask before they start.
 Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.
 Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
-Q: Which employees can I start with? A: Bella and Poppy. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.
+Q: Which employees can I start with? A: Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes short sets of emails to your own contacts. Paige checks your website every week and designs new pages. Finn plans how you get found in search and writes the articles. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 Q: Can I get my money back? A: Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the terms.
 Q: Can I stop whenever I want? A: Yes. You can cancel any time, and you can pause an employee whenever you like.
@@ -139,34 +139,37 @@ Questions about Tally.
 Q: Do I need a Google account? A: Yes. If you do not have one, Tally shows you how to make one with your own email address. Google asks you to make it yourself.
 Q: Does my website need a cookie notice? A: Yes. UK rules ask for one when you measure visitors this way. On a website Paige built, Tally adds it. On another website, Tally tells you what to add.
 Q: Does Tally change my website? A: Only to add the tracking code. Tally reports. It does not change anything else.
-Q: How is it different from Finn? A: Finn looks at how Google ranks you and fixes the site. Tally shows what visitors do once they arrive.
+Q: How is it different from Finn? A: Finn plans and writes what helps people find you. Tally shows what visitors do once they arrive.
 
-## Stay top of mind. Ellie will write the emails. (https://overtoflo.ai/agents/email/)
-Ellie is getting ready to plan your email marketing and turn your ideas into newsletters and sequences that sound like you. Tell us you are interested and we will let you know when it is ready.
-What Ellie will do for you.
-- Plans your emails: Will plan your email marketing, so you know what goes out and when.
-- Keeps you top of mind: Will write newsletters and sequences that keep you in touch with your subscribers.
-- Sounds like you: Will turn your ideas into emails that sound like you and that your subscribers enjoy reading.
-- Works with your tools: Will send from your own inbox, or connect to your email platform.
-- Respects opt-outs: Every email will carry an opt-out link. People who opt out will never be emailed again.
-- Shows simple results: Will show who opened and who clicked.
-How it will work.
-- Share your ideas: Your news, offers and tips, and who has signed up to hear from you.
-- Ellie plans and writes: A plan, with each email ready for your approval.
-- See how it went: Simple results show who opened and who clicked.
+## Stay top of mind. Ellie writes the emails. (https://overtoflo.ai/agents/email/)
+Ellie writes short sets of emails to your own contacts, in your own voice. Say yes to a set and each email goes out on its day. Change the words, change the days, or say no.
+What Ellie does for you.
+- Welcomes new leads: Three friendly emails for someone who has just got in touch.
+- Follows up a quiet quote: A gentle nudge when you have not heard back, with no pressure.
+- Asks for a review: A thank you after a job, then a short request for a review.
+- Brings past customers back: Your news, an offer or an event, for people who have used you before.
+- Finds ideas for your business: Suggests sets of emails from what Flo knows about you and what your callers ask.
+- Sounds like you: Uses your own words and way of speaking, and never makes up a price or an offer.
+How it works.
+- Choose a set of emails: Pick a ready-made set, take one of Ellie's ideas, or say what you want in your own words.
+- Read it and say yes: See every email and the days between them. Change anything you like.
+- Ellie sends each one on its day: You can pause a set, or stop it for one person, whenever you like.
 No email goes out until you say yes.
 Ellie writes the emails. You decide what is sent and who gets it.
-- See it first: Each email will wait for you in Approvals, just as your customers will see it.
-- Change it or say no: Edit the words yourself, or turn the emails down.
-- Then Ellie sends it: Say yes to a set of emails and each one will go out on its day.
+- See it first: Each set waits for you in Approvals, with every email shown.
+- Change it or say no: Edit the words and the days yourself, or turn the set down.
+- The right people: You choose who can be emailed. Anyone who opts out is never emailed again.
 Who Ellie is for.
-Ellie suits a business or a job with people who have signed up to hear from you.
+Ellie suits a business or a job with people who are happy to hear from it.
 - A good fit: 
 Questions about Ellie.
-Q: Does it send emails without asking? A: No. Each email will wait for your approval.
-Q: Whose address does it send from? A: Yours. Ellie will send from your own inbox, or through your email platform if you connect it.
-Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie will look after email.
-Q: How is it different from Skye? A: Skye will write to new prospects to win customers. Ellie will write to people who have already signed up to hear from you.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business, and add your contacts one by one or from a file.
+Q: Does it send emails without asking? A: No. Each set waits for your approval. If you change the words, it asks you again.
+Q: Who are the emails from? A: They carry your business name, and replies come to your own inbox.
+Q: Who gets them? A: Only contacts you have marked as happy to hear from you. Every email has an opt-out link.
+Q: Can I send different emails to different customers? A: Yes. A set can be for everyone, for one type of customer, or for people interested in one service.
+Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie looks after email.
+Q: Can I stop it? A: Yes. Pause a set, pause Ellie, or cancel any time.
 
 ## Meet Flo. The brain behind your team. (https://overtoflo.ai/agents/flo/)
 Flo gets to know your business, looks at what has been done every day and tells you what matters. It comes with every employee, at no extra charge.
@@ -276,7 +279,7 @@ Q: Does it send emails without asking? A: No. Iris will draft each reply. You ch
 Q: Which email and calendars will it work with? A: Google and Microsoft.
 Q: What will it cost? A: It does not have a price yet. We will share it when we can.
 Q: How is it different from Bella? A: Bella (Receptionist) answers your business calls. Iris will look after your inbox and diary.
-Q: How is it different from Ellie? A: Iris will help you reply to the emails you get. Ellie will write marketing emails to people who have signed up to hear from you.
+Q: How is it different from Ellie? A: Iris will help you reply to the emails you get. Ellie writes marketing emails to people who are happy to hear from you.
 
 ## Missed calls, answered. Bella picks up. (https://overtoflo.ai/agents/receptionist/)
 When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary. It answers the chat on your website too.
@@ -401,64 +404,65 @@ Q: Does it cold call? A: No. Skye writes, follows up and books calls. You make t
 Q: Will it win me the work? A: Nobody can promise a sale, and Skye does not. It keeps new conversations starting so that you always have people to talk to.
 
 ## Easier to find. Finn is your SEO specialist. (https://overtoflo.ai/agents/search/)
-Finn is getting ready to connect to your own Google account, check your website every week for problems and fix what it finds. It will also find what local customers search for, write a monthly article and ask happy customers for a review. Tell us you are interested and we will let you know when it is ready.
-What Finn will do for you.
-- Connects to your Google account: Will connect to your own Google account. You sign in with Google once. If you do not have one, Finn shows you how to make one with your own email address. Google asks you to make it yourself.
-- Tells Google about your website: Will send your sitemap to Google and prove to Google that the website is yours.
-- Checks your website every week: Will look for missing page titles and descriptions, pictures with no description, broken links and slow pictures.
-- Fixes what it finds: On a website Paige built, Finn will fix it for you. On any other website, Finn will give you the exact fix to make.
-- Shows which searches bring people to you: Will show the searches that bring people to you, from Google's own figures.
-- Finds what customers search for: Will find the words local customers use when they look for what you do.
-- Writes a monthly article: Will write a monthly article for your website, using what you told Flo.
-- Asks for reviews: Will ask happy customers for a review after a job. It will also check your Google listing and help you be found in AI answers.
-How it will work.
-- Finn connects to Google: You sign in with Google once. Finn sends your sitemap and proves the website is yours.
-- Finn checks your website each week: It looks for problems and fixes them. On a website that Paige did not build, it gives you the exact fix to make.
-- Finn does the work each month: It writes an article and finds what local customers search for. Drafts wait for your approval.
-- Finn asks for a review: After a job, it will ask a happy customer for a review.
+Finn reads your website, works out what your customers search for and gives you a plan for the next 12 weeks. It writes the articles, and checks every week whether AI answers mention your business.
+What Finn does for you.
+- Finds what customers search for: Groups the words your customers use, and finds more when you ask.
+- Gives you a 12 week plan: What to do first, what to write, and when. You can print it or save it.
+- Writes the articles: From what you have told Flo and what is on your website, with no made-up numbers.
+- Checks AI answers every week: Asks the questions your buyers ask, and shows whether you are named and who is named instead.
+- Checks your website: Looks at whether AI tools can read it, and whether your phone, area and answers are clear.
+- Tells you what to fix: A short list of fixes, in plain English.
+How it works.
+- Sign up and tell Flo about you: You set it up yourself. Finn needs your website address.
+- Ask for your plan: Finn reads your website and writes the plan while you wait.
+- Choose your keywords: Keep the ones that fit, drop the rest, or ask for more ideas.
+- Read each article and say yes: Finn writes up to two a week. Change the words, or turn one down.
+- See how you are doing: Each week Finn shows how often AI answers named you.
 Nothing is published until you say yes.
 Finn does the checking and the writing. You decide what goes on your website.
-- See it first: Each article and fix will wait for you in Approvals.
+- See it first: Each article waits for you in Approvals.
 - Change it or say no: Edit the words yourself, or turn the idea down.
-- The checks run by themselves: Finn will keep checking your website and tell you what it finds.
+- The checks run by themselves: Finn keeps checking and tells you what it finds.
 Who Finn is for.
-Finn suits a business that wants to be found by local customers. Finn is for a business.
+Finn suits a business with a website that wants more people to find it. Finn is for a business.
 - A good fit: 
 Questions about Finn.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and sign in with Google.
-Q: Do I need a Google account? A: Yes. If you do not have one, Finn shows you how to make one with your own email address. Google asks you to make it yourself.
-Q: Will it fix my website? A: On a website Paige built, Finn fixes what it finds. On any other website, Finn gives you the exact fix to make.
-Q: Will it get me to the top of Google? A: Nobody can promise a ranking, and Finn does not. It does the work: weekly checks, articles and review requests.
-Q: Will an AI assistant recommend my business? A: Nobody can promise that either. Finn does the work that helps your business be clear and easy to find.
-Q: How is it different from Tally? A: Finn looks at how Google ranks you and fixes the site. Tally shows what visitors do once they arrive.
-Q: Can I stop it? A: Yes. You can pause Finn or cancel any time.
-Q: Will it ask every customer for a review? A: It will ask happy customers after a job, once you have said yes.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Finn your website address.
+Q: Will it get me to the top of Google? A: Nobody can promise a ranking, and Finn does not. It does the work: a plan, the articles and the weekly checks.
+Q: Will an AI assistant recommend my business? A: Nobody can promise that either. Finn shows you where you stand and does the work that makes your business clear and easy to find.
+Q: How do the articles get on my website? A: Today you copy an approved article from My Flo onto your website. Sending it there by itself is the next step we are adding, one kind of website at a time.
+Q: Will it make things up? A: No. It uses what you have told Flo and what is on your website. Any number that is not in either is taken out.
+Q: How is it different from Paige? A: Finn helps people find your website. Paige looks after how it looks and works.
+Q: Can I stop it? A: Yes. Pause Finn, or cancel any time.
 
-## A website that is just there. Paige builds it. (https://overtoflo.ai/agents/website/)
-Paige is getting ready to build a website of up to five pages, with an enquiry form and a chat, on your own domain. Ask for a change and Paige makes it. Tell us you are interested and we will let you know when it is ready.
-What Paige will do for you.
-- Builds a website of up to five pages: Will build clear pages about your business, using what you told Flo.
-- Adds an enquiry form: Will add a form so visitors can get in touch.
-- Adds a chat: Will add a chat so visitors can ask a question.
-- Changes it when asked: Will update the website when you ask, such as new opening hours.
-How it will work.
-- Sign up and tell Flo about you: You set it up yourself. Flo can read an existing website.
-- Paige builds the website: It builds a website of up to five pages, with an enquiry form and a chat. You look at it first.
-- Use your own domain: The website will live on a domain that belongs to you.
-- Ask for changes: Tell Paige what to change. Every change waits for your approval.
-Nothing goes live until you say yes.
-Paige does the designing and the writing. You decide what the world sees.
-- See it first: Look at the page on a phone and a computer before it goes live.
+## A website you are proud of. Paige looks after it. (https://overtoflo.ai/agents/website/)
+Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages for you to choose from, then changes the one you like until it is right.
+What Paige does for you.
+- Checks your website every week: Looks for links that do not open, details that are missing and pages that are hard to use.
+- Tells you what to fix: Up to three clear suggestions a week, each with what to do about it.
+- Designs new pages: Three different looks for your home page, with pages for your services, prices and contact details.
+- Changes them when you ask: Say it in your own words, such as "make the headline shorter" or "lead with the prices".
+How it works.
+- Sign up and tell Flo about you: You set it up yourself. Paige reads the website you have now.
+- See what Paige thinks: A short review of your website, in plain English.
+- Ask for a new look: Paige shows three designs. Look at each one on a phone and on a computer.
+- Choose one and make it yours: Tell Paige what to change, as many times as you like.
+Nothing changes until you say yes.
+Paige does the checking and the designing. You decide what the world sees.
+- See it first: Look at the page on a phone and a computer before you choose.
 - Change it or say no: Tell Paige what to change, in your own words.
-- The checks run by themselves: Paige will check your website each week and suggest what to fix.
+- The checks run by themselves: Paige looks at your website each week and never changes it without you.
 Who Paige is for.
-Paige suits a business that needs a simple website without a project. Paige is for a business.
+Paige suits a business that wants a good website without a project. Paige is for a business.
 - A good fit: 
 Questions about Paige.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and choose your domain.
-Q: Will the website be on my own domain? A: Yes. It will live on your own domain, so the address is yours.
-Q: How big will the website be? A: Up to five pages. For example a home page, what you do, about you, your prices and how to reach you, with an enquiry form and a chat.
-Q: Can I ask for a change? A: Yes. Tell Paige what to change and it will make the change. You see it before it goes live.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Paige your website address.
+Q: I already have a website. Will Paige replace it? A: Only if you want it to. Paige checks the one you have, and designs a new look when you ask.
+Q: Can Paige put the new website online for me? A: Not yet. Today Paige designs it with you and keeps it ready. Putting it online on your own domain is the next step we are adding.
+Q: Will it use my own pictures? A: Yes, it can use the ones on your website now. Where there is no picture, it uses drawings made for the design.
+Q: How big is the new website? A: Up to four pages: home, services, prices and contact.
+Q: Can I ask for a change? A: Yes. Tell Paige what to change and you see it straight away in the design.
+Q: Can I stop it? A: Yes. Pause Paige, or cancel any time.
 
 ## Help guides. Short and step by step. (https://overtoflo.ai/resources/help/)
 Each guide covers one job in My Flo and uses the same button names you see on screen.
@@ -541,7 +545,7 @@ Q: Can I ask for posts before Monday? A: Yes. The guide on networks and posts a 
 Every plan has the whole team. You switch on the employees you want, whenever you like.
 There is nothing extra to pay when you switch an employee on. It shares the hours of work in your plan. Only the account owner can switch an employee on.
 Switch on in three steps.
-- Open More employees: On My Flo, open Billing and scroll to More employees. Each one has a short note about what it does. An employee you cannot switch on yet says Coming soon or Not on sale yet.
+- Open More employees: On My Flo, open Billing and scroll to More employees. Each one has a short note about what it does. An employee you cannot switch on yet says Coming soon.
 - Choose Switch on: The employee moves up to Your employees.
 - Say hello: Open Team and choose the employee. It asks a few short questions, then gets to work.
 Good to know.

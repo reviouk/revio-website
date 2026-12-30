@@ -443,12 +443,12 @@
     ['/agents/receptionist/', 'Bella', 'Receptionist', 'bella', 1],
     ['/agents/personal-assistant/', 'Iris', 'Personal assistant', 'iris'],
     ['/agents/marketing/', 'Poppy', 'Social media manager', 'poppy', 1],
-    ['/agents/email/', 'Ellie', 'Email marketing manager', 'ellie'],
+    ['/agents/email/', 'Ellie', 'Email marketing manager', 'ellie', 1],
     ['/agents/sales/', 'Skye', 'Sales rep', 'skye'],
     ['/agents/accounts/', 'Bill', 'Accounts', 'bill'],
     ['/agents/revops/', 'Rev', 'Revenue operations', 'rev'],
-    ['/agents/website/', 'Paige', 'Website', 'paige'],
-    ['/agents/search/', 'Finn', 'SEO specialist', 'finn'],
+    ['/agents/website/', 'Paige', 'Website', 'paige', 1],
+    ['/agents/search/', 'Finn', 'SEO specialist', 'finn', 1],
     ['/agents/data/', 'Tally', 'Data analyst', 'tally'],
     ['/agents/legal/', 'Lex', 'Legal', 'lex'],
     ['/agents/recruitment/', 'Roberto', 'HR and recruitment', 'roberto']
@@ -519,7 +519,7 @@
     return '<footer class="cd-foot"><div class="wrap">' +
       '<div>' + cdLogo() +
       '<p class="cd-strap">Hand it over. Consider it done.</p>' +
-      '<p>A team of AI employees you set up yourself. Every plan has the whole team: calls answered, posts written, and more on the way.</p>' +
+      '<p>A team of AI employees you set up yourself. Every plan has the whole team: calls answered, posts and emails written, your website looked after, and more on the way.</p>' +
       '</div>' +
       '<div><h4>AI Employees</h4><ul>' +
       CD_AGENTS.map(function (a) { return '<li><a href="' + a[0] + '">' + a[1] + ' (' + a[2] + ')</a></li>'; }).join('') +

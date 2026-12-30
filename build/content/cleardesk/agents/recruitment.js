@@ -71,7 +71,7 @@ module.exports = {
       ],
     },
     {
-      type: 'cta', id: 'notify', h2: 'Hiring soon? Ask to be told.', text: 'Leave your details and we will let you know when Roberto is ready. Bella and Poppy are ready to start now.',
+      type: 'cta', id: 'notify', h2: 'Hiring soon? Ask to be told.', text: 'Leave your details and we will let you know when Roberto is ready. Bella, Poppy, Ellie, Paige and Finn are ready to start now.',
       ctas: [
         { label: 'Book a demo', href: '/book/', style: 'mint' },
         { label: 'Meet the employees working now', href: '/#agents', style: 'ghost' },

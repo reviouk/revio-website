@@ -44,7 +44,7 @@ module.exports = {
       "items": [
         {
           "title": "Open More employees",
-          "text": "On My Flo, open <strong>Billing</strong> and scroll to <strong>More employees</strong>. Each one has a short note about what it does. An employee you cannot switch on yet says <strong>Coming soon</strong> or <strong>Not on sale yet</strong>."
+          "text": "On My Flo, open <strong>Billing</strong> and scroll to <strong>More employees</strong>. Each one has a short note about what it does. An employee you cannot switch on yet says <strong>Coming soon</strong>."
         },
         {
           "title": "Choose Switch on",

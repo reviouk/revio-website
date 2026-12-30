@@ -204,7 +204,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to see where the money is? Ask to be told.",
-      "text": "Leave your details and we will let you know when Rev is ready. Bella and Poppy are ready to start now.",
+      "text": "Leave your details and we will let you know when Rev is ready. Bella, Poppy, Ellie, Paige and Finn are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

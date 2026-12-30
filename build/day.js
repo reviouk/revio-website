@@ -1,6 +1,6 @@
 /* "Watch your AI team work": one Monday at a sample business (build/blocks/day.js draws it,
  * public/day.js plays it). A list of three strings is one per sample business, in the order of
- * "businesses". First names only, all made up. Iris, Bill and Finn are not open yet. */
+ * "businesses". First names only, all made up. Iris and Bill are not open yet. */
 const caller = ['Sam', 'Priya', 'Mia'];
 const writer = ['Alex', 'Ben', 'Tom'];
 const payer = ['Jo', 'Dana', 'Rosie'];
@@ -100,22 +100,21 @@ module.exports = {
       none: each((i) => `The reminder for ${payer[i]} is waiting for you.`),
     },
     {
-      id: 'finn', time: '16:00', face: 'finn', who: 'Finn (SEO specialist)', next: 'Finn', tab: 'Approvals', soon: true,
-      title: 'Your website, checked',
-      text: 'Finn will check your website every week and suggest fixes.',
-      card: 'One thing to fix',
+      id: 'finn', time: '16:00', face: 'finn', who: 'Finn (SEO specialist)', next: 'Finn', tab: 'Approvals',
+      title: 'An article to read',
+      text: 'Finn has written an article for your website, from a question your customers ask.',
+      card: 'Article for your website',
       facts: [
-        ['Page', 'Your home page'],
-        ['Title now', 'Home'],
-        ['Suggested', ['Kitchen fitting and new worktops', 'Dental check-ups and hygiene visits', 'Dog grooming, baths and nail clips']],
+        ['Question', ['How long does a new kitchen take?', 'How often should I have a check-up?', 'How often does a dog need grooming?']],
+        ['Planned for', 'Thursday'],
       ],
-      quoteTop: 'Why',
-      quote: 'A title that says what you do tells people more than the word &ldquo;Home&rdquo;.',
+      quoteTop: 'How it starts',
+      quote: ['Most of the time goes on planning. Here is what happens, week by week, so you know what to expect.', 'It depends on your teeth and gums. Here is how your dentist decides, and what happens at a visit.', 'It depends on the coat. Here is what to look for between visits, and when to book.'],
       pick: [
-        { label: 'Use new title', done: 'Approved. The new title is ready to go on.', sum: 'You approved Finn&rsquo;s new page title.' },
-        { label: 'Keep mine', done: 'Kept. Nothing on your website changes.', sum: 'You kept your own page title.' },
+        { label: 'Approve', done: 'Approved. The article is ready for your website.', sum: 'You approved Finn&rsquo;s article.' },
+        { label: 'Not this one', done: 'Dropped. Finn moves on to the next question.', sum: 'You turned down Finn&rsquo;s article.' },
       ],
-      none: 'Finn&rsquo;s new page title is waiting for you.',
+      none: 'Finn&rsquo;s article is waiting for you.',
     },
   ],
   end: {
@@ -124,7 +123,7 @@ module.exports = {
     text: 'Flo puts the day in one place, so you finish knowing where things stand.',
     card: 'What the team did',
     empty: 'You have not played a scene yet. Start at 8:30.',
-    note: 'Iris, Bill and Finn are coming soon.',
+    note: 'Iris and Bill are coming soon.',
     start: { label: 'Get started', href: '/book/' },
     demo: { label: 'Book a demo', href: '/book/#diary' },
   },

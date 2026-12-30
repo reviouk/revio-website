@@ -2,9 +2,9 @@
 module.exports = [
   { title: 'Marketing and content', jobs: [
     ['poppy', 'Write a week of social posts in your voice'], ['poppy', 'Suggest a photo for every post'],
-    ['ellie', 'Turn your news into a newsletter'], ['ellie', 'Welcome new leads by email'],
-    ['paige', 'Build a website of up to five pages'], ['finn', 'Check your website every week'],
-    ['finn', 'Help you show up in search and AI answers'], ['ellie', 'Get back in touch with past customers'],
+    ['ellie', 'Share your news or an offer by email'], ['ellie', 'Welcome new leads by email'],
+    ['paige', 'Design new pages for your website'], ['paige', 'Check your website every week'],
+    ['finn', 'Help you show up in search and AI answers'], ['finn', 'Write articles for your website'],
   ] },
   { title: 'Admin, day to day', jobs: [
     ['bella', 'Answer the calls you miss'], ['bella', 'Reply to visitors on your website chat'],
@@ -15,7 +15,7 @@ module.exports = [
   { title: 'Sales and growth', jobs: [
     ['skye', 'Find businesses that suit yours'], ['skye', 'Email them from your own inbox and follow up'],
     ['skye', 'Book calls in your diary'], ['bella', 'Take the details of every new enquiry'],
-    ['rev', 'Keep track of every enquiry and quote'], ['ellie', 'Follow up a quote that has gone quiet'],
+    ['rev', 'Keep track of every enquiry and quote'], ['ellie', 'Follow up a quote that has gone quiet'], ['ellie', 'Get back in touch with past customers'],
     ['bill', 'Remind customers at 7, 14 and 21 days'], ['tally', 'Send you a plain report every Monday'],
   ] },
 ];

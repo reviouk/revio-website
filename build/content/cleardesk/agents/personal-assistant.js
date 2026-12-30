@@ -165,7 +165,7 @@ module.exports = {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
-          "text": "Will write newsletters and sequences that sound like you. Coming soon.",
+          "text": "Writes short sets of emails that sound like you.",
           "meta": "See the employee"
         },
         {
@@ -205,7 +205,7 @@ module.exports = {
         },
         {
           "q": "How is it different from Ellie?",
-          "a": "Iris will help you reply to the emails you get. Ellie will write marketing emails to people who have signed up to hear from you."
+          "a": "Iris will help you reply to the emails you get. Ellie writes marketing emails to people who are happy to hear from you."
         }
       ]
     },
@@ -213,7 +213,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want less time in your inbox? Ask to be told.",
-      "text": "Leave your details and we will let you know when Iris is ready. Bella and Poppy are ready to start now.",
+      "text": "Leave your details and we will let you know when Iris is ready. Bella, Poppy, Ellie, Paige and Finn are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

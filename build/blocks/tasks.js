@@ -2,9 +2,9 @@
  * who does it and links to its page. Without the script every group shows, one under the other. */
 const WHO = {
   flo: ['Flo', '/agents/flo/'], bella: ['Bella (Receptionist)', '/agents/receptionist/', 1], poppy: ['Poppy (Social media manager)', '/agents/marketing/', 1],
-  iris: ['Iris (Personal assistant)', '/agents/personal-assistant/'], ellie: ['Ellie (Email marketing manager)', '/agents/email/'], skye: ['Skye (Sales rep)', '/agents/sales/'],
-  bill: ['Bill (Accounts)', '/agents/accounts/'], rev: ['Rev (Revenue operations)', '/agents/revops/'], paige: ['Paige (Website)', '/agents/website/'],
-  finn: ['Finn (SEO specialist)', '/agents/search/'], tally: ['Tally (Data analyst)', '/agents/data/'], lex: ['Lex (Legal)', '/agents/legal/'], roberto: ['Roberto (HR and recruitment)', '/agents/recruitment/'],
+  iris: ['Iris (Personal assistant)', '/agents/personal-assistant/'], ellie: ['Ellie (Email marketing manager)', '/agents/email/', 1], skye: ['Skye (Sales rep)', '/agents/sales/'],
+  bill: ['Bill (Accounts)', '/agents/accounts/'], rev: ['Rev (Revenue operations)', '/agents/revops/'], paige: ['Paige (Website)', '/agents/website/', 1],
+  finn: ['Finn (SEO specialist)', '/agents/search/', 1], tally: ['Tally (Data analyst)', '/agents/data/'], lex: ['Lex (Legal)', '/agents/legal/'], roberto: ['Roberto (HR and recruitment)', '/agents/recruitment/'],
 };
 module.exports = function tasks(s, SITE, u) {
   const { rich, esc, head2, secCls } = u;

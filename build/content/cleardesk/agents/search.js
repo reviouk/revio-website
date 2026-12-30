@@ -1,18 +1,23 @@
-/* Over to Flo agent page. Draft 2026-11-24. */
+/* Over to Flo employee page. Finn, SEO. Live since 30 Dec 2026 (Rob): says only what is built (ClearDesk docs/FINN.md). */
 module.exports = {
   "slug": "cleardesk/agents/search",
   "meetingRows": false,
   "title": "Finn: AI SEO Specialist for Small Business | Over to Flo",
-  "description": "Coming soon: Finn connects to your Google account, checks your website every week for problems, fixes what it finds and shows which searches bring people to you.",
+  "description": "Finn plans how your business gets found in search and AI answers, writes articles for your website and checks every week whether AI tools mention you.",
   "keywords": [
     "ai seo specialist small business",
-    "website seo check weekly",
-    "google search console setup help",
+    "ai seo tool uk",
+    "get found in ai answers",
     "local seo small business",
-    "ask customers for reviews"
+    "seo articles for small business"
   ],
   "art": "chart",
-  "heroImage": { "src": "/img/agents/finn.webp", "tone": "#ff8a3d", "alt": "Finn (SEO specialist), your AI employee", "say": "Hi, I&rsquo;m Finn. Getting you found is my job." },
+  "heroImage": {
+    "src": "/img/agents/finn.webp",
+    "tone": "#ff8a3d",
+    "alt": "Finn (SEO specialist), your AI employee",
+    "say": "Hi, I&rsquo;m Finn. Getting you found is my job."
+  },
   "crumbs": [
     {
       "label": "The employees",
@@ -20,72 +25,62 @@ module.exports = {
     }
   ],
   "crumbLabel": "Finn (SEO specialist)",
-  "badge": "Coming soon: Finn (SEO specialist)",
+  "badge": "Finn (SEO specialist)",
   "h1": "Easier to find. <em class=\"mint\">Finn is your SEO specialist.</em>",
-  "sub": "Finn is getting ready to connect to your own Google account, check your website every week for problems and fix what it finds. It will also find what local customers search for, write a monthly article and ask happy customers for a review. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Finn reads your website, works out what your customers search for and gives you a plan for the next 12 weeks. It writes the articles, and checks every week whether AI answers mention your business.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
-      "href": "#notify",
+      "label": "Get started",
+      "href": "/book/",
       "style": "mint"
     },
     {
-      "label": "Meet the employees working now",
-      "href": "/#agents",
+      "label": "See pricing",
+      "href": "/pricing/",
       "style": "ghost"
     }
   ],
   "heroProof": [
-    "Checks your website every week",
-    "Shows which searches bring people to you",
-    "Asks happy customers for a review"
+    "A 12 week plan made for your business",
+    "Articles written for your website",
+    "A weekly check of AI answers"
   ],
   "sections": [
     {
       "type": "cards",
-      "kicker": "What it will do for you",
-      "h2": "What Finn will do for you.",
-      "cols": 2,
+      "kicker": "What it does for you",
+      "h2": "What Finn does for you.",
+      "cols": 3,
       "items": [
-        {
-          "icon": "lock",
-          "title": "Connects to your Google account",
-          "text": "Will connect to your own Google account. You sign in with Google once. If you do not have one, Finn shows you how to make one with your own email address. Google asks you to make it yourself."
-        },
-        {
-          "icon": "globe",
-          "title": "Tells Google about your website",
-          "text": "Will send your sitemap to Google and prove to Google that the website is yours."
-        },
-        {
-          "icon": "audit",
-          "title": "Checks your website every week",
-          "text": "Will look for missing page titles and descriptions, pictures with no description, broken links and slow pictures."
-        },
-        {
-          "icon": "repair",
-          "title": "Fixes what it finds",
-          "text": "On a website Paige built, Finn will fix it for you. On any other website, Finn will give you the exact fix to make."
-        },
-        {
-          "icon": "chart",
-          "title": "Shows which searches bring people to you",
-          "text": "Will show the searches that bring people to you, from Google's own figures."
-        },
         {
           "icon": "target",
           "title": "Finds what customers search for",
-          "text": "Will find the words local customers use when they look for what you do."
+          "text": "Groups the words your customers use, and finds more when you ask."
+        },
+        {
+          "icon": "calendar",
+          "title": "Gives you a 12 week plan",
+          "text": "What to do first, what to write, and when. You can print it or save it."
         },
         {
           "icon": "doc",
-          "title": "Writes a monthly article",
-          "text": "Will write a monthly article for your website, using what you told Flo."
+          "title": "Writes the articles",
+          "text": "From what you have told Flo and what is on your website, with no made-up numbers."
         },
         {
-          "icon": "handshake",
-          "title": "Asks for reviews",
-          "text": "Will ask happy customers for a review after a job. It will also check your Google listing and help you be found in AI answers."
+          "icon": "chat",
+          "title": "Checks AI answers every week",
+          "text": "Asks the questions your buyers ask, and shows whether you are named and who is named instead."
+        },
+        {
+          "icon": "audit",
+          "title": "Checks your website",
+          "text": "Looks at whether AI tools can read it, and whether your phone, area and answers are clear."
+        },
+        {
+          "icon": "repair",
+          "title": "Tells you what to fix",
+          "text": "A short list of fixes, in plain English."
         }
       ]
     },
@@ -93,27 +88,27 @@ module.exports = {
       "type": "steps",
       "tone": "wash",
       "kicker": "How it works",
-      "h2": "How it will work.",
+      "h2": "How it works.",
       "items": [
         {
           "title": "Sign up and tell Flo about you",
-          "text": "You set it up yourself. Flo can read your website."
+          "text": "You set it up yourself. Finn needs your website address."
         },
         {
-          "title": "Finn connects to Google",
-          "text": "You sign in with Google once. Finn sends your sitemap and proves the website is yours."
+          "title": "Ask for your plan",
+          "text": "Finn reads your website and writes the plan while you wait."
         },
         {
-          "title": "Finn checks your website each week",
-          "text": "It looks for problems and fixes them. On a website that Paige did not build, it gives you the exact fix to make."
+          "title": "Choose your keywords",
+          "text": "Keep the ones that fit, drop the rest, or ask for more ideas."
         },
         {
-          "title": "Finn does the work each month",
-          "text": "It writes an article and finds what local customers search for. Drafts wait for your approval."
+          "title": "Read each article and say yes",
+          "text": "Finn writes up to two a week. Change the words, or turn one down."
         },
         {
-          "title": "Finn asks for a review",
-          "text": "After a job, it will ask a happy customer for a review."
+          "title": "See how you are doing",
+          "text": "Each week Finn shows how often AI answers named you."
         }
       ]
     },
@@ -121,13 +116,13 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "Nothing is published until you say yes.",
-      "lede": "Finn does the checking and the writing. You decide what goes on your website.",
       "cols": 3,
+      "lede": "Finn does the checking and the writing. You decide what goes on your website.",
       "items": [
         {
           "icon": "tick",
           "title": "See it first",
-          "text": "Each article and fix will wait for you in Approvals."
+          "text": "Each article waits for you in Approvals."
         },
         {
           "icon": "chat",
@@ -137,7 +132,7 @@ module.exports = {
         {
           "icon": "search",
           "title": "The checks run by themselves",
-          "text": "Finn will keep checking your website and tell you what it finds."
+          "text": "Finn keeps checking and tells you what it finds."
         }
       ]
     },
@@ -146,14 +141,14 @@ module.exports = {
       "tone": "wash",
       "kicker": "Who it is for",
       "h2": "Who Finn is for.",
-      "lede": "Finn suits a business that wants to be found by local customers. Finn is for a business.",
+      "lede": "Finn suits a business with a website that wants more people to find it. Finn is for a business.",
       "groups": [
         {
           "title": "A good fit",
           "items": [
             "A business that serves a local area",
-            "A business with a website or Google listing that has been left alone",
-            "A business that wants to see which searches bring people to it"
+            "A business whose website has been left alone for a while",
+            "A business that wants to be named when people ask an AI tool"
           ]
         }
       ]
@@ -167,14 +162,7 @@ module.exports = {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
-          "text": "Builds a website of up to five pages on your own domain. Coming soon.",
-          "meta": "See the employee"
-        },
-        {
-          "href": "/agents/data/",
-          "icon": "data",
-          "title": "Tally (Data analyst)",
-          "text": "Tells you what visitors do on your website. Coming soon.",
+          "text": "Checks your website every week and designs new pages.",
           "meta": "See the employee"
         },
         {
@@ -182,6 +170,13 @@ module.exports = {
           "icon": "spark",
           "title": "Poppy (Social media manager)",
           "text": "Plans and writes a week of social posts in your voice.",
+          "meta": "See the employee"
+        },
+        {
+          "href": "/agents/email/",
+          "icon": "mail",
+          "title": "Ellie (Email marketing manager)",
+          "text": "Writes short sets of emails that sound like you.",
           "meta": "See the employee"
         }
       ]
@@ -193,61 +188,52 @@ module.exports = {
       "h2": "Questions about Finn.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
-        },
-        {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and sign in with Google."
-        },
-        {
-          "q": "Do I need a Google account?",
-          "a": "Yes. If you do not have one, Finn shows you how to make one with your own email address. Google asks you to make it yourself."
-        },
-        {
-          "q": "Will it fix my website?",
-          "a": "On a website Paige built, Finn fixes what it finds. On any other website, Finn gives you the exact fix to make."
+          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Finn your website address."
         },
         {
           "q": "Will it get me to the top of Google?",
-          "a": "Nobody can promise a ranking, and Finn does not. It does the work: weekly checks, articles and review requests."
+          "a": "Nobody can promise a ranking, and Finn does not. It does the work: a plan, the articles and the weekly checks."
         },
         {
           "q": "Will an AI assistant recommend my business?",
-          "a": "Nobody can promise that either. Finn does the work that helps your business be clear and easy to find."
+          "a": "Nobody can promise that either. Finn shows you where you stand and does the work that makes your business clear and easy to find."
         },
         {
-          "q": "How is it different from Tally?",
-          "a": "Finn looks at how Google ranks you and fixes the site. Tally shows what visitors do once they arrive."
+          "q": "How do the articles get on my website?",
+          "a": "Today you copy an approved article from My Flo onto your website. Sending it there by itself is the next step we are adding, one kind of website at a time."
+        },
+        {
+          "q": "Will it make things up?",
+          "a": "No. It uses what you have told Flo and what is on your website. Any number that is not in either is taken out."
+        },
+        {
+          "q": "How is it different from Paige?",
+          "a": "Finn helps people find your website. Paige looks after how it looks and works."
         },
         {
           "q": "Can I stop it?",
-          "a": "Yes. You can pause Finn or cancel any time."
-        },
-        {
-          "q": "Will it ask every customer for a review?",
-          "a": "It will ask happy customers after a job, once you have said yes."
+          "a": "Yes. Pause Finn, or cancel any time."
         }
       ]
     },
     {
       "type": "cta",
-      "id": "notify",
-      "h2": "Want to be found locally? Ask to be told.",
-      "text": "Leave your details and we will let you know when Finn is ready. Bella and Poppy are ready to start now.",
+      "h2": "Be easier to find.",
+      "text": "Sign up, give Finn your website address and ask for your plan.",
       "ctas": [
         {
-          "label": "Book a demo",
+          "label": "Get started",
           "href": "/book/",
           "style": "mint"
         },
         {
-          "label": "Meet the employees working now",
-          "href": "/#agents",
+          "label": "See pricing",
+          "href": "/pricing/",
           "style": "ghost"
         }
       ],
-      "note": "Mention Finn when you book and we will tell you when it is ready."
+      "note": "Cancel any time."
     }
   ]
 };

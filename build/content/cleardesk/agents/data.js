@@ -153,14 +153,14 @@ module.exports = {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
-          "text": "Checks your website each week and helps people find you. Coming soon.",
+          "text": "Plans how you get found in search and writes the articles.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
-          "text": "Builds a website of up to five pages on your own domain. Coming soon.",
+          "text": "Checks your website every week and designs new pages.",
           "meta": "See the employee"
         },
         {
@@ -196,7 +196,7 @@ module.exports = {
         },
         {
           "q": "How is it different from Finn?",
-          "a": "Finn looks at how Google ranks you and fixes the site. Tally shows what visitors do once they arrive."
+          "a": "Finn plans and writes what helps people find you. Tally shows what visitors do once they arrive."
         }
       ]
     },
@@ -204,7 +204,7 @@ module.exports = {
       "type": "cta",
       "id": "notify",
       "h2": "Want to know your visitors? Ask to be told.",
-      "text": "Leave your details and we will let you know when Tally is ready. Bella and Poppy are ready to start now.",
+      "text": "Leave your details and we will let you know when Tally is ready. Bella, Poppy, Ellie, Paige and Finn are ready to start now.",
       "ctas": [
         {
           "label": "Book a demo",

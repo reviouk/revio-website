@@ -1,18 +1,23 @@
-/* Over to Flo agent page. Draft 2026-11-23. */
+/* Over to Flo employee page. Paige, website. Live since 30 Dec 2026 (Rob): says only what is built (ClearDesk docs/PAIGE.md). Putting a site online needs a web address for customer sites. */
 module.exports = {
   "slug": "cleardesk/agents/website",
   "meetingRows": false,
-  "title": "Paige: AI Website Builder for Small Business | Over to Flo",
-  "description": "Coming soon: Paige builds a website of up to five pages, with an enquiry form and a chat, on your own domain, and changes it when you ask.",
+  "title": "Paige: AI Website Designer for Small Business | Over to Flo",
+  "description": "Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages, then changes them by chat.",
   "keywords": [
-    "ai website builder small business",
+    "ai website designer small business",
     "small business website uk",
-    "website with enquiry form",
-    "ai website chat",
-    "small business website own domain"
+    "website check weekly",
+    "ai website design",
+    "new website design small business"
   ],
   "art": "network",
-  "heroImage": { "src": "/img/agents/paige.webp", "tone": "#2fb5b8", "alt": "Paige (Website), your AI employee", "say": "Hi, I&rsquo;m Paige. Websites are my job." },
+  "heroImage": {
+    "src": "/img/agents/paige.webp",
+    "tone": "#2fb5b8",
+    "alt": "Paige (Website), your AI employee",
+    "say": "Hi, I&rsquo;m Paige. Websites are my job."
+  },
   "crumbs": [
     {
       "label": "The employees",
@@ -20,52 +25,52 @@ module.exports = {
     }
   ],
   "crumbLabel": "Paige (Website)",
-  "badge": "Coming soon: Paige (Website)",
-  "h1": "A website that is just there. <em class=\"mint\">Paige builds it.</em>",
-  "sub": "Paige is getting ready to build a website of up to five pages, with an enquiry form and a chat, on your own domain. Ask for a change and Paige makes it. Tell us you are interested and we will let you know when it is ready.",
+  "badge": "Paige (Website)",
+  "h1": "A website you are proud of. <em class=\"mint\">Paige looks after it.</em>",
+  "sub": "Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages for you to choose from, then changes the one you like until it is right.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
-      "href": "#notify",
+      "label": "Get started",
+      "href": "/book/",
       "style": "mint"
     },
     {
-      "label": "Meet the employees working now",
-      "href": "/#agents",
+      "label": "See pricing",
+      "href": "/pricing/",
       "style": "ghost"
     }
   ],
   "heroProof": [
-    "Up to five pages, with an enquiry form",
-    "A chat on the website",
-    "On your own domain"
+    "A check of your website every week",
+    "Three designs to choose from",
+    "Nothing changes until you say yes"
   ],
   "sections": [
     {
       "type": "cards",
-      "kicker": "What it will do for you",
-      "h2": "What Paige will do for you.",
+      "kicker": "What it does for you",
+      "h2": "What Paige does for you.",
       "cols": 2,
       "items": [
         {
-          "icon": "globe",
-          "title": "Builds a website of up to five pages",
-          "text": "Will build clear pages about your business, using what you told Flo."
+          "icon": "audit",
+          "title": "Checks your website every week",
+          "text": "Looks for links that do not open, details that are missing and pages that are hard to use."
         },
         {
-          "icon": "mail",
-          "title": "Adds an enquiry form",
-          "text": "Will add a form so visitors can get in touch."
+          "icon": "repair",
+          "title": "Tells you what to fix",
+          "text": "Up to three clear suggestions a week, each with what to do about it."
+        },
+        {
+          "icon": "globe",
+          "title": "Designs new pages",
+          "text": "Three different looks for your home page, with pages for your services, prices and contact details."
         },
         {
           "icon": "chat",
-          "title": "Adds a chat",
-          "text": "Will add a chat so visitors can ask a question."
-        },
-        {
-          "icon": "code",
-          "title": "Changes it when asked",
-          "text": "Will update the website when you ask, such as new opening hours."
+          "title": "Changes them when you ask",
+          "text": "Say it in your own words, such as &ldquo;make the headline shorter&rdquo; or &ldquo;lead with the prices&rdquo;."
         }
       ]
     },
@@ -73,37 +78,37 @@ module.exports = {
       "type": "steps",
       "tone": "wash",
       "kicker": "How it works",
-      "h2": "How it will work.",
+      "h2": "How it works.",
       "items": [
         {
           "title": "Sign up and tell Flo about you",
-          "text": "You set it up yourself. Flo can read an existing website."
+          "text": "You set it up yourself. Paige reads the website you have now."
         },
         {
-          "title": "Paige builds the website",
-          "text": "It builds a website of up to five pages, with an enquiry form and a chat. You look at it first."
+          "title": "See what Paige thinks",
+          "text": "A short review of your website, in plain English."
         },
         {
-          "title": "Use your own domain",
-          "text": "The website will live on a domain that belongs to you."
+          "title": "Ask for a new look",
+          "text": "Paige shows three designs. Look at each one on a phone and on a computer."
         },
         {
-          "title": "Ask for changes",
-          "text": "Tell Paige what to change. Every change waits for your approval."
+          "title": "Choose one and make it yours",
+          "text": "Tell Paige what to change, as many times as you like."
         }
       ]
     },
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "Nothing goes live until you say yes.",
-      "lede": "Paige does the designing and the writing. You decide what the world sees.",
+      "h2": "Nothing changes until you say yes.",
       "cols": 3,
+      "lede": "Paige does the checking and the designing. You decide what the world sees.",
       "items": [
         {
           "icon": "tick",
           "title": "See it first",
-          "text": "Look at the page on a phone and a computer before it goes live."
+          "text": "Look at the page on a phone and a computer before you choose."
         },
         {
           "icon": "chat",
@@ -113,7 +118,7 @@ module.exports = {
         {
           "icon": "search",
           "title": "The checks run by themselves",
-          "text": "Paige will check your website each week and suggest what to fix."
+          "text": "Paige looks at your website each week and never changes it without you."
         }
       ]
     },
@@ -122,13 +127,14 @@ module.exports = {
       "tone": "wash",
       "kicker": "Who it is for",
       "h2": "Who Paige is for.",
-      "lede": "Paige suits a business that needs a simple website without a project. Paige is for a business.",
+      "lede": "Paige suits a business that wants a good website without a project. Paige is for a business.",
       "groups": [
         {
           "title": "A good fit",
           "items": [
-            "A business with no website yet",
-            "A business whose website is out of date and needs a simple new one"
+            "A business whose website has been left alone for a while",
+            "A business that wants to see a fresh look before deciding",
+            "A business with no website yet"
           ]
         }
       ]
@@ -142,21 +148,21 @@ module.exports = {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
-          "text": "Checks your website each week and helps people find you. Coming soon.",
+          "text": "Plans how you get found in search and writes the articles.",
           "meta": "See the employee"
         },
         {
-          "href": "/agents/data/",
-          "icon": "data",
-          "title": "Tally (Data analyst)",
-          "text": "Tells you what visitors do on your website. Coming soon.",
+          "href": "/agents/marketing/",
+          "icon": "spark",
+          "title": "Poppy (Social media manager)",
+          "text": "Plans and writes a week of social posts in your voice.",
           "meta": "See the employee"
         },
         {
-          "href": "/agents/receptionist/",
-          "icon": "phone",
-          "title": "Bella (Receptionist)",
-          "text": "Answers calls you cannot take and texts you a summary.",
+          "href": "/agents/email/",
+          "icon": "mail",
+          "title": "Ellie (Email marketing manager)",
+          "text": "Writes short sets of emails that sound like you.",
           "meta": "See the employee"
         }
       ]
@@ -168,49 +174,52 @@ module.exports = {
       "h2": "Questions about Paige.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
-        },
-        {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and choose your domain."
+          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Paige your website address."
         },
         {
-          "q": "Will the website be on my own domain?",
-          "a": "Yes. It will live on your own domain, so the address is yours."
+          "q": "I already have a website. Will Paige replace it?",
+          "a": "Only if you want it to. Paige checks the one you have, and designs a new look when you ask."
         },
         {
-          "q": "How big will the website be?",
-          "a": "Up to five pages. For example a home page, what you do, about you, your prices and how to reach you, with an enquiry form and a chat."
+          "q": "Can Paige put the new website online for me?",
+          "a": "Not yet. Today Paige designs it with you and keeps it ready. Putting it online on your own domain is the next step we are adding."
         },
         {
-          "q": "Can I stop it?",
-          "a": "Yes. You can cancel any time."
+          "q": "Will it use my own pictures?",
+          "a": "Yes, it can use the ones on your website now. Where there is no picture, it uses drawings made for the design."
+        },
+        {
+          "q": "How big is the new website?",
+          "a": "Up to four pages: home, services, prices and contact."
         },
         {
           "q": "Can I ask for a change?",
-          "a": "Yes. Tell Paige what to change and it will make the change. You see it before it goes live."
+          "a": "Yes. Tell Paige what to change and you see it straight away in the design."
+        },
+        {
+          "q": "Can I stop it?",
+          "a": "Yes. Pause Paige, or cancel any time."
         }
       ]
     },
     {
       "type": "cta",
-      "id": "notify",
-      "h2": "Need a website? Ask to be told.",
-      "text": "Leave your details and we will let you know when Paige is ready. Bella and Poppy are ready to start now.",
+      "h2": "See your website with a new look.",
+      "text": "Sign up, give Paige your website address and see what it says.",
       "ctas": [
         {
-          "label": "Book a demo",
+          "label": "Get started",
           "href": "/book/",
           "style": "mint"
         },
         {
-          "label": "Meet the employees working now",
-          "href": "/#agents",
+          "label": "See pricing",
+          "href": "/pricing/",
           "style": "ghost"
         }
       ],
-      "note": "Mention Paige when you book and we will tell you when it is ready."
+      "note": "Cancel any time."
     }
   ]
 };

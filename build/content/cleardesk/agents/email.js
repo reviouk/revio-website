@@ -1,13 +1,13 @@
-/* Over to Flo agent page. Ellie, email marketing, added 2026-12-27. Coming soon. */
+/* Over to Flo employee page. Ellie, email marketing. Live since 30 Dec 2026 (Rob): says only what is built (ClearDesk docs/ELLIE.md). */
 module.exports = {
   "slug": "cleardesk/agents/email",
   "meetingRows": false,
   "title": "Ellie: AI Email Marketing Manager for Small Business | Over to Flo",
-  "description": "Coming soon: Ellie will plan your email marketing and write newsletters and sequences that sound like you, sent from your inbox or your email platform.",
+  "description": "Ellie writes short sets of emails in your voice, for new leads, quiet quotes and past customers. You approve them, and each one goes out on its day.",
   "keywords": [
     "ai email marketing",
-    "email newsletter for small business",
-    "ai newsletter writer",
+    "email marketing for small business",
+    "ai email writer",
     "email sequences small business",
     "ai email marketing uk"
   ],
@@ -16,7 +16,7 @@ module.exports = {
     "src": "/img/agents/ellie.webp",
     "tone": "#bd2741",
     "alt": "Ellie, the email marketing manager",
-    "say": "Hi, I&rsquo;m Ellie. I will keep you in touch with your subscribers."
+    "say": "Hi, I&rsquo;m Ellie. I keep you in touch with your customers."
   },
   "crumbs": [
     {
@@ -25,62 +25,62 @@ module.exports = {
     }
   ],
   "crumbLabel": "Ellie (Email marketing manager)",
-  "badge": "Coming soon: Ellie (Email marketing manager)",
-  "h1": "Stay top of mind. <em class=\"mint\">Ellie will write the emails.</em>",
-  "sub": "Ellie is getting ready to plan your email marketing and turn your ideas into newsletters and sequences that sound like you. Tell us you are interested and we will let you know when it is ready.",
+  "badge": "Ellie (Email marketing manager)",
+  "h1": "Stay top of mind. <em class=\"mint\">Ellie writes the emails.</em>",
+  "sub": "Ellie writes short sets of emails to your own contacts, in your own voice. Say yes to a set and each email goes out on its day. Change the words, change the days, or say no.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
-      "href": "#notify",
+      "label": "Get started",
+      "href": "/book/",
       "style": "mint"
     },
     {
-      "label": "Meet the employees working now",
-      "href": "/#agents",
+      "label": "See pricing",
+      "href": "/pricing/",
       "style": "ghost"
     }
   ],
   "heroProof": [
-    "Plans your newsletters and sequences",
-    "Writes in your own voice",
-    "Every email will carry an opt-out link"
+    "Every set waits for your approval",
+    "Only people who are happy to hear from you",
+    "An opt-out link in every email"
   ],
   "sections": [
     {
       "type": "cards",
-      "kicker": "What it will do for you",
-      "h2": "What Ellie will do for you.",
+      "kicker": "What it does for you",
+      "h2": "What Ellie does for you.",
       "cols": 3,
       "items": [
         {
-          "icon": "calendar",
-          "title": "Plans your emails",
-          "text": "Will plan your email marketing, so you know what goes out and when."
+          "icon": "handshake",
+          "title": "Welcomes new leads",
+          "text": "Three friendly emails for someone who has just got in touch."
         },
         {
-          "icon": "mail",
-          "title": "Keeps you top of mind",
-          "text": "Will write newsletters and sequences that keep you in touch with your subscribers."
+          "icon": "doc",
+          "title": "Follows up a quiet quote",
+          "text": "A gentle nudge when you have not heard back, with no pressure."
+        },
+        {
+          "icon": "spark",
+          "title": "Asks for a review",
+          "text": "A thank you after a job, then a short request for a review."
+        },
+        {
+          "icon": "people",
+          "title": "Brings past customers back",
+          "text": "Your news, an offer or an event, for people who have used you before."
+        },
+        {
+          "icon": "target",
+          "title": "Finds ideas for your business",
+          "text": "Suggests sets of emails from what Flo knows about you and what your callers ask."
         },
         {
           "icon": "chat",
           "title": "Sounds like you",
-          "text": "Will turn your ideas into emails that sound like you and that your subscribers enjoy reading."
-        },
-        {
-          "icon": "globe",
-          "title": "Works with your tools",
-          "text": "Will send from your own inbox, or connect to your email platform."
-        },
-        {
-          "icon": "shield",
-          "title": "Respects opt-outs",
-          "text": "Every email will carry an opt-out link. People who opt out will never be emailed again."
-        },
-        {
-          "icon": "chart",
-          "title": "Shows simple results",
-          "text": "Will show who opened and who clicked."
+          "text": "Uses your own words and way of speaking, and never makes up a price or an offer."
         }
       ]
     },
@@ -88,23 +88,23 @@ module.exports = {
       "type": "steps",
       "tone": "wash",
       "kicker": "How it works",
-      "h2": "How it will work.",
+      "h2": "How it works.",
       "items": [
         {
           "title": "Sign up and tell Flo about you",
           "text": "You set it up yourself. Flo can read your website."
         },
         {
-          "title": "Share your ideas",
-          "text": "Your news, offers and tips, and who has signed up to hear from you."
+          "title": "Choose a set of emails",
+          "text": "Pick a ready-made set, take one of Ellie&rsquo;s ideas, or say what you want in your own words."
         },
         {
-          "title": "Ellie plans and writes",
-          "text": "A plan, with each email ready for your approval."
+          "title": "Read it and say yes",
+          "text": "See every email and the days between them. Change anything you like."
         },
         {
-          "title": "See how it went",
-          "text": "Simple results show who opened and who clicked."
+          "title": "Ellie sends each one on its day",
+          "text": "You can pause a set, or stop it for one person, whenever you like."
         }
       ]
     },
@@ -118,17 +118,17 @@ module.exports = {
         {
           "icon": "tick",
           "title": "See it first",
-          "text": "Each email will wait for you in Approvals, just as your customers will see it."
+          "text": "Each set waits for you in Approvals, with every email shown."
         },
         {
           "icon": "chat",
           "title": "Change it or say no",
-          "text": "Edit the words yourself, or turn the emails down."
+          "text": "Edit the words and the days yourself, or turn the set down."
         },
         {
-          "icon": "rocket",
-          "title": "Then Ellie sends it",
-          "text": "Say yes to a set of emails and each one will go out on its day."
+          "icon": "shield",
+          "title": "The right people",
+          "text": "You choose who can be emailed. Anyone who opts out is never emailed again."
         }
       ]
     },
@@ -137,14 +137,14 @@ module.exports = {
       "tone": "wash",
       "kicker": "Who it is for",
       "h2": "Who Ellie is for.",
-      "lede": "Ellie suits a business or a job with people who have signed up to hear from you.",
+      "lede": "Ellie suits a business or a job with people who are happy to hear from it.",
       "groups": [
         {
           "title": "A good fit",
           "items": [
             "A business that wants customers to come back",
-            "A job, such as a launch or an event, that needs a run of emails",
-            "Anyone with ideas to share and little time to write them up"
+            "A business that sends quotes and is too busy to follow them up",
+            "A job, such as a launch or an event, that needs a run of emails"
           ]
         }
       ]
@@ -162,10 +162,10 @@ module.exports = {
           "meta": "See the employee"
         },
         {
-          "href": "/agents/sales/",
-          "icon": "handshake",
-          "title": "Skye (Sales rep)",
-          "text": "Will find new customers and follow up. Coming soon.",
+          "href": "/agents/search/",
+          "icon": "search",
+          "title": "Finn (SEO specialist)",
+          "text": "Plans how you get found in search and writes the articles.",
           "meta": "See the employee"
         },
         {
@@ -184,45 +184,52 @@ module.exports = {
       "h2": "Questions about Ellie.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "Do I need to set anything up?",
+          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business, and add your contacts one by one or from a file."
         },
         {
           "q": "Does it send emails without asking?",
-          "a": "No. Each email will wait for your approval."
+          "a": "No. Each set waits for your approval. If you change the words, it asks you again."
         },
         {
-          "q": "Whose address does it send from?",
-          "a": "Yours. Ellie will send from your own inbox, or through your email platform if you connect it."
+          "q": "Who are the emails from?",
+          "a": "They carry your business name, and replies come to your own inbox."
+        },
+        {
+          "q": "Who gets them?",
+          "a": "Only contacts you have marked as happy to hear from you. Every email has an opt-out link."
+        },
+        {
+          "q": "Can I send different emails to different customers?",
+          "a": "Yes. A set can be for everyone, for one type of customer, or for people interested in one service."
         },
         {
           "q": "How is it different from Poppy?",
-          "a": "Poppy writes social media posts. Ellie will look after email."
+          "a": "Poppy writes social media posts. Ellie looks after email."
         },
         {
-          "q": "How is it different from Skye?",
-          "a": "Skye will write to new prospects to win customers. Ellie will write to people who have already signed up to hear from you."
+          "q": "Can I stop it?",
+          "a": "Yes. Pause a set, pause Ellie, or cancel any time."
         }
       ]
     },
     {
       "type": "cta",
-      "id": "notify",
-      "h2": "Want to stay in touch with less effort? Ask to be told.",
-      "text": "Leave your details and we will let you know when Ellie is ready. Bella and Poppy are ready to start now.",
+      "h2": "Stay in touch, without the writing.",
+      "text": "Sign up, tell Flo about your business and choose your first set of emails.",
       "ctas": [
         {
-          "label": "Book a demo",
+          "label": "Get started",
           "href": "/book/",
           "style": "mint"
         },
         {
-          "label": "Meet the employees working now",
-          "href": "/#agents",
+          "label": "See pricing",
+          "href": "/pricing/",
           "style": "ghost"
         }
       ],
-      "note": "Mention Ellie when you book and we will tell you when it is ready."
+      "note": "Cancel any time."
     }
   ]
 };
