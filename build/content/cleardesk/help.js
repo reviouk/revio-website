@@ -29,7 +29,7 @@ const html = `
 </ul>
 
 <h2 id="email">Email and diary: Google and Microsoft</h2>
-<p><strong>Where to press.</strong> Open Team, then Iris (Personal assistant), and choose Google or Microsoft under "Connect your inbox and diary". For sales emails, open Skye (Sales rep) and connect the inbox they should come from.</p>
+<p><strong>Where to press.</strong> Open My team, then Iris (Personal assistant), and choose Google or Microsoft under "Connect your inbox and diary". For sales emails, open Skye (Sales rep) and connect the inbox they should come from.</p>
 <p><strong>What it lets them do.</strong> Iris sorts your inbox, drafts replies, follows up and looks after your diary. Skye sends the emails you approve from your own address and reads the replies. Nothing is sent without your yes.</p>
 <p><strong>What permission is asked, and why.</strong></p>
 <ul>
@@ -113,7 +113,7 @@ const html = `
 <p><strong>Afterwards.</strong> We delete the saved keys and passwords. Articles already published stay on your website.</p>
 
 <h2 id="visitors">Visitor figures: Google Analytics</h2>
-<p><strong>Where to press.</strong> Open Team, then Tally (Data analyst).</p>
+<p><strong>Where to press.</strong> Open My team, then Tally (Data analyst).</p>
 <p><strong>What it lets Tally do.</strong> Send you a weekly report on your visitors and answer questions about them.</p>
 <p><strong>What permission is asked, and why.</strong> Read your Analytics figures. Only if you choose "Set it up for me", permission to create the Analytics property for your website too.</p>
 <p><strong>Disconnect in My Flo.</strong> Press Disconnect in Tally's chat, and press again to confirm.</p>
