@@ -516,6 +516,8 @@ function render(p) {
   SITE = p.site === 'cleardesk' ? Object.assign({}, BASE_SITE, BASE_SITE.CLEARDESK) : BASE_SITE;
   const cd = p.site === 'cleardesk';
   PLAIN_ART = cd;
+  const ga = (cd && SITE.GA_ID) || '';
+  if (ga && !/^G-[A-Z0-9]{6,12}$/.test(ga)) throw new Error(`build/site.js: CLEARDESK.GA_ID "${ga}" is not a measurement ID (G- then 6 to 12 capitals or digits)`);
   if (!p.path) p.path = '/' + p.slug.replace(/^\/|\/$/g, '') + '/';
   const url = SITE.ORIGIN + (p.canonical || p.path);
   const title = plain(p.title);
@@ -579,7 +581,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261230d" defer></script>
+<script src="/partials.js?v=20261230d" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
 <script src="/ai.js?v=20261230a" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

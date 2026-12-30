@@ -29,6 +29,12 @@ module.exports = {
     /* The website chat, served by the app. It draws nothing until chat is
        switched on in the staff console (Website chat). */
     CHAT_EMBED: 'https://app.overtoflo.ai/chat/embed.js',
+    /* Google Analytics measurement ID (G-XXXXXXXXXX) for overtoflo.ai. While
+       empty, no page has a cookie card, a Google script or any word about it.
+       Once set, nothing goes to Google until the visitor chooses Accept
+       (public-cleardesk/consent.js). Set the GA4 data retention to 2 months,
+       which is what the privacy page says. */
+    GA_ID: '',
     SITE_NAME: 'Over to Flo by LeadSignal',
     BOOK_URL: '/book/',
     CONTACT_URL: '/book/',
