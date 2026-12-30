@@ -45,16 +45,16 @@ const html = `
 <p><strong>Afterwards.</strong> We delete our sign-in key. Drafts waiting for that mailbox are cancelled. Disconnecting a mailbox with Iris also removes what Iris learned from it and its meeting notes, so copy any notes you want first. Nothing is deleted from your email or diary.</p>
 
 <h2 id="files">Files: Google Drive, OneDrive and Dropbox</h2>
-<p><strong>Where to press.</strong> Open Vault and press Connect beside the service.</p>
+<p><strong>Where to press.</strong> Open Flo&rsquo;s brain and press Connect beside the service.</p>
 <p><strong>What it lets your employees do.</strong> Use the files you bring in when they write and answer. There is no full copy of your drive.</p>
 <ul>
 <li><strong>Google Drive:</strong> we can open only the files you pick in Google's own window.</li>
 <li><strong>OneDrive:</strong> Microsoft's permission lets us read files. We show your folders so you can choose, and copy only what you pick.</li>
 <li><strong>Dropbox:</strong> you pick files in Dropbox's own window. We keep no Dropbox sign-in.</li>
 </ul>
-<p><strong>Disconnect in My Flo.</strong> In Vault, press Disconnect.</p>
+<p><strong>Disconnect in My Flo.</strong> In Flo&rsquo;s brain, press Disconnect.</p>
 <p><strong>Remove our access.</strong> Google and Microsoft: as above. Dropbox: if Over to Flo is listed, open your profile picture, then Settings, then Apps, and choose Disconnect. ${out('https://help.dropbox.com/integrations/third-party-apps', "Dropbox's help page")}.</p>
-<p><strong>Afterwards.</strong> We delete our sign-in key. Files already brought in stay in your Vault until you delete them.</p>
+<p><strong>Afterwards.</strong> We delete our sign-in key. Files already brought in stay in Flo&rsquo;s brain until you delete them.</p>
 
 <h2 id="social">Social media: Facebook, Instagram and LinkedIn</h2>
 <p><strong>Where to press.</strong> Open Tools and find "Connect your accounts".</p>
