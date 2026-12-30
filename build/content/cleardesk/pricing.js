@@ -18,7 +18,7 @@ module.exports = {
   heroCompact: true,
   crumbLabel: 'Pricing',
   badge: 'Over to Flo pricing',
-  h1: 'The whole team. <em class="mint">Pick your hours.</em>',
+  h1: 'The whole team. <em class="mint nl">Pick your hours.</em>',
   sub: 'Every plan has every employee. The only choice is how many hours of work you want them to do each month.',
   ctas: [
     { label: 'Get started', href: START, style: 'mint' },
