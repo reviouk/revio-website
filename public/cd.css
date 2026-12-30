@@ -844,3 +844,23 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 .cd-page .card-pic h3 { margin-top: 0; }
 .cd-page .card-pic .svc-more { align-self: end; }
 @media (max-width: 1080px) { .cd-page .card-pic { grid-template-columns: minmax(0, 1fr) 108px; column-gap: 16px; } .cd-page .card-pic .card-thumb { border-radius: 10px; } .cd-page .ai-hero-pic img { max-width: 560px; } }
+
+/* The "Other apps you can connect" table (privacy page): wider than the text on a
+   computer, one block for each app on a smaller screen. */
+.app-table { border-collapse: collapse; width: min(1080px, 100vw - 48px); margin: 8px 0 18px 50%; transform: translateX(-50%); table-layout: fixed; }
+.app-table th, .app-table td { border: 1px solid var(--line); padding: 12px 14px; text-align: left; vertical-align: top; font-size: 14px; line-height: 1.55; color: var(--prose-ink); overflow-wrap: break-word; }
+.app-table thead th { font-family: var(--font-head); font-size: 13px; color: var(--muted); }
+.app-table thead th:first-child { width: 13%; }
+.app-table tbody th { font-family: var(--font-head); font-size: 14.5px; }
+@media (max-width: 860px) {
+  .app-table, .app-table tbody, .app-table tr, .app-table th, .app-table td { display: block; }
+  .app-table { width: 100%; margin-left: 0; transform: none; }
+  .app-table thead { display: none; }
+  .app-table tr { border: 1px solid var(--line); border-radius: 14px; padding: 4px 14px 10px; margin-bottom: 14px; }
+  .app-table th, .app-table td { border: 0; padding: 8px 0; }
+  .app-table td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; color: var(--muted); }
+}
+/* Jump links at the top of the help page. */
+.prose ul.jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+.prose ul.jump a { display: inline-block; padding: 8px 0; }
+.prose h2[id] { scroll-margin-top: 96px; }

@@ -583,6 +583,14 @@ Quick answers.
 Q: Is the help chat a person? A: No. It is an automated guide. When you want a person, choose Ask a person.
 Q: Can I ask it to change my settings? A: It explains where to find things and what to press. You make the changes yourself in My Flo.
 
+## How to connect and disconnect your apps. (https://overtoflo.ai/help/)
+Where to press in My Flo, what each app lets your employees do, and how to take the access away again.
+Common questions.
+Q: Do you see my password? A: Not when the app opens its own sign-in page. For WordPress you give us an application password made for us, and for Stripe and HubSpot a key that you make. We encrypt what we save.
+Q: Who can connect an app? A: The account owner connects most apps. Each person connects their own email and diary, and anyone on the account can bring in a file from their own Dropbox.
+Q: Does disconnecting delete what has already been sent? A: No. Posts, articles, emails and invoices stay where they were sent. We delete the keys we saved.
+Q: What if I cannot find the app in the other service? A: Email hello@overtoflo.ai and we will help.
+
 ## Privacy policy. (https://overtoflo.ai/privacy/)
 What we do with calls, email, calendars, contacts and invoices, who sees them, how long we keep them and how to use your rights. Plain English, no small print.
 The short answers.
@@ -656,6 +664,15 @@ A simple weekly pattern, so Monday morning does not start with a blank box.
 Quick answers.
 Q: How often should I post? A: Pick a number you can keep up. Three a week is a good place to start. You can add more later, or drop to two in a busy month.
 Q: Do I need a photo every time? A: Not always, but a real photo from your own work feels personal. Even a quick phone photo will do.
+
+## Security. (https://overtoflo.ai/security/)
+How we look after the accounts you connect and the data in them. Plain English.
+Last updated: 30 December 2026 Saved keys and passwords Sign-in keys, API keys and application passwords for the apps you connect are encrypted with AES-256-GCM before they are stored. In transit and where it is held The website and the app use HTTPS. The Over to Flo app and its database are hosted in Frankfurt, Germany. Some of the providers that help us run the service process data elsewhere. The privacy policy explains this. Who can connect an app Only the account owner can connect or disconnect business tools, social accounts, the website, Google Drive and OneDrive. Each person connects their own email and diary. Their email tasks are theirs: other people on the account do not see or decide them. Anyone on the account can bring in files from their own Dropbox. Signing in There is no password to steal. We send a six-digit code by text or email. A code lasts 10 minutes and stops working after five wrong tries. You can add two-step sign-in with an authenticator app, under My account. A sign-in lasts up to 30 days. Your approval Emails, posts, articles and reminders that go out in your name wait for your yes, unless you turn on a setting that lets that kind of work go without asking. Our staff Access to customer data is limited to named members of staff who need it. Staff have their own sign-in, and can add two-step sign-in to it. Sign-ins and important changes are recorded. Your copy of your data The account owner can download it from My account, under "Your data". Report a security problem Email hello@overtoflo.ai and put "Security" in the subject. Say what you found, where and how to see it again. Please do not send passwords, keys or other people's personal data, do not open data that is not yours, and give us the chance to fix it before you tell others. If something goes wrong We act first to stop it, for example by cancelling keys or switching a feature off. We tell affected customers without undue delay: what happened, what data was involved and what they should do. Where the law asks for it, we tell the Information Commissioner's Office within 72 hours. We write down what happened and what we changed.
+The short answers.
+Q: Are my saved keys encrypted? A: Yes, with AES-256-GCM.
+Q: Where is my data hosted? A: The app and its database are hosted in Frankfurt, Germany.
+Q: Can I stop an app having access? A: Yes, at any time. The help page has the steps for each app.
+Q: Will you tell me about a breach? A: Yes. If it affects your data, we tell you without undue delay.
 
 ## Terms of service. (https://overtoflo.ai/terms/)
 What you get, what it costs, what waits for your approval and how to leave. No minimum term, and your accounts and data stay yours.

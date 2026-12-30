@@ -6,7 +6,7 @@
 const HEAD = 'Over to Flo website facts v1';
 const MAX = 80000;
 const SKIP = new Set(['related', 'cta', 'showcase', 'reviews', 'booking', 'flow']);
-const LEGAL = /^\/(privacy|terms)\/$/;
+const LEGAL = /^\/(privacy|terms|help)\/$/; /* help is long: the chat gets its questions only */
 const ENT = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&rsquo;': "'", '&lsquo;': "'", '&ldquo;': '"', '&rdquo;': '"', '&nbsp;': ' ', '&pound;': '£', '&euro;': '€' };
 const plain = (s) => String(s == null ? '' : s).replace(/<\/(li|p|h\d)>/g, ' ').replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&\w+;/g, (e) => ENT[e] || ' ').replace(/\s+/g, ' ').trim();
 
