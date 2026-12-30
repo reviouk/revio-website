@@ -3,7 +3,7 @@
 module.exports = {
   "slug": "cleardesk/agents/personal-assistant",
   "meetingRows": false,
-  "title": "Iris: AI Personal Assistant for Inbox and Diary | Over to Flo",
+  "title": "Iris: AI Personal Assistant, Inbox and Diary | Over to Flo",
   "description": "Coming soon: Iris will sort your inbox, draft replies for you to check and send, and keep your diary. For your business, your job or personal use.",
   "keywords": [
     "ai personal assistant uk",

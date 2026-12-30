@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/legal",
   "meetingRows": false,
-  "title": "Lex: AI Contract Review and Simple Legal Drafting | Over to Flo",
+  "title": "Lex: AI Contract Review and Legal Drafting | Over to Flo",
   "description": "Coming soon: Lex drafts simple agreements and letters, and reads a contract and explains the risky parts in plain English. It is not a solicitor.",
   "keywords": [
     "ai contract review",

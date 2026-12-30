@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/email",
   "meetingRows": false,
-  "title": "Ellie: AI Email Marketing Manager for Small Business | Over to Flo",
+  "title": "Ellie: AI Email Marketing Manager | Over to Flo",
   "description": "Ellie writes short sets of emails in your voice, for new leads, quiet quotes and past customers. You approve them, and each one goes out on its day.",
   "keywords": [
     "ai email marketing",

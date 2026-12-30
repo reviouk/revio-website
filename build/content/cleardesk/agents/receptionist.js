@@ -5,7 +5,7 @@
 module.exports = {
   "slug": "cleardesk/agents/receptionist",
   "meetingRows": false,
-  "title": "Bella: AI Receptionist for Calls and Website Chat | Over to Flo",
+  "title": "Bella: AI Receptionist for Calls and Chat | Over to Flo",
   "description": "Bella answers your missed business calls and the chat on your website, takes the details and passes them to you. You set it up yourself.",
   "keywords": [
     "ai phone answering small business",

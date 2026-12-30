@@ -3,7 +3,7 @@
 module.exports = {
   "slug": "cleardesk/resources/blog/how-much-does-an-ai-receptionist-cost-uk",
   "meetingRows": false,
-  "title": "How Much Does an AI Receptionist Cost in the UK? | Over to Flo",
+  "title": "AI Receptionist Cost in the UK: Public Prices | Over to Flo",
   "description": "UK AI receptionist public prices checked on 29 December 2026, what each includes, how extra charges change the bill, and a worked monthly example.",
   "keywords": [
     "how much does an ai receptionist cost uk",

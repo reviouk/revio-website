@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/sales",
   "meetingRows": false,
-  "title": "Skye: AI Sales Rep That Finds and Follows Up Leads | Over to Flo",
+  "title": "Skye: AI Sales Rep That Finds New Leads | Over to Flo",
   "description": "Coming soon: Skye finds the customers you want, writes the first email and the follow-ups from your own inbox, reads the replies and books calls in your diary.",
   "keywords": [
     "ai sales agent",

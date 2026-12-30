@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/agents/marketing",
   "meetingRows": false,
-  "title": "Poppy: AI Social Media Manager for Small Business | Over to Flo",
+  "title": "Poppy: AI Social Media Manager | Over to Flo",
   "description": "Every Monday Poppy plans a week of social posts and writes them in your own voice, each with a photo idea. You say yes, change the words, or say no.",
   "keywords": [
     "ai social media manager",

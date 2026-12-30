@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/resources/blog/what-to-post-on-social-media-small-business",
   "meetingRows": false,
-  "title": "What to Post on Social Media for a Small Business | Over to Flo",
+  "title": "What to Post on Social Media: Small Business | Over to Flo",
   "description": "A simple weekly pattern for a small business: show the work, be useful, invite people in. Includes example posts and a few things to check before you post.",
   "keywords": [
     "what to post on social media small business",

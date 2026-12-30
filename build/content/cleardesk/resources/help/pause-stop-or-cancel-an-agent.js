@@ -2,7 +2,7 @@
 module.exports = {
   "slug": "cleardesk/resources/help/pause-stop-or-cancel-an-agent",
   "meetingRows": false,
-  "title": "Pause, Stop or Cancel an Employee in My Flo | Over to Flo Help",
+  "title": "Pause, Stop or Cancel an Employee | Over to Flo Help",
   "description": "How to pause an employee, switch it off, and change your mind before it ends. Includes what you pay while an employee is paused. Step by step in My Flo.",
   "keywords": [
     "pause ai agent",
