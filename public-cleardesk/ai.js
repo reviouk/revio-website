@@ -301,7 +301,8 @@
      -m copy, and /img/flo/flo.webp) has a short move, /img/moves/<name>.avif:
      Flo presses the watch, Bella takes a call and so on. It plays once, the
      first time the face is properly in view, and stops on the still picture. A
-     mouse over the face plays it again. The small round -s faces stay still, as
+     mouse over the face plays it again. In a slider (.hs) it starts again each
+     time the face comes back (Rob, 30 Dec). The small round -s faces stay still, as
      does everything for people who ask for less motion or save data. A move that
      is missing or fails to load changes nothing. */
   var stillPlease = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -319,28 +320,44 @@
       var f = img.__flo;
       if (!f || f.busy || !img.isConnected || document.hidden) return;
       f.busy = true;
+      var turn = f.turn; // a later turn means it slid away meanwhile
       // Several in view at once start one after another, not all together.
       var now = Date.now(), at = Math.max(now, nextStart); nextStart = at + 450;
       move(f.name, f.base).then(function (blob) {
         setTimeout(function () {
+          if (turn !== f.turn) return;
           if (!img.isConnected || img.getAttribute('src') !== f.still) { f.busy = false; return; }
           var url = URL.createObjectURL(blob), pre = new Image(); // a fresh address plays from the start
-          var end = function () { if (img.getAttribute('src') === url) img.setAttribute('src', f.still); URL.revokeObjectURL(url); f.busy = false; };
-          pre.onload = function () { if (img.getAttribute('src') !== f.still) { end(); return; } img.setAttribute('src', url); setTimeout(end, MOVES[f.name] + 250); };
+          var over = false;
+          var end = function () {
+            if (over) return;
+            over = true;
+            if (img.getAttribute('src') === url) img.setAttribute('src', f.still);
+            URL.revokeObjectURL(url);
+            if (turn === f.turn) { f.busy = false; f.end = null; }
+          };
+          f.end = end;
+          pre.onload = function () { if (over) return; if (img.getAttribute('src') !== f.still) { end(); return; } img.setAttribute('src', url); setTimeout(end, MOVES[f.name] + 250); };
           pre.onerror = end;
           pre.src = url;
         }, Math.max(0, at - Date.now()));
-      }, function () { f.busy = false; });
+      }, function () { if (turn === f.turn) f.busy = false; });
+    };
+    var rest = function (f) { // slid away: back to the still picture, ready to start again
+      var end = f.end;
+      f.turn++; f.busy = false; f.end = null;
+      if (end) end();
     };
     var inView = new IntersectionObserver(function (list) {
       list.forEach(function (e) {
         var img = e.target, f = img.__flo;
         clearTimeout(f.wait);
-        if (!e.isIntersecting) return;
+        if (!e.isIntersecting) { if (f.slider) rest(f); return; }
         // In view for a moment, not just scrolled past.
         f.wait = setTimeout(function () {
           if (document.hidden || getComputedStyle(img).visibility === 'hidden') { f.wait = setTimeout(function () { inView.unobserve(img); inView.observe(img); }, 1500); return; }
-          inView.unobserve(img); play(img);
+          if (!f.slider) inView.unobserve(img);
+          play(img);
         }, 350);
       });
     }, { threshold: 0.6 });
@@ -348,7 +365,7 @@
       if (img.__flo) return;
       var m = FACE.exec(img.getAttribute('src') || '');
       if (!m || !MOVES[m[2]]) return;
-      img.__flo = { name: m[2], base: m[1], still: img.getAttribute('src'), busy: false };
+      img.__flo = { name: m[2], base: m[1], still: img.getAttribute('src'), busy: false, turn: 0, end: null, slider: Boolean(img.closest('.hs')) };
       inView.observe(img);
       (img.closest('a, li, figure') || img).addEventListener('mouseenter', function () { play(img); });
     };
