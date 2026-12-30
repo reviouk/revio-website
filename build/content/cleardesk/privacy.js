@@ -140,12 +140,6 @@ const html = `
 <p>Some providers process data outside the UK. Where they do, we make sure it is protected by an adequacy decision, the UK International Data Transfer Agreement or the UK Addendum to the EU standard contractual clauses, or another safeguard that UK law allows. Ask us if you would like details.</p>
 
 <h2 id="retention">12. How long we keep data</h2>
-<!-- PROPOSED retention periods (owner to confirm each before publishing):
-     PROPOSED call recordings 90 days;
-     PROPOSED transcripts and summaries 12 months;
-     PROPOSED email content only as long as needed to process, plus drafts until sent or discarded;
-     PROPOSED account data for the life of the contract;
-     PROPOSED billing records 6 years after the contract ends. -->
 <ul>
 <li><strong>Call recordings:</strong> 90 days, then deleted.</li>
 <li><strong>Call transcripts and summaries:</strong> 12 months, then deleted.</li>
