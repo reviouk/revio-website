@@ -33,7 +33,7 @@ module.exports = function prices(s, SITE, u) {
     return `<li class="pr-row reveal" style="--d:${i}"><div class="pr-main">${face(a.key, 48)}<div>` +
       `<div class="pr-title"><a href="${esc(a.href)}">${rich(a.name)}</a>${live ? '' : '<span class="pr-badge soon">Coming soon</span>'}</div>` +
       `<p>${rich(a.text)}</p></div></div>` +
-      `<div class="pr-act"><a class="pr-more" href="${esc(a.href)}">See what it does</a></div></li>`;
+      `<div class="pr-act"><a class="pr-more" href="${esc(a.href)}">See what ${esc(String(a.name).split(' ')[0])} can do</a></div></li>`;
   }).join('');
 
   /* The packages come first on the page. Each shows the faces of the agents in it. */

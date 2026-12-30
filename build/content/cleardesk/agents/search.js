@@ -48,7 +48,7 @@ module.exports = {
   "sections": [
     {
       "type": "cards",
-      "kicker": "What it does for you",
+      "kicker": "What Finn does for you",
       "h2": "What Finn does for you.",
       "cols": 3,
       "items": [
