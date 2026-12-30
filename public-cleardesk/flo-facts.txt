@@ -547,7 +547,7 @@ There is nothing extra to pay when you switch an employee on. It shares the hour
 Switch on in three steps.
 - Open More employees: On My Flo, open Billing and scroll to More employees. Each one has a short note about what it does. An employee you cannot switch on yet says Coming soon.
 - Choose Switch on: The employee moves up to Your employees.
-- Say hello: Open Team and choose the employee. It asks a few short questions, then gets to work.
+- Say hello: Open My team and choose the employee. It asks a few short questions, then gets to work.
 Good to know.
 Under Hours this month on Billing you can see the hours each employee has worked, and the hours of phone calls. Choose What each job counts as to see the set time for every job. Flo is free, and so are its ideas and daily summary.
 Quick answers.

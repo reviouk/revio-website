@@ -52,7 +52,7 @@ module.exports = {
         },
         {
           "title": "Say hello",
-          "text": "Open <strong>Team</strong> and choose the employee. It asks a few short questions, then gets to work."
+          "text": "Open <strong>My team</strong> and choose the employee. It asks a few short questions, then gets to work."
         }
       ]
     },
