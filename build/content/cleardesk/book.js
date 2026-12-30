@@ -1,6 +1,6 @@
 
 /* The Over to Flo booking page: a short, friendly demo with a person. Same
-   people as the main site, our own calendar (public/book.js), no links back to it. */
+   people as the main site, our own calendar (public-cleardesk/book.js), no links back to it. */
 module.exports = {
   slug: 'cleardesk/book',
   title: 'Book a Demo of Over to Flo | Over to Flo by LeadSignal',

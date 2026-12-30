@@ -1,7 +1,7 @@
 /* Microsoft Bookings embed for rob@revio.agency (Teams meetings). The page
  * URL lives in one place: SITE.BOOKINGS_EMBED. Until it is set the block
  * shows the enquiry form route instead, so the page is never a dead end.
- * own: true is our own calendar (public/book.js), with our own form as the spare. */
+ * own: true is our own calendar (public-cleardesk/book.js), with our own form as the spare. */
 module.exports = function booking(s, SITE, u) {
   const { rich, esc, head2, secCls } = u;
   const src = SITE.BOOKINGS_EMBED || '';
@@ -10,7 +10,7 @@ module.exports = function booking(s, SITE, u) {
     return `<section class="${secCls(s)}" id="diary"><div class="wrap wrap-narrow">${head2(s)}
 <div class="ai-book mt-lg" data-own="https://app.overtoflo.ai/demos"><noscript><div class="ai-book-fallback"><h3>Tell us when suits you.</h3><p>Email <a href="mailto:${SITE.CLEARDESK.EMAIL}">${SITE.CLEARDESK.EMAIL}</a> with two or three times and we will confirm one.</p></div></noscript></div>
 <p class="micro" style="text-align:center">Prefer to write? <a href="mailto:${SITE.CLEARDESK.EMAIL}" style="color:var(--purple);font-weight:600">${SITE.CLEARDESK.EMAIL}</a></p>
-</div></section><script src="/book.js?v=20261229b" defer></script>`;
+</div></section><script src="/book.js?v=20261230a" defer></script>`;
   }
   return `<section class="${secCls(s)}" id="diary"><div class="wrap wrap-narrow">${head2(s)}
 <div class="ai-book mt-lg reveal" data-src="${esc(src)}">${src ? '<noscript>' + fallback + '</noscript>' : fallback}</div>

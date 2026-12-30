@@ -6,11 +6,12 @@ const S = require('../../site');
    published privacy page. No ICO registration number is published, so none is given. */
 /* Said only while Google Analytics is switched on (build/site.js), so it stays true. */
 const ga = S.CLEARDESK.GA_ID;
+const updated = (ga && S.CLEARDESK.GA_PRIVACY_DATE) || '30 December 2026';
 const analytics = !ga ? '' : `<h2 id="website-analytics">17. Google Analytics on our website</h2>
 <p>This section is about visitors to our own website, overtoflo.ai. We use Google Analytics to see which pages help. Google is our supplier for this.</p>
 <ul>
 <li><strong>Only if you choose Accept.</strong> Until you do, we ask nothing of Google Analytics and it sets no cookies. We rely on your consent.</li>
-<li><strong>What is measured:</strong> the pages you view, the website or campaign you came from, how far you scroll, the links you follow, your kind of device and browser, and roughly where you are, such as your country or town. We do not send Google what you type into a form, your name, your email address or your phone number.</li>
+<li><strong>What is measured:</strong> the pages you view, the website or campaign you came from, how far you scroll, the links you follow, whether a demo was booked or sign-up pressed, your kind of device and browser, and roughly where you are, such as your country or town. We do not send Google what you type into a form, your name, your email address or your phone number.</li>
 <li><strong>No adverts.</strong> We have switched the advertising features off.</li>
 <li><strong>Cookies:</strong> Google Analytics sets cookies whose names start with _ga. They last up to 6 months. We also keep a note of your choice in your browser, and ask again after 6 months.</li>
 <li><strong>How long it is kept:</strong> we set Google Analytics to keep user data and event data for 2 months. Totals that do not identify anyone, such as visits to a page, stay in our reports for longer.</li>
@@ -20,7 +21,7 @@ const analytics = !ga ? '' : `<h2 id="website-analytics">17. Google Analytics on
 `;
 
 const html = `
-<p class="updated">Last updated: 30 December 2026</p>
+<p class="updated">Last updated: ${updated}</p>
 
 <h2 id="who">1. Who we are</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>

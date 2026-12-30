@@ -13,6 +13,8 @@
   var zoneName = zone === 'Europe/London' ? 'UK time' : zone.replace(/_/g, ' ').replace(/.*\//, '') + ' time';
   var state = { days: {}, order: [], day: null, month: null, start: null, booking: null, moving: false };
   var typed = { how: 'teams' };
+  /* Counted in Google Analytics when the visitor has accepted (consent.js). Only the form's name. */
+  function counted(form) { if (window.floEvent) window.floEvent('generate_lead', { form: form }); }
 
   function h(tag, attrs) {
     var el = document.createElement(tag);
@@ -148,7 +150,7 @@
       if (!form.reportValidity()) return;
       go.disabled = true; go.textContent = 'Booking...'; note.hidden = true;
       call('book', { start: new Date(state.start).toISOString(), name: typed.name, email: typed.email, company: typed.company, phone: typed.phone, about: typed.about, how: typed.how, tz: zone, website_url: trap.value })
-        .then(function (b) { state.booking = b; drawBooking('booked'); })
+        .then(function (b) { state.booking = b; counted('demo_booking'); drawBooking('booked'); })
         .catch(function (err) {
           if (err.code === 'gone') return again(err.message).catch(function () { drawForm(err.message); });
           go.disabled = false; go.textContent = 'Book the demo'; note.textContent = err.message; note.hidden = false; note.scrollIntoView({ block: 'nearest' });
@@ -217,6 +219,7 @@
         main_problem: 'Times that suit: ' + typed.when + (typed.about ? '\n\nWhat they would like to see: ' + typed.about : ''),
         page: location.origin + location.pathname, website_url: trap.value })
         .then(function () {
+          counted('demo_times');
           var thanks = h('h3', null, 'Thank you. We have your times.');
           show('done', thanks, h('p', null, 'We will reply by email to agree one.'));
           focusOn(thanks);

@@ -18,6 +18,24 @@ FONTS = ('fonts.googleapis.com', 'fonts.gstatic.com')   # the site's typefaces, 
 # The chat button and its greeting, placed as the app's chat/widget.js places them.
 CHAT = """var s=document.createElement('style');s.textContent='.otf-root{position:fixed;left:0;top:0;width:100%;height:100%;height:100dvh;pointer-events:none;z-index:2147483000}.otf-root>*{pointer-events:auto}.otf-btn{position:absolute;right:20px;bottom:20px;width:60px;height:60px;padding:0;border-radius:50%;background:#5862ff;border:0;color:#fff}';document.head.appendChild(s);var r=document.createElement('div');r.className='otf-root';var b=document.createElement('button');b.className='otf-btn';b.textContent='Chat';r.appendChild(b);document.body.appendChild(r);"""
 
+# Buttons and links on the first screen that the card or bar lies over, and any
+# the chat button lies over.
+COVERED = """() => {
+  const hit = (a, b) => a.left < b.right - 1 && b.left < a.right - 1 && a.top < b.bottom - 1 && b.top < a.bottom - 1;
+  const out = { card: [], chat: [] };
+  const card = document.querySelector('.cc-card'), chat = document.querySelector('.otf-btn');
+  for (const el of document.querySelectorAll('a[href], button, input, select, textarea, summary')) {
+    if (card.contains(el) || el.closest('.otf-root') || el.matches('.hs-slide')) continue;
+    if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true })) continue;
+    const r = el.getBoundingClientRect();
+    if (!r.width || r.bottom <= 0 || r.top >= innerHeight || r.right <= 0 || r.left >= innerWidth) continue;
+    const word = (el.textContent || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 40);
+    if (hit(r, card.getBoundingClientRect())) out.card.push(word + ' [' + el.tagName + '.' + el.className + ' y ' + Math.round(r.top) + '-' + Math.round(r.bottom) + ' x ' + Math.round(r.left) + '-' + Math.round(r.right) + ']');
+    if (chat && hit(r, chat.getBoundingClientRect())) out.chat.push(word);
+  }
+  return out;
+}"""
+
 passed = 0
 
 
@@ -29,8 +47,10 @@ def check(ok, what):
     print('ok  ', what)
 
 
-def build(folder, ga):
+def build(folder, ga, date=None):
     site = folder / 'build' / 'site.js'
+    if date:
+        site.write_bytes(site.read_bytes().replace(b"GA_PRIVACY_DATE: ''", b"GA_PRIVACY_DATE: '%s'" % date.encode()))
     if ga is not None:
         text = site.read_bytes()
         assert b"GA_ID: ''" in text, 'build/site.js should hold an empty GA_ID'
@@ -49,7 +69,7 @@ def files(folder):
     for part in ('public', 'public-cleardesk'):
         for f in (folder / part).rglob('*'):
             if f.is_file() and f.name != 'sitemap.xml':   # its dates are the day of the build
-                out[f.relative_to(folder).as_posix()] = f.read_bytes().replace(b'\r\n', b'\n')
+                out[f.relative_to(folder).as_posix()] = re.sub(rb'\?v=\w+', b'?v=', f.read_bytes().replace(b'\r\n', b'\n'))
     return out
 
 
@@ -85,9 +105,29 @@ class Visit:
                 return route.fulfill(status=404, body='')
             return route.fulfill(path=f, content_type=mimetypes.guess_type(f.name)[0] or 'application/octet-stream')
         self.away.append(url)
+        if parts.hostname == 'app.overtoflo.ai' and parts.path.startswith(('/demos/', '/enquiries')):
+            return self.diary(route, parts.path)
         if urlsplit(url).hostname == 'app.overtoflo.ai' and url.endswith('embed.js'):
             return route.fulfill(content_type='text/javascript', body=CHAT)
         route.abort()
+
+    def diary(self, route, path):
+        start = '2027-01-12T10:00:00.000Z'
+        if path == '/demos/times' and getattr(self, 'no_diary', False):
+            return route.fulfill(status=500, body='', headers={'access-control-allow-origin': '*'})
+        answer = {'length': 30, 'starts': [start]} if path == '/demos/times' else {'status': 'booked', 'start': start, 'how': 'teams', 'token': 'x' * 40}
+        route.fulfill(content_type='application/json', body=json.dumps(answer), headers={'access-control-allow-origin': '*'})
+
+    def events(self):
+        return [x[1:] for x in self.data() if x[0] == 'event']
+
+    def book(self, base):
+        self.go(base + '/book/')
+        self.page.locator('.bk-time').first.click()
+        self.page.fill('#bk-name', 'Pat Example')
+        self.page.fill('#bk-email', 'pat@example.com')
+        self.page.get_by_role('button', name='Book the demo').click()
+        self.page.get_by_text('booked in').wait_for()
 
     def google(self):
         def is_google(u):
@@ -117,6 +157,7 @@ def old_cookies(visit, base):
 
 
 def main():
+    covered = []
     tmp = pathlib.Path(tempfile.mkdtemp(prefix='otf-consent-'))
     on = copy_tree(tmp / 'on')
     off = copy_tree(tmp / 'off')
@@ -126,13 +167,14 @@ def main():
 
     # ---- the setting
     for folder, ga in ((off, None), (master, None), (on, ID)):
-        r = build(folder, ga)
+        r = build(folder, ga, '4 January 2027' if ga else None)
         check(r.returncode == 0 and '74 pages built' in r.stdout, f'{folder.name}: 74 pages built')
     bad = build(copy_tree(tmp / 'bad'), 'UA-12345')
     check(bad.returncode != 0 and 'not a measurement ID' in bad.stderr, 'a wrong ID stops the build')
 
     a, b = files(off), files(master)
     a.pop('public-cleardesk/consent.js')
+    a.pop('public-cleardesk/book.js'), b.pop('public-cleardesk/book.js')   # carries the enquiry event, which does nothing without an ID
     diff = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
     check(not diff, f'ID empty: every page is byte-identical to master {diff[:5]}')
 
@@ -233,6 +275,52 @@ def main():
         v.go(base + '/privacy/#website-analytics')
         check(v.page.locator('#website-analytics').is_visible() and '18. Changes to this policy' in v.page.content(), 'ID set: privacy section shows, numbering follows')
 
+        check('Last updated: 4 January 2027' in v.page.content(), 'ID set: privacy date comes from the setting')
+
+        # ---- events
+        v = Visit(browser)
+        v.book(base)
+        check(v.page.evaluate("() => { window.floEvent('generate_lead', {form: 'x'}); return !window.dataLayer; }") and not v.google(), 'before Accept: booking and floEvent send nothing')
+        v.page.get_by_role('button', name='Accept').click()
+        v.book(base)
+        check(v.events() == [['generate_lead', {'form': 'demo_booking'}]], f'a booking counts once, with the form name only {v.events()}')
+        check('pat@' not in json.dumps(v.data(), default=str) and 'Pat Example' not in json.dumps(v.data(), default=str), 'nothing typed is queued')
+        v.no_diary = True
+        v.go(base + '/book/')
+        v.page.fill('#bk-name', 'Pat Example')
+        v.page.fill('#bk-email', 'pat@example.com')
+        v.page.fill('#bk-when', 'Tuesday')
+        v.page.get_by_role('button', name='Send').click()
+        v.page.get_by_text('We have your times').wait_for()
+        check(v.events() == [['generate_lead', {'form': 'demo_times'}]], 'the spare enquiry form counts too')
+        press = """([text, href]) => { const a = document.createElement('a'); a.href = href; a.textContent = text; a.addEventListener('click', e => e.preventDefault()); document.body.appendChild(a); a.click(); }"""
+        before = len(v.events())
+        v.page.evaluate(press, ['Log in', 'https://app.overtoflo.ai/my/'])
+        check(len(v.events()) == before, 'Log in is not a sign-up')
+        v.page.evaluate(press, ['Get started', 'https://app.overtoflo.ai/my/'])
+        check(v.events()[-1] == ['sign_up_click', {}], 'a sign-up link counts as sign_up_click')
+        v = Visit(browser)
+        v.book(base_off)
+        check(not v.errors and v.page.evaluate('() => !window.floEvent'), 'no ID: booking works, nothing to count with')
+
+        # ---- nothing on the first screen is covered
+        for width, height in ((1280, 720), (1440, 900), (1920, 1080), (901, 700), (390, 844)):
+            v = Visit(browser, width=width, height=height)
+            for name, path in (('home', '/'), ('pricing', '/pricing/'), ('employee', '/agents/receptionist/')):
+                v.go(base + path)
+                v.page.wait_for_timeout(1200)
+                under = v.page.evaluate(COVERED)
+                card = v.page.locator('.cc-card').bounding_box()
+                if SHOTS:
+                    SHOTS.mkdir(parents=True, exist_ok=True)
+                    v.page.screenshot(path=str(SHOTS / f'first-{name}-{width}x{height}.png'))
+                print(f'     {width}x{height} {name}: card {card["height"]:.0f}px, covered {under}')
+                if under['card']:
+                    covered.append((width, height, name, under['card']))
+                if width > 900:
+                    check(card['height'] <= 64, f'{width}x{height} {name}: bar is {card["height"]:.0f}px high')
+        check(not covered, f'no button or link on a first screen is under the card {covered}')
+
         # ---- layout and pictures
         for width, height in ((1280, 800), (390, 844)):
             v = Visit(browser, width=width, height=height)
@@ -245,7 +333,10 @@ def main():
                 v.page.wait_for_timeout(400)
                 c, chat = box('.cc-card'), box('.otf-btn')
                 yes, no = box('.cc-btn >> nth=0'), box('.cc-btn >> nth=1')
-                apart = c['x'] + c['width'] <= chat['x'] or chat['y'] + chat['height'] <= c['y']
+                def clear(a):
+                    return a['x'] + a['width'] <= chat['x'] or chat['x'] + chat['width'] <= a['x'] or a['y'] + a['height'] <= chat['y'] or chat['y'] + chat['height'] <= a['y']
+                # A bar runs under the chat button by design, so there it is the bar's contents that must be clear.
+                apart = all(clear(box(x)) for x in ('.cc-words', '.cc-btn >> nth=0', '.cc-btn >> nth=1')) if width > 900 else clear(c)
                 check(apart, f'{width} {name}: card does not cover the chat button')
                 check(yes['width'] == no['width'] and yes['height'] == no['height'] >= 44, f"{width} {name}: Accept and Decline equal, {yes['width']:.0f} x {yes['height']:.0f}")
                 check(c['y'] + c['height'] <= height and c['x'] >= 0 and c['x'] + c['width'] <= width, f'{width} {name}: card on screen')
