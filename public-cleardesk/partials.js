@@ -608,12 +608,15 @@
         !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
+          /* A block much taller than the screen never has 12% of itself in view, so it
+             shows as soon as any of it is. Without this the privacy page was blank on phones. */
+          var tall = entry.boundingClientRect.height * 0.12 > window.innerHeight / 2;
+          if (entry.isIntersecting && (tall || entry.intersectionRatio >= 0.12)) {
             entry.target.classList.add('in');
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      }, { threshold: [0, 0.12], rootMargin: '0px 0px -40px 0px' });
       revealEls.forEach(function (el) { io.observe(el); });
     } else {
       revealEls.forEach(function (el) { el.classList.add('in'); });

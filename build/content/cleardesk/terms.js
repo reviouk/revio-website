@@ -101,7 +101,7 @@ const html = `
 module.exports = {
   slug: 'cleardesk/terms',
   title: 'Terms of Service | Over to Flo by LeadSignal',
-  description: 'The plain-English terms for Over to Flo by LeadSignal: plans and hours, 14 days to change your mind, no minimum term, what waits for your approval, your data and liability.',
+  description: 'The plain-English terms for Over to Flo by LeadSignal: plans and hours, 14 days to change your mind, no minimum term, what waits for your approval and your data.',
   utility: true,
   art: 'doc',
   badge: 'Legal',

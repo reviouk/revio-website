@@ -149,9 +149,11 @@
 .pr-more { font-family: var(--font-head); font-weight: 700; font-size: 14px; color: var(--purple); }
 .pr-more:hover { text-decoration: underline; }
 .pr-h3 { margin-top: 44px; }
+/* A plan is named by its hours, the one thing people choose (Rob, 30 Dec 2026: no more Solo, Team and Business). */
+.cd-page .pr-b-top .tier-name { font-size: 25px; font-weight: 800; line-height: 1.2; letter-spacing: -.4px; text-transform: none; color: var(--ink); }
 .pr-sub { color: var(--muted); font-size: 15px; margin-top: 6px; }
 .pr-bundle .pr-badge { align-self: flex-start; margin: 8px 0 4px; }
-.pr-bundle .pr-price { margin: 6px 0 10px; }
+.pr-bundle .pr-price { margin: 14px 0 10px; }
 .pr-bundle .pr-amt { font-size: 34px; }
 .pr-bundle .checks { margin: 14px 0 16px; }
 .pr-extra { margin-top: 26px; padding: 14px 18px; border-radius: 12px; background: var(--wash); font-size: 15px; }
