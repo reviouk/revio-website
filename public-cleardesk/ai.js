@@ -296,61 +296,61 @@
     }
   }
 
-  /* ---------- faces blink now and then (27 Dec 2026) ----------
-     Over to Flo site: every agent picture (/img/agents/<name>.webp, its small
-     round -s copy, and /img/flo/flo.webp) has an eyes-closed twin named
-     <file>-blink.webp. Each face blinks first within a second of the page opening, then, on its own random clock, swaps to the twin
-     for a moment and back. Only faces on screen blink, nothing runs while the
-     tab is hidden, and nobody who asks for less motion sees it. A twin that
-     fails to load leaves its face still. Pages without these pictures are
-     untouched. */
+  /* ---------- each employee does their job once (Rob, 30 Dec 2026) ----------
+     Over to Flo site: a picture of an employee (/img/agents/<name>.webp or its
+     -m copy, and /img/flo/flo.webp) has a short move, /img/moves/<name>.avif:
+     Flo presses the watch, Bella takes a call and so on. It plays once, the
+     first time the face is properly in view, and stops on the still picture. A
+     mouse over the face plays it again. The small round -s faces stay still, as
+     does everything for people who ask for less motion or save data. A move that
+     is missing or fails to load changes nothing. */
   var stillPlease = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!stillPlease) {
-    var FACE = /^(.*\/img\/(?:agents|flo)\/[a-z]+(?:-[sm])?)\.webp(\?.*)?$/;
-    var seen = typeof WeakSet === 'function' ? new WeakSet() : null;
-    var onScreen = typeof IntersectionObserver === 'function'
-      ? new IntersectionObserver(function (list) {
-          list.forEach(function (e) { e.target.__flOn = e.isIntersecting; });
-        })
-      : null;
-    var later = function (img) {
-      setTimeout(function () { blink(img); }, 2000 + Math.random() * 3500);
+  var saving = navigator.connection && navigator.connection.saveData;
+  if (!stillPlease && !saving && typeof IntersectionObserver === 'function' && window.fetch && window.URL && URL.createObjectURL) {
+    var FACE = /^(.*\/img\/)(?:agents|flo)\/([a-z]+)(?:-m)?\.webp(?:\?.*)?$/;
+    var MOVES = { flo: 2350, bella: 3150, iris: 2700, poppy: 2600, ellie: 2650, skye: 2300, bill: 2800, rev: 2500, paige: 2500, finn: 2900, tally: 2950, lex: 2850 }; // how long each one lasts, in milliseconds
+    var files = {}, nextStart = 0;
+    var move = function (name, base) { // the file, fetched once
+      if (!files[name]) files[name] = fetch(base + 'moves/' + name + '.avif?v=1').then(function (r) { if (!r.ok) throw new Error('no move'); return r.arrayBuffer(); })
+        .then(function (b) { return new Blob([b], { type: 'image/avif' }); });
+      return files[name];
     };
-    var blink = function (img) {
-      if (!img.isConnected) return; // gone from the page: stop its clock
-      var open = img.__flOpen;
-      var shown = onScreen ? img.__flOn : true;
-      if (document.hidden || !shown || img.getAttribute('src') !== open) { later(img); return; }
-      var twice = Math.random() < 0.18;
-      img.setAttribute('src', img.__flShut);
-      setTimeout(function () {
-        img.setAttribute('src', open);
-        if (!twice) { later(img); return; }
+    var play = function (img) {
+      var f = img.__flo;
+      if (!f || f.busy || !img.isConnected || document.hidden) return;
+      f.busy = true;
+      // Several in view at once start one after another, not all together.
+      var now = Date.now(), at = Math.max(now, nextStart); nextStart = at + 450;
+      move(f.name, f.base).then(function (blob) {
         setTimeout(function () {
-          img.setAttribute('src', img.__flShut);
-          setTimeout(function () { img.setAttribute('src', open); later(img); }, 120);
-        }, 140);
-      }, 130);
+          if (!img.isConnected || img.getAttribute('src') !== f.still) { f.busy = false; return; }
+          var url = URL.createObjectURL(blob), pre = new Image(); // a fresh address plays from the start
+          var end = function () { if (img.getAttribute('src') === url) img.setAttribute('src', f.still); URL.revokeObjectURL(url); f.busy = false; };
+          pre.onload = function () { if (img.getAttribute('src') !== f.still) { end(); return; } img.setAttribute('src', url); setTimeout(end, MOVES[f.name] + 250); };
+          pre.onerror = end;
+          pre.src = url;
+        }, Math.max(0, at - Date.now()));
+      }, function () { f.busy = false; });
     };
+    var inView = new IntersectionObserver(function (list) {
+      list.forEach(function (e) {
+        var img = e.target, f = img.__flo;
+        clearTimeout(f.wait);
+        if (!e.isIntersecting) return;
+        // In view for a moment, not just scrolled past.
+        f.wait = setTimeout(function () {
+          if (document.hidden || getComputedStyle(img).visibility === 'hidden') { f.wait = setTimeout(function () { inView.unobserve(img); inView.observe(img); }, 1500); return; }
+          inView.unobserve(img); play(img);
+        }, 350);
+      });
+    }, { threshold: 0.6 });
     var watch = function (img) {
-      if (seen && seen.has(img)) return;
+      if (img.__flo) return;
       var m = FACE.exec(img.getAttribute('src') || '');
-      if (!m) return;
-      if (seen) seen.add(img);
-      var shut = m[1] + '-blink.webp';
-      var pre = new Image();
-      pre.onload = function () {
-        var go = function () {
-          img.__flOpen = img.getAttribute('src');
-          img.__flShut = shut;
-          if (onScreen) onScreen.observe(img);
-          // First blink well under a second after the page opened (Rob, 28 Dec 2026), then the random clock.
-          var t = performance && performance.now ? performance.now() : 0;
-          setTimeout(function () { blink(img); }, Math.max(120, 500 + Math.random() * 400 - t));
-        };
-        if (pre.decode) pre.decode().then(go, go); else go();
-      };
-      pre.src = shut;
+      if (!m || !MOVES[m[2]]) return;
+      img.__flo = { name: m[2], base: m[1], still: img.getAttribute('src'), busy: false };
+      inView.observe(img);
+      (img.closest('a, li, figure') || img).addEventListener('mouseenter', function () { play(img); });
     };
     var scan = function (root) {
       if (root.tagName === 'IMG') { watch(root); return; }
