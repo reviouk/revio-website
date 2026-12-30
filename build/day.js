@@ -102,7 +102,7 @@ module.exports = {
     {
       id: 'finn', time: '16:00', face: 'finn', who: 'Finn (SEO specialist)', next: 'Finn', tab: 'Approvals', soon: true,
       title: 'Your website, checked',
-      text: 'Finn will check your website every week and suggest fixes. It promises no rankings.',
+      text: 'Finn will check your website every week and suggest fixes.',
       card: 'One thing to fix',
       facts: [
         ['Page', 'Your home page'],
@@ -121,10 +121,10 @@ module.exports = {
   end: {
     id: 'end', time: '18:00', face: 'flo', who: 'Flo', next: 'the evening', tab: 'Today',
     title: 'That was your Monday',
-    text: 'Flo puts the day in one place, so you can shut up shop knowing where things stand.',
+    text: 'Flo puts the day in one place, so you finish knowing where things stand.',
     card: 'What the team did',
     empty: 'You have not played a scene yet. Start at 8:30.',
-    note: 'Flo, Bella and Poppy work today. Iris, Bill and Finn are coming soon.',
+    note: 'Iris, Bill and Finn are coming soon.',
     start: { label: 'Get started', href: '/book/' },
     demo: { label: 'Book a demo', href: '/book/#diary' },
   },
