@@ -27,6 +27,7 @@ const html = `
 <li>The caller's number, the time and length of the call.</li>
 <li>A recording of the call and a written transcript.</li>
 <li>A summary and any details the caller gives, such as name, address, job and preferred time.</li>
+<li>If the client has the team book appointments: the caller's name, number, and the appointment they chose. It goes in the client's own diary, and the caller may get one text to confirm it.</li>
 </ul>
 <h3>Email</h3>
 <ul>
@@ -185,6 +186,7 @@ const html = `
      PROPOSED billing records 6 years after the contract ends. -->
 <ul>
 <li><strong>Call recordings:</strong> 90 days, then deleted.</li>
+<li><strong>Appointments booked on a call:</strong> we remove the caller's name and number from our own booking record after 12 months. The entry in the client's diary is the client's to keep or delete.</li>
 <li><strong>Call transcripts and summaries:</strong> 12 months, then deleted.</li>
 <li><strong>Email content:</strong> only as long as needed to process it. Drafts are kept until they are sent or discarded.</li>
 <li><strong>Chats on a client's website:</strong> 90 days after the last message, then deleted.</li>
