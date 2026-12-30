@@ -2,7 +2,7 @@ const S = require('../../site');
 const C = S.CLEARDESK;
 
 const html = `
-<p class="updated">Last updated: DATE WHEN PUBLISHED</p>
+<p class="updated">Last updated: 30 December 2026</p>
 
 <h2 id="service">1. What the service is</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>

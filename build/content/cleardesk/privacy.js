@@ -5,7 +5,7 @@ const S = require('../../site');
    the same company that runs LeadSignal. Company details match LeadSignal's own
    published privacy page. No ICO registration number is published, so none is given. */
 const html = `
-<p class="updated">Last updated: DATE WHEN PUBLISHED</p>
+<p class="updated">Last updated: 30 December 2026</p>
 
 <h2 id="who">1. Who we are</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>
@@ -188,7 +188,7 @@ const html = `
 <li><strong>Chats on a client's website:</strong> 90 days after the last message, then deleted.</li>
 <li><strong>Meeting transcripts:</strong> 30 days, then deleted. The notes stay until the client deletes them.</li>
 <li><strong>Files and notes on wording:</strong> until the client deletes them.</li>
-<li><strong>Contacts:</strong> for the life of the contract. The client can put back a contact they removed for 30 days. To have one erased for good, email us and we do it within one month.</li>
+<li><strong>Contacts:</strong> for the life of the contract. The client can put back a contact they removed for 30 days. Then we erase it for good. Records of work, such as invoices, stay. If the person had said no to emails, we keep a scrambled note of their address so they are not emailed again.</li>
 <li><strong>Demo bookings:</strong> up to a year after the demo.</li>
 <li><strong>Account data:</strong> for the life of the contract.</li>
 <li><strong>Poppy's research notes:</strong> 12 weeks, then deleted.</li>
