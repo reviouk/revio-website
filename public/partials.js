@@ -453,6 +453,9 @@
     ['/agents/legal/', 'Lex', 'Legal', 'lex'],
     ['/agents/recruitment/', 'Roberto', 'HR and recruitment', 'roberto']
   ];
+  /* The phone menu's own order: Paige before Bill, and Rev last (Rob, 30 Dec 2026). */
+  var CD_PHONE = ['bella', 'iris', 'poppy', 'ellie', 'skye', 'paige', 'bill', 'finn', 'tally', 'lex', 'roberto', 'rev'];
+  function cdPhoneOrder() { return CD_AGENTS.slice().sort(function (a, b) { return CD_PHONE.indexOf(a[3]) - CD_PHONE.indexOf(b[3]); }); }
   /* A demo is a plain link, never the main button: people start by themselves. */
   var CD_LINKS = [['/pricing/', 'Pricing'], ['/book/', 'Book a demo']];
   /* Resources: address, name, a few words. Case studies join when there is a real one. */
@@ -500,7 +503,7 @@
       '<nav class="drawer cd-drawer" id="revio-drawer" aria-label="Mobile">' +
       '<span class="cd-drawer-h">AI Employees</span>' +
       '<div class="cd-drawer-team">' +
-      CD_AGENTS.map(function (a) { return '<a class="cd-drawer-agent" href="' + a[0] + '">' + cdFace(a) + a[1] + '<span>' + a[2] + '</span>' + cdSoon(a) + '</a>'; }).join('') + '</div>' +
+      cdPhoneOrder().map(function (a) { return '<a class="cd-drawer-agent" href="' + a[0] + '">' + cdFace(a) + a[1] + '<span>' + a[2] + '</span>' + cdSoon(a) + '</a>'; }).join('') + '</div>' +
       '<span class="cd-drawer-h">More</span>' +
       CD_LINKS.map(function (l) { return '<a href="' + l[0] + '">' + l[1] + '</a>'; }).join('') +
       '<span class="cd-drawer-h">Resources</span>' +

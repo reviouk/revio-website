@@ -581,7 +581,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261230d" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
+<script src="/partials.js?v=20261230e" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
 <script src="/ai.js?v=20261230b" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>
