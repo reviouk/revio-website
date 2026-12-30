@@ -114,6 +114,11 @@ module.exports = {
       ],
     },
     {
+      /* One sample day the visitor clicks through (build/day.js). */
+      type: 'day', id: 'day', tone: 'light', kicker: 'Try it', h2: 'Watch your AI team work.',
+      lede: 'One Monday at a sample business. Pick a business and have your say as you go. It takes up to three minutes.',
+    },
+    {
       type: 'steps', tone: 'wash', kicker: 'How it works', h2: 'Four steps, all done by you.',
       items: [
         { title: 'Tell Flo about you', text: 'Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.' },

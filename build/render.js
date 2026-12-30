@@ -418,6 +418,7 @@ const SECTION = {
   calculator(s) { return require('./blocks/calculator')(s, SITE, { rich, esc, head2, secCls }); },
   booking(s) { return require('./blocks/booking')(s, SITE, { rich, esc, head2, secCls }); },
   prices(s) { return require('./blocks/prices')(s, SITE, { rich, esc, head2, secCls, icon }); },
+  day(s) { return require('./blocks/day')(s, SITE, { rich, esc, head2, secCls }); },
   tasks(s) { return require('./blocks/tasks')(s, SITE, { rich, esc, head2, secCls }); },
   flow(s) { return require('./blocks/flow')(s, SITE, { rich, esc, head2, secCls, icon }); },
   fit(s) { return require('./blocks/fit')(s, SITE, { rich, esc, head2, secCls, ctaRow }); },
