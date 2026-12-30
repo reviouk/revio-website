@@ -245,7 +245,8 @@ const html = `
 <li><strong>Email sending</strong>, for sign-in codes, account emails and the marketing emails a client approves.</li>
 <li><strong>Card payments</strong>, to take the client's monthly payment. The card details go to the payment company, not to us.</li>
 <li><strong>Meeting notes</strong>, if the client uses the note taker, to join the meeting and write the transcript.</li>
-<li><strong>Services the client connects</strong>, such as Google, Microsoft, Facebook, Instagram, LinkedIn, their invoicing software and the other apps in section 10.</li>
+<li><strong>Services the client connects</strong>, such as Google, Microsoft, Facebook, Instagram, LinkedIn, their invoicing software and the other apps in section 10.</li>${ga ? `
+  <li><strong>Website statistics</strong> from Google Analytics, only for visitors to our own website who choose Accept (<a href="#website-analytics">section 17</a>).</li>` : ''}
 </ul>
 <p>The current list of named providers is available on request. Email <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a>.</p>
 <p>We may also disclose data where the law requires it, or to protect our rights, and to professional advisers under confidentiality.</p>

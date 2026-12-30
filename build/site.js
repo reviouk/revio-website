@@ -34,10 +34,10 @@ module.exports = {
        Once set, nothing goes to Google until the visitor chooses Accept
        (public-cleardesk/consent.js). Set the GA4 data retention to 2 months,
        which is what the privacy page says. */
-    GA_ID: '',
+    GA_ID: 'G-0D5MXPNDKQ',
     /* The privacy page's "Last updated" date once GA_ID is set, for example
        '4 January 2027'. Set it on the day Google Analytics is switched on. */
-    GA_PRIVACY_DATE: '',
+    GA_PRIVACY_DATE: '30 December 2026',
     SITE_NAME: 'Over to Flo by LeadSignal',
     BOOK_URL: '/book/',
     CONTACT_URL: '/book/',

@@ -47,14 +47,25 @@ def check(ok, what):
     print('ok  ', what)
 
 
-def build(folder, ga, date=None):
+def setting(folder, name, value):
+    """Puts value in one setting of build/site.js, whatever it holds now."""
     site = folder / 'build' / 'site.js'
-    if date:
-        site.write_bytes(site.read_bytes().replace(b"GA_PRIVACY_DATE: ''", b"GA_PRIVACY_DATE: '%s'" % date.encode()))
+    text, found = re.subn(rb"\b%s: '[^'\r\n]*'" % name.encode(), lambda m: b"%s: '%s'" % (name.encode(), value.encode()), site.read_bytes())
+    assert found == 1, f'build/site.js should set {name} once, found {found}'
+    site.write_bytes(text)
+
+
+def committed(name):
+    text = (ROOT / 'build' / 'site.js').read_text(encoding='utf-8')
+    return re.search(r"\b%s: '([^'\r\n]*)'" % name, text).group(1)
+
+
+def build(folder, ga=None, date=None):
+    """ga and date: None leaves the committed setting, '' switches it off."""
     if ga is not None:
-        text = site.read_bytes()
-        assert b"GA_ID: ''" in text, 'build/site.js should hold an empty GA_ID'
-        site.write_bytes(text.replace(b"GA_ID: ''", b"GA_ID: '%s'" % ga.encode()))
+        setting(folder, 'GA_ID', ga)
+    if date is not None:
+        setting(folder, 'GA_PRIVACY_DATE', date)
     return subprocess.run(['node', 'build/build.js'], cwd=folder, capture_output=True, text=True, encoding='utf-8')
 
 
@@ -166,15 +177,19 @@ def main():
     tarfile.open(fileobj=io.BytesIO(tar)).extractall(master, filter='data')
 
     # ---- the setting
-    for folder, ga in ((off, None), (master, None), (on, ID)):
-        r = build(folder, ga, '4 January 2027' if ga else None)
+    if b'GA_ID' not in (master / 'build' / 'site.js').read_bytes():
+        settings = ((off, '', ''), (master, None, None), (on, ID, '4 January 2027'))
+    else:   # master has the setting too: compare the two with it empty
+        settings = ((off, '', ''), (master, '', ''), (on, ID, '4 January 2027'))
+    for folder, ga, date in settings:
+        r = build(folder, ga, date)
         check(r.returncode == 0 and '74 pages built' in r.stdout, f'{folder.name}: 74 pages built')
     bad = build(copy_tree(tmp / 'bad'), 'UA-12345')
     check(bad.returncode != 0 and 'not a measurement ID' in bad.stderr, 'a wrong ID stops the build')
 
     a, b = files(off), files(master)
-    a.pop('public-cleardesk/consent.js')
-    a.pop('public-cleardesk/book.js'), b.pop('public-cleardesk/book.js')   # carries the enquiry event, which does nothing without an ID
+    for k in ('public-cleardesk/consent.js', 'public-cleardesk/book.js'):   # book.js carries the enquiry event, which does nothing without an ID
+        a.pop(k, None), b.pop(k, None)
     diff = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
     check(not diff, f'ID empty: every page is byte-identical to master {diff[:5]}')
 
@@ -249,6 +264,45 @@ def main():
         v.go(base + '/')
         check(v.card().is_visible() and not v.google(), 'after 6 months it asks again, and waits')
         check(not v.errors, f'no script errors {v.errors}')
+
+        # ---- the site as it is committed, with its own ID and date
+        live, date = committed('GA_ID'), committed('GA_PRIVACY_DATE')
+        if live:
+            check(bool(date), 'committed: the privacy date is set with the ID')
+            as_is = copy_tree(tmp / 'as-is')
+            r = build(as_is)
+            check(r.returncode == 0 and '74 pages built' in r.stdout, 'committed: 74 pages built')
+            real = serve(as_is / 'public-cleardesk', 'real.test')
+            src = f'https://www.googletagmanager.com/gtag/js?id={live}'
+            v = Visit(browser)
+            v.go(real + '/')
+            check(v.card().is_visible() and not v.google() and not v.cookies(), 'committed: before a choice, nothing asked of Google, no cookie')
+            v.page.get_by_role('button', name='Decline').click()
+            v.go(real + '/pricing/')
+            check(not v.google() and not v.cookies(), 'committed: after Decline, nothing asked of Google, no cookie')
+            v.page.get_by_role('button', name='Cookie choices').click()
+            v.page.get_by_role('button', name='Accept').click()
+            v.page.wait_for_timeout(300)
+            check(v.google() == [src], f'committed: changed to Accept, the tag is asked for with {live} (blocked here) {v.google()}')
+            v.go(real + '/privacy/')
+            words = v.page.locator('main').inner_text()
+            check(f'Last updated: {date}' in words and 'Google Analytics on our website' in words
+                  and 'Website statistics from Google Analytics' in words, f'committed: privacy page says so, dated {date}')
+            if SHOTS:
+                SHOTS.mkdir(parents=True, exist_ok=True)
+                for width, height in ((1440, 900), (390, 844)):
+                    s = Visit(browser, width=width, height=height)
+                    s.go(real + '/')
+                    s.page.wait_for_timeout(1200)
+                    s.page.screenshot(path=str(SHOTS / f'consent-{width}.png'))
+                    s.page.get_by_role('button', name='Decline').click()
+                    s.go(real + '/privacy/')
+                    s.page.wait_for_timeout(800)
+                    s.page.locator('#website-analytics').evaluate("e => e.scrollIntoView({behavior: 'instant'})")
+                    s.page.evaluate("() => window.scrollBy({top: -100, behavior: 'instant'})")
+                    s.page.wait_for_timeout(1500)
+                    s.page.screenshot(path=str(SHOTS / f'privacy-section-{width}.png'))
+                    check(not s.google(), f'{width}: pictures taken, nothing asked of Google')
 
         # ---- storage blocked
         v = Visit(browser, init="Object.defineProperty(window,'localStorage',{get(){throw new DOMException('blocked','SecurityError')}})")
