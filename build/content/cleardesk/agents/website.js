@@ -89,31 +89,31 @@ module.exports = {
         },
         {
           "title": "Ask for changes",
-          "text": "Tell Paige what to change. Changes can wait for your approval."
+          "text": "Tell Paige what to change. Every change waits for your approval."
         }
       ]
     },
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Paige does alone.",
-      "lede": "Paige will show you the website and any change before it goes live, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Nothing goes live until you say yes.",
+      "lede": "Paige does the designing and the writing. You decide what the world sees.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Look at the page on a phone and a computer before it goes live."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Tell Paige what to change, in your own words."
         },
         {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "search",
+          "title": "The checks run by themselves",
+          "text": "Paige will check your website each week and suggest what to fix."
         }
       ]
     },
@@ -189,7 +189,7 @@ module.exports = {
         },
         {
           "q": "Can I ask for a change?",
-          "a": "Yes. Tell Paige what to change and it will make the change. With \"Asks me first\" you see it before it goes live."
+          "a": "Yes. Tell Paige what to change and it will make the change. You see it before it goes live."
         }
       ]
     },

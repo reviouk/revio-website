@@ -5,21 +5,21 @@ Over to Flo is a team of AI employees that takes the everyday jobs of running a 
 Four steps, all done by you.
 - Tell Flo about you: Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.
 - Switch on your employees: The whole team is in your plan. Start with one, and bring in another whenever you like.
-- Decide how much each does alone: Every employee has a setting called "How much it does alone". You choose it employee by employee.
+- Let them get on with it: They do the work and tell you when something is ready. Flo keeps an eye on all of it.
 - Say yes from your phone: When an employee needs your approval, it waits for you on your phone. One tap and it carries on.
 Jobs you can hand over.
 Pick a part of your business and see who takes care of what. Ask us about any of them in a demo.
 - Marketing and content: Write a week of social posts in your voice (Poppy); Suggest a photo for every post (Poppy); Turn your news into a newsletter (Ellie); Welcome new leads by email (Ellie); Build a website of up to five pages (Paige); Check your website every week (Finn); Help you show up in search and AI answers (Finn); Get back in touch with past customers (Ellie)
 - Admin, day to day: Answer the calls you miss (Bella); Reply to visitors on your website chat (Bella); Sort your inbox and draft the replies (Iris); Keep your diary in order (Iris); Send invoices and chase the late ones (Bill); Draft simple agreements in plain English (Lex); Write a job advert (Roberto); Keep every application in one list (Roberto)
 - Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
-You decide how much each employee does alone.
-Each employee has the same setting, with three choices. Change it whenever you like.
-- Asks me first: The employee does the work, then waits for your approval before anything goes out.
-- Acts within my limits: The employee gets on with the jobs you have allowed. Anything outside your limits comes to you.
-- Acts on its own: The employee handles the job from start to finish and tells you what it did.
+Nothing goes out until you say yes.
+Emails, posts, articles and web pages wait for you in Approvals. The phone is the one thing that never waits.
+- See it first: Each employee does the work, then shows you what it wants to send or publish.
+- Change it or say no: Put it in your own words, ask for another version or turn it down.
+- Calls are answered straight away: Bella picks up by itself and only uses the facts you have given it.
 Anything that needs you waits in one place.
 When an employee has something that needs your approval, it appears under "Waiting for your approval" on your phone. A post from Poppy is one example.
-Read it, say yes, or ask for a change. If you would rather an employee did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.
+Read it, say yes, or ask for a change. If you have a question, there is a help chat, and a real person can be asked.
 Is Over to Flo right for you?
 It suits trades, salons, shops, cafes, trainers, consultants, lettings and accountancy practices. It also suits people who work for themselves.
 Meet your team before you sign up.
@@ -30,8 +30,9 @@ Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes
 Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
 Q: Which employees work today? A: Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
-Q: Can I stop whenever I want? A: Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.
-Q: Will an employee ever act without asking me? A: Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your approval" on your phone.
+Q: Can I get my money back? A: Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the terms.
+Q: Can I stop whenever I want? A: Yes. You can cancel any time, and you can pause an employee whenever you like.
+Q: Will an employee ever act without asking me? A: Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by itself, using the facts you have given it. When Bill opens, you can choose to let it send payment reminders by itself.
 Q: Who is behind it? A: Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the privacy page and the terms page.
 Q: What if we are a larger company? A: Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, REVIO would be glad to help.
 
@@ -43,7 +44,7 @@ Everything stays in your hands.
 - Tell Flo about your business: What you do, where you work and how you like to sound.
 - Pick a plan: Choose your hours, then switch on the employees you want to start with.
 - Say yes: The employee shows you its work, and it goes out when you say yes.
-- You stay in charge: Every employee asks before it acts, until you choose otherwise.
+- You stay in charge: Emails, posts and web pages wait for your yes before they go out.
 - No setup fee: There is nothing to pay before you start.
 - Change your plan any time: Move to more hours or fewer whenever you like. Cancel any time.
 Pay monthly, every three months or yearly.
@@ -52,12 +53,12 @@ Pay monthly, every three months or yearly.
 - Yearly: One payment for ten months: You pay once a year and use all twelve months.
 Use the switches at the top of the prices to see each amount in your currency.
 Questions about pricing.
-Q: What is included in the price? A: Every employee, Flo, your My Flo dashboard and the help chat. There is no setup fee, because you set it up yourself in a few minutes. Every employee asks before it acts, until you choose otherwise.
+Q: What is included in the price? A: Every employee, Flo, your My Flo dashboard and the help chat. There is no setup fee, because you set it up yourself in a few minutes. Emails, posts and web pages wait for your yes before they go out.
 Q: How do the three ways to pay work? A: Monthly is the listed price, paid each month. Every three months is one payment that is 10% less than three monthly payments. Yearly is one payment for ten months, and you use all twelve. Use the switch at the top of the prices to see every amount.
 Q: What happens at renewal? A: A renewal costs the same as your first payment, whichever way you pay.
 Q: What is an hour of work? A: Every job counts as a set time, the same for everyone. A social post counts as 30 minutes, an article for your website as two hours and an invoice as 10 minutes. The whole list is in My Flo, so you always know what a job will use. Flo's own help and ideas are free.
 Q: Why are phone hours separate? A: Calls count by the clock, so they have their own hours. That keeps a busy phone from using up the hours for everything else.
-Q: What happens when my hours run out? A: You are never charged for going over. When your phone hours run out, calls go to your own voicemail, or you can choose to add another hour. For other work, you can move to a bigger plan or wait for your hours to start again next month.
+Q: What happens when my hours run out? A: You are never charged for going over. When your phone hours run out, callers hear a short message and you get a text with their number, so you can ring them back. Or you can choose to add another hour. For other work, you can move to a bigger plan or wait for your hours to start again next month.
 Q: What is the difference between the plans? A: Only the hours. Solo has 50 hours of work and one hour of phone calls a month, Team has 100 and two, and Business has 250 and five. The whole team is in every one.
 Q: Do I pay more when a new employee opens? A: No. Employees marked "Coming soon" join the plan you are already on, at no extra cost.
 Q: Do I have to use the whole team? A: No. Switch on the employees you want and leave the rest off. You can switch one on whenever you like.
@@ -89,24 +90,24 @@ What Bill will do for you.
 - Texts the invoice: Will send the invoice by text as soon as the job is done.
 - Sends polite reminders: Will remind the customer at 7, 14 and 21 days, in a friendly tone.
 - Sends a monthly summary: Will send a short summary of the numbers each month.
-- Waits for your approval: You choose how much Bill does alone, from asking first to acting on its own.
+- Waits for your approval: Every invoice waits for your yes. You choose whether reminders do too.
 How it will work.
 - Sign up and tell Flo about you: You set it up yourself. Flo can read your website.
 - Job done, invoice goes: Bill will text the invoice when the job is done.
 - Reminders go at 7, 14 and 21 days: Each one is polite. You decide whether you see it first.
 - A summary each month: Bill will send a short summary of the numbers.
-You decide how much Bill does alone.
-Bill will not send anything you have not allowed. Start with "Asks me first" and see each invoice and reminder before it goes. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
-- Asks me first: It prepares the work and waits. Nothing goes ahead until you say yes.
-- Acts within my limits: It gets on with the routine and asks you about anything outside the limits you set.
-- Acts on its own: It does the job and lets you know afterwards.
+You decide what Bill sends by itself.
+Every invoice will wait for your yes. For payment reminders you will have a choice, and you can change it any time.
+- Asks me first: Each reminder will wait for you in Approvals.
+- Acts within my limits: The early, friendly reminders can go by themselves. The rest wait for you.
+- Acts on its own: Reminder emails will go out on time and you will see what was sent.
 Who Bill is for.
 Bill suits a business that does the work and then has to ask for the money. Bill is for a business.
 - A good fit: 
 Questions about Bill.
 Q: When will it be ready? A: We do not have a date to give you yet. Use "Tell me when it is ready" and we will contact you once it is working.
 Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business.
-Q: Will the reminders upset my customers? A: They are polite. With "Asks me first" you see each one before it goes, so nothing leaves without your approval.
+Q: Will the reminders upset my customers? A: They are polite. Unless you choose otherwise, you see each one before it goes.
 Q: Does Bill give tax, investment or lending advice? A: No. Bill does not give tax, investment or lending advice. It sends invoices and reminders and summarises your numbers.
 Q: Can I stop it? A: Yes. Move the setting back to "Asks me first", or cancel any time.
 Q: Will it get me paid by a certain date? A: Bill does the asking, politely and on time. It cannot decide when a customer pays.
@@ -124,8 +125,11 @@ How it will work.
 - Tally sets up Google Analytics: You sign in with Google once. Tally does the rest.
 - Tally adds the tracking code: On a website Paige built, Tally adds it. On any other website, Tally shows you where to paste one short code.
 - You get a report every Monday: Visitors this week against last week, in plain words.
-You decide how much Tally does alone.
-Tally reports and does not change anything else on your website. Anything it wants to add or send waits for your approval, unless you choose to let it act on its own. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Tally reports. You decide.
+Tally reads your figures and explains them. It does not change your website without asking.
+- The reports write themselves: Tally will read the figures and tell you what they mean.
+- It asks first: Anything it wants to add to your website will wait for you.
+- The team can use it: What Tally finds helps Finn, Poppy and Paige choose what to do next.
 Who Tally is for.
 Tally suits a business with a website that wants to know if it is working.
 - A good fit: 
@@ -148,13 +152,16 @@ How it will work.
 - Share your ideas: Your news, offers and tips, and who has signed up to hear from you.
 - Ellie plans and writes: A plan, with each email ready for your approval.
 - See how it went: Simple results show who opened and who clicked.
-You decide how much Ellie does alone.
-Each email will wait for your approval, unless you choose otherwise. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+No email goes out until you say yes.
+Ellie writes the emails. You decide what is sent and who gets it.
+- See it first: Each email will wait for you in Approvals, just as your customers will see it.
+- Change it or say no: Edit the words yourself, or turn the emails down.
+- Then Ellie sends it: Say yes to a set of emails and each one will go out on its day.
 Who Ellie is for.
 Ellie suits a business or a job with people who have signed up to hear from you.
 - A good fit: 
 Questions about Ellie.
-Q: Does it send emails without asking? A: No. Each email will wait for your approval, unless you choose otherwise.
+Q: Does it send emails without asking? A: No. Each email will wait for your approval.
 Q: Whose address does it send from? A: Yours. Ellie will send from your own inbox, or through your email platform if you connect it.
 Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie will look after email.
 Q: How is it different from Skye? A: Skye will write to new prospects to win customers. Ellie will write to people who have already signed up to hear from you.
@@ -177,7 +184,7 @@ Questions about Flo.
 Q: Does Flo cost extra? A: No. Flo comes with every employee. You only pay for the employees you choose.
 Q: What does Flo know about my business? A: What you tell it, what it reads on your website if you let it, and the work your employees have done. You can see your business details and change them at any time.
 Q: Can I turn the daily brief off? A: Yes. You can change its time or switch it off in My Flo.
-Q: Does Flo act without asking? A: Flo suggests, plans and reports. Each employee has its own setting for how much it does alone, and you choose it.
+Q: Does Flo act without asking? A: Flo suggests, plans and reports. When it hands a job to an employee, the finished work still waits for your yes.
 
 ## Contracts in plain English. Lex reads them. (https://overtoflo.ai/agents/legal/)
 Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. It is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.
@@ -191,8 +198,11 @@ How it will work.
 - Tell Lex what you need: Ask for a draft, or give it a contract to read.
 - Read what Lex produces: A draft, or a plain English explanation of the risky parts.
 - You decide what to do: Lex never signs or sends anything. That is always you.
-You decide how much Lex does alone.
-Lex never signs or sends anything, whatever you choose. Its drafts wait for you. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Lex never signs or sends anything.
+Lex reads and drafts. What happens next is always up to you.
+- See it first: Every draft will wait for you, with the parts to look at pointed out.
+- Change it or say no: Edit the words yourself, or ask for another version.
+- Show it to a solicitor: Lex is not a solicitor. For anything important, take the draft to one.
 Who Lex is for.
 Lex suits anyone who has to read or write an agreement.
 - A good fit: 
@@ -221,8 +231,11 @@ A simple Monday routine.
 - Poppy plans the week: Every Monday it plans a week of posts and writes each one, with a photo idea.
 - You say yes, change it or say no: Posts appear under "Waiting for your approval" on your phone.
 - Copy it and post: Approved posts are ready for Facebook, Instagram, LinkedIn or Google Business Profile.
-You decide how much Poppy does alone.
-Poppy writes. You decide. Each post waits for your approval, and you can change the words or say no. Posting by itself is coming later, one network at a time. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Nothing is posted until you say yes.
+Poppy writes. You decide. Each post waits for you in Approvals, on your phone or computer.
+- See it first: Read each post with its picture idea before anyone else does.
+- Change it or say no: Edit the words yourself, or ask Poppy for another version.
+- Then it is ready: Say yes and the post is ready to go out. Posting by itself is coming later, one network at a time.
 Who Poppy is for.
 Poppy suits a business or a job that wants to be seen without writing every post. Poppy is for a business or a job, not for personal use.
 - A good fit: 
@@ -286,8 +299,11 @@ Four steps, a few minutes.
 - Tell Flo about your business: Add your opening hours, your areas and the usual questions. Flo can read your website to learn the rest.
 - Forward your calls, or give out Bella's number: Send the calls you miss to Bella (on a mobile it is three short codes), and your number stays the same. Or put Bella's own number wherever you like.
 - Read your summaries: After each call you get a text. Anything that needs a yes waits for you under "Waiting for your approval".
-You decide how much Bella does alone.
-Bella answers calls and passes on what it hears. You can tell it you are away, pause it, or change your hours and areas whenever you like. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+You decide what Bella knows and says.
+Bella answers calls and chats straight away, so nobody is kept waiting. You choose what it can tell them.
+- Only your facts: It uses the facts you have given it. If it is not sure, it takes a message for you.
+- Your greeting: Choose how it says hello, the voice it uses and the questions it asks.
+- Pause it any time: Pause Bella or say you are away, and switch it back on when you like.
 Who Bella is for.
 Bella is for businesses that miss calls because the work comes first.
 - A good fit: 
@@ -340,8 +356,11 @@ How it will work.
 - Give Rev your list: To begin with, Rev works from a list you type in or upload.
 - Rev reports each week: You see where the money is. It hands the follow-up to Skye and the unpaid invoice to Bill.
 - Rev reads from the team: After that, it reads from the rest of the team: the calls Bella answers, the quotes Skye writes and the invoices Bill sends.
-You decide how much Rev does alone.
-Rev reports to you and never writes to your customers. When it hands a follow-up to Skye or an unpaid invoice to Bill, that employee prepares the message and waits. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Nothing is sent until you say yes.
+Rev watches the numbers and tells you what needs attention. You decide what to do about it.
+- See it first: When a customer needs a nudge, the message will wait for you in Approvals.
+- Change it or say no: Edit the words yourself, or leave it for another day.
+- The checks run by themselves: Rev will keep an eye on your sales and send you a short note each week.
 Who Rev is for.
 Rev suits a business that wants to see where its money is.
 - A good fit: 
@@ -364,13 +383,15 @@ How it will work.
 - Describe the customers you want: The kind of business, where they are and what you offer them.
 - Skye finds them and writes: A list of good fits, with the first email and the follow-ups ready for your approval.
 - You talk to the keen ones: Skye handles the back and forth and books the calls. You do the talking.
-You decide how much Skye does alone.
-Skye will show you what it wants to send, unless you choose to let it act on its own. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Skye finds the people and writes the messages. You decide who hears from you.
+- See it first: Each person and each email will wait for you in Approvals.
+- Change it or say no: Edit the words yourself, or leave someone out.
+- Then Skye follows up: Say yes to a set of emails and Skye will send each one when it is due, and stop when they reply.
 Who Skye is for.
 Skye suits a business that sells to other businesses. It also suits a person in a sales job.
 - A good fit: 
 Questions about Skye.
-Q: Does it send emails without asking? A: No. Skye prepares each email and waits for your approval, unless you choose to let it act on its own.
+Q: Does it send emails without asking? A: No. Skye prepares each email and waits for your approval.
 Q: Whose email address does it send from? A: Yours. Skye sends from your own inbox, so replies come straight back to you.
 Q: Does it follow the rules on business email? A: Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again.
 Q: Does it use LinkedIn? A: Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands.
@@ -393,8 +414,11 @@ How it will work.
 - Finn checks your website each week: It looks for problems and fixes them. On a website that Paige did not build, it gives you the exact fix to make.
 - Finn does the work each month: It writes an article and finds what local customers search for. Drafts wait for your approval.
 - Finn asks for a review: After a job, it will ask a happy customer for a review.
-You decide how much Finn does alone.
-Finn will show you what it wants to publish or send, unless you choose to let it act on its own. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+Nothing is published until you say yes.
+Finn does the checking and the writing. You decide what goes on your website.
+- See it first: Each article and fix will wait for you in Approvals.
+- Change it or say no: Edit the words yourself, or turn the idea down.
+- The checks run by themselves: Finn will keep checking your website and tell you what it finds.
 Who Finn is for.
 Finn suits a business that wants to be found by local customers. Finn is for a business.
 - A good fit: 
@@ -405,7 +429,8 @@ Q: Will it fix my website? A: On a website Paige built, Finn fixes what it finds
 Q: Will it get me to the top of Google? A: Nobody can promise a ranking, and Finn does not. It does the work: weekly checks, articles and review requests.
 Q: Will an AI assistant recommend my business? A: Nobody can promise that either. Finn does the work that helps your business be clear and easy to find.
 Q: How is it different from Tally? A: Finn looks at how Google ranks you and fixes the site. Tally shows what visitors do once they arrive.
-Q: Will it ask every customer for a review? A: It will ask happy customers after a job. You choose how much it does alone.
+Q: Can I stop it? A: Yes. You can pause Finn or cancel any time.
+Q: Will it ask every customer for a review? A: It will ask happy customers after a job, once you have said yes.
 
 ## A website that is just there. Paige builds it. (https://overtoflo.ai/agents/website/)
 Paige is getting ready to build a website of up to five pages, with an enquiry form and a chat, on your own domain. Ask for a change and Paige makes it. Tell us you are interested and we will let you know when it is ready.
@@ -418,9 +443,12 @@ How it will work.
 - Sign up and tell Flo about you: You set it up yourself. Flo can read an existing website.
 - Paige builds the website: It builds a website of up to five pages, with an enquiry form and a chat. You look at it first.
 - Use your own domain: The website will live on a domain that belongs to you.
-- Ask for changes: Tell Paige what to change. Changes can wait for your approval.
-You decide how much Paige does alone.
-Paige will show you the website and any change before it goes live, unless you choose to let it act on its own. The setting is called "How much it does alone". Anything that needs a yes appears under "Waiting for your approval" on your phone.
+- Ask for changes: Tell Paige what to change. Every change waits for your approval.
+Nothing goes live until you say yes.
+Paige does the designing and the writing. You decide what the world sees.
+- See it first: Look at the page on a phone and a computer before it goes live.
+- Change it or say no: Tell Paige what to change, in your own words.
+- The checks run by themselves: Paige will check your website each week and suggest what to fix.
 Who Paige is for.
 Paige suits a business that needs a simple website without a project. Paige is for a business.
 - A good fit: 
@@ -428,7 +456,7 @@ Questions about Paige.
 Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up, tell Flo about your business and choose your domain.
 Q: Will the website be on my own domain? A: Yes. It will live on your own domain, so the address is yours.
 Q: How big will the website be? A: Up to five pages. For example a home page, what you do, about you, your prices and how to reach you, with an enquiry form and a chat.
-Q: Can I ask for a change? A: Yes. Tell Paige what to change and it will make the change. With "Asks me first" you see it before it goes live.
+Q: Can I ask for a change? A: Yes. Tell Paige what to change and it will make the change. You see it before it goes live.
 
 ## Help guides. Short and step by step. (https://overtoflo.ai/resources/help/)
 Each guide covers one job in My Flo and uses the same button names you see on screen.
@@ -471,7 +499,7 @@ Pause or switch off in four steps.
 - To cancel, choose Switch off: My Flo asks you to confirm. It tells you the date the employee keeps working until, then stops, and that you will not be charged again. Choose Yes, switch off, or No, keep it on.
 - Changed your mind?: After switching off, the employee shows Ends on and the date. Before then, choose Keep Poppy (or the employee's name) and it carries on.
 Good to know.
-A paused employee is still paid for. My Flo says so: "Paused. You are still paying for it until you switch it off." A switched off employee keeps working until the end of the period you paid for. The setting called How much it does alone is not a way to stop an employee. It sets whether an employee asks first. Poppy asks before every post for now. If you have phone answering, Pause Bella and I'm away are separate settings for that employee. Choose Change card to update your card.
+A paused employee is still paid for. My Flo says so: "Paused. You are still paying for it until you switch it off." A switched off employee keeps working until the end of the period you paid for. You do not have to pause an employee to stop something going out. Emails, posts and web pages wait for your yes. If you have phone answering, Pause Bella and I'm away are separate settings for that employee. Choose Change card to update your card.
 Quick answers.
 Q: Will I be charged after I switch off? A: No. My Flo says you will not be charged again. The employee keeps working until the end of the period you have paid for, then stops.
 Q: Can I switch an employee on again later? A: Yes. It appears under More employees, and you switch it on the same way as before.

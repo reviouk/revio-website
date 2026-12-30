@@ -54,7 +54,7 @@ module.exports = {
         { q: 'Does Flo cost extra?', a: 'No. Flo comes with every employee. You only pay for the employees you choose.' },
         { q: 'What does Flo know about my business?', a: 'What you tell it, what it reads on your website if you let it, and the work your employees have done. You can see your business details and change them at any time.' },
         { q: 'Can I turn the daily brief off?', a: 'Yes. You can change its time or switch it off in My Flo.' },
-        { q: 'Does Flo act without asking?', a: 'Flo suggests, plans and reports. Each employee has its own setting for how much it does alone, and you choose it.' },
+        { q: 'Does Flo act without asking?', a: 'Flo suggests, plans and reports. When it hands a job to an employee, the finished work still waits for your yes.' },
       ],
     },
     {

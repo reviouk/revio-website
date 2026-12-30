@@ -111,24 +111,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Ellie does alone.",
+      "h2": "No email goes out until you say yes.",
       "cols": 3,
-      "lede": "Each email will wait for your approval, unless you choose otherwise. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "lede": "Ellie writes the emails. You decide what is sent and who gets it.",
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Each email will wait for you in Approvals, just as your customers will see it."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or turn the emails down."
         },
         {
           "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "title": "Then Ellie sends it",
+          "text": "Say yes to a set of emails and each one will go out on its day."
         }
       ]
     },
@@ -189,7 +189,7 @@ module.exports = {
         },
         {
           "q": "Does it send emails without asking?",
-          "a": "No. Each email will wait for your approval, unless you choose otherwise."
+          "a": "No. Each email will wait for your approval."
         },
         {
           "q": "Whose address does it send from?",

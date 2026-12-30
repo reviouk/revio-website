@@ -106,24 +106,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Tally does alone.",
-      "lede": "Tally reports and does not change anything else on your website. Anything it wants to add or send waits for your approval, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Tally reports. You decide.",
+      "lede": "Tally reads your figures and explains them. It does not change your website without asking.",
       "cols": 3,
       "items": [
         {
+          "icon": "search",
+          "title": "The reports write themselves",
+          "text": "Tally will read the figures and tell you what they mean."
+        },
+        {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "It asks first",
+          "text": "Anything it wants to add to your website will wait for you."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
-        },
-        {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "people",
+          "title": "The team can use it",
+          "text": "What Tally finds helps Finn, Poppy and Paige choose what to do next."
         }
       ]
     },

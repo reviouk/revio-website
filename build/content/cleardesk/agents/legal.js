@@ -96,24 +96,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Lex does alone.",
-      "lede": "Lex never signs or sends anything, whatever you choose. Its drafts wait for you. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Lex never signs or sends anything.",
+      "lede": "Lex reads and drafts. What happens next is always up to you.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Every draft will wait for you, with the parts to look at pointed out."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or ask for another version."
         },
         {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "people",
+          "title": "Show it to a solicitor",
+          "text": "Lex is not a solicitor. For anything important, take the draft to one."
         }
       ]
     },

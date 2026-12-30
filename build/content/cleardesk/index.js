@@ -118,7 +118,7 @@ module.exports = {
       items: [
         { title: 'Tell Flo about you', text: 'Start with a few details, or let Flo read your website. Add anything new whenever you like, and every employee uses it.' },
         { title: 'Switch on your employees', text: 'The whole team is in your plan. Start with one, and bring in another whenever you like.' },
-        { title: 'Decide how much each does alone', text: 'Every employee has a setting called "How much it does alone". You choose it employee by employee.' },
+        { title: 'Let them get on with it', text: 'They do the work and tell you when something is ready. Flo keeps an eye on all of it.' },
         { title: 'Say yes from your phone', text: 'When an employee needs your approval, it waits for you on your phone. One tap and it carries on.' },
       ],
     },
@@ -128,12 +128,12 @@ module.exports = {
       groups: require('../../jobs'),
     },
     {
-      type: 'cards', kicker: 'You stay in charge', h2: 'You decide how much each employee does alone.', cols: 3,
-      lede: 'Each employee has the same setting, with three choices. Change it whenever you like.',
+      type: 'cards', kicker: 'You stay in charge', h2: 'Nothing goes out until you say yes.', cols: 3,
+      lede: 'Emails, posts, articles and web pages wait for you in Approvals. The phone is the one thing that never waits.',
       items: [
-        { icon: 'tick', title: 'Asks me first', text: 'The employee does the work, then waits for your approval before anything goes out.' },
-        { icon: 'target', title: 'Acts within my limits', text: 'The employee gets on with the jobs you have allowed. Anything outside your limits comes to you.' },
-        { icon: 'rocket', title: 'Acts on its own', text: 'The employee handles the job from start to finish and tells you what it did.' },
+        { icon: 'tick', title: 'See it first', text: 'Each employee does the work, then shows you what it wants to send or publish.' },
+        { icon: 'chat', title: 'Change it or say no', text: 'Put it in your own words, ask for another version or turn it down.' },
+        { icon: 'phone', title: 'Calls are answered straight away', text: 'Bella picks up by itself and only uses the facts you have given it.' },
       ],
     },
     {
@@ -142,7 +142,7 @@ module.exports = {
       h2: 'Anything that needs you waits in one place.',
       body: [
         'When an employee has something that needs your approval, it appears under "Waiting for your approval" on your phone. A post from Poppy is one example.',
-        'Read it, say yes, or ask for a change. If you would rather an employee did not ask, change its setting. If you have a question, there is a help chat, and a real person can be asked.',
+        'Read it, say yes, or ask for a change. If you have a question, there is a help chat, and a real person can be asked.',
       ],
       bullets: ['One list, on your phone', 'Say yes, or ask for a change', 'A help chat, and a real person if you need one'],
       image: { src: '/img/agents/poppy.webp', tone: '#f04e6e', alt: 'Poppy, the social media manager', say: 'This week&rsquo;s posts are ready. Shall I go ahead?' },
@@ -189,8 +189,9 @@ module.exports = {
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and pick an employee. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
         { q: 'Which employees work today?', a: 'Two work today. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Iris, Ellie, Skye, Bill, Rev, Paige, Finn, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
-        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time. You can also switch an employee to "Asks me first" whenever you like, so it waits for your approval before it does anything.' },
-        { q: 'Will an employee ever act without asking me?', a: 'Only if you choose that. Every employee has a setting called "How much it does alone", with three choices: "Asks me first", "Acts within my limits" and "Acts on its own". Anything that needs a yes waits under "Waiting for your approval" on your phone.' },
+        { q: 'Can I get my money back?', a: 'Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the <a href="/terms/#moneyback">terms</a>.' },
+        { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time, and you can pause an employee whenever you like.' },
+        { q: 'Will an employee ever act without asking me?', a: 'Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by itself, using the facts you have given it. When Bill opens, you can choose to let it send payment reminders by itself.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
         { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],

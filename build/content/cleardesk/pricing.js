@@ -61,7 +61,7 @@ module.exports = {
         included: [
           { icon: 'spark', flo: true, title: ', the brain, built in', text: 'It comes with every plan, and its help and ideas are free.' },
           { icon: 'rocket', title: 'Set up by yourself', text: 'In a few minutes, on your phone or computer.' },
-          { icon: 'shield', title: 'Asks before it acts', text: 'You choose how much each employee does alone.' },
+          { icon: 'shield', title: 'Asks before it acts', text: 'Emails, posts and web pages wait for your yes.' },
           { icon: 'people', title: 'New employees join free', text: 'Each one is added to your plan when it opens.' },
           { icon: 'calendar', title: 'Three ways to pay', text: 'Monthly, every three months or yearly.' },
           { icon: 'chat', title: 'Help chat', text: 'Ask a question any time.' },
@@ -74,7 +74,7 @@ module.exports = {
           { key: 'business', name: 'Business', live: true, faces: ALL_FACES, text: 'For a busy phone and a full calendar.', includes: ['The whole team, with new employees joining as they open', '250 hours of work a month', '5 hours of phone calls a month'], note: 'No setup fee. Cancel any time.', price: { gbp: 119, usd: 155, eur: 139 } },
         ],
         extraLabel: 'One more hour of phone calls',
-        extraPer: 'and only when you choose to add it. Otherwise calls go to your own voicemail',
+        extraPer: 'and only when you choose to add it. Otherwise callers hear a short message and you get a text with their number',
         extra: { gbp: 15, usd: 20, eur: 18 },
       },
     },
@@ -96,7 +96,7 @@ module.exports = {
       image: { src: '/img/flo/flo.webp', alt: 'Flo' },
       h2: 'Everything stays in your hands.',
       items: [
-        { icon: 'shield', title: 'You stay in charge', text: 'Every employee asks before it acts, until you choose otherwise.' },
+        { icon: 'shield', title: 'You stay in charge', text: 'Emails, posts and web pages wait for your yes before they go out.' },
         { icon: 'tick', title: 'No setup fee', text: 'There is nothing to pay before you start.' },
         { icon: 'people', title: 'Change your plan any time', text: 'Move to more hours or fewer whenever you like. Cancel any time.' },
       ],
@@ -115,12 +115,12 @@ module.exports = {
     {
       type: 'faq', kicker: 'Straight answers', h2: 'Questions about pricing.',
       items: [
-        { q: 'What is included in the price?', a: 'Every employee, Flo, your My Flo dashboard and the help chat. There is no setup fee, because you set it up yourself in a few minutes. Every employee asks before it acts, until you choose otherwise.' },
+        { q: 'What is included in the price?', a: 'Every employee, Flo, your My Flo dashboard and the help chat. There is no setup fee, because you set it up yourself in a few minutes. Emails, posts and web pages wait for your yes before they go out.' },
         { q: 'How do the three ways to pay work?', a: 'Monthly is the listed price, paid each month. Every three months is one payment that is 10% less than three monthly payments. Yearly is one payment for ten months, and you use all twelve. Use the switch at the top of the prices to see every amount.' },
         { q: 'What happens at renewal?', a: 'A renewal costs the same as your first payment, whichever way you pay.' },
         { q: 'What is an hour of work?', a: 'Every job counts as a set time, the same for everyone. A social post counts as 30 minutes, an article for your website as two hours and an invoice as 10 minutes. The whole list is in My Flo, so you always know what a job will use. Flo&rsquo;s own help and ideas are free.' },
         { q: 'Why are phone hours separate?', a: 'Calls count by the clock, so they have their own hours. That keeps a busy phone from using up the hours for everything else.' },
-        { q: 'What happens when my hours run out?', a: 'You are never charged for going over. When your phone hours run out, calls go to your own voicemail, or you can choose to add another hour. For other work, you can move to a bigger plan or wait for your hours to start again next month.' },
+        { q: 'What happens when my hours run out?', a: 'You are never charged for going over. When your phone hours run out, callers hear a short message and you get a text with their number, so you can ring them back. Or you can choose to add another hour. For other work, you can move to a bigger plan or wait for your hours to start again next month.' },
         { q: 'What is the difference between the plans?', a: 'Only the hours. Solo has 50 hours of work and one hour of phone calls a month, Team has 100 and two, and Business has 250 and five. The whole team is in every one.' },
         { q: 'Do I pay more when a new employee opens?', a: 'No. Employees marked &ldquo;Coming soon&rdquo; join the plan you are already on, at no extra cost.' },
         { q: 'Do I have to use the whole team?', a: 'No. Switch on the employees you want and leave the rest off. You can switch one on whenever you like.' },
