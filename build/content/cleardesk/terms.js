@@ -78,7 +78,6 @@ const html = `
 <p>We work to keep the service running, but we cannot promise that it will always be available or free of errors. AI can make mistakes. It can mishear a caller, misread an email or get a fact wrong, which is why work waits for your approval. We do not promise particular results, such as a number of leads or a place in search results.</p>
 
 <h2 id="liability">12. Liability</h2>
-<!-- PROPOSED (legal judgement call, owner to confirm): the liability cap at fees paid in the previous 12 months. -->
 <p>Nothing in these terms limits liability that the law does not allow to be limited, including liability for death or personal injury caused by negligence, or for fraud.</p>
 <p>Subject to that, we are not liable for indirect or consequential loss, or for loss of profit or business, and our total liability to you in connection with the service is limited to the fees you paid us in the 12 months before the claim arose.</p>
 
@@ -93,7 +92,6 @@ const html = `
 <p>The latest version is always on this page. If a change matters, we email you at least 30 days before it applies. If you do not agree, you can cancel under section 4.</p>
 
 <h2 id="law">16. Governing law</h2>
-<!-- PROPOSED (legal judgement call, owner to confirm): English law and the courts of England and Wales. -->
 <p>These terms are governed by the law of England and Wales. The courts of England and Wales have exclusive jurisdiction over any dispute arising from them.</p>
 
 <h2 id="contact">17. Contact</h2>
