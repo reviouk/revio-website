@@ -550,11 +550,11 @@ Q: Is the help chat a person? A: No. It is an automated guide. When you want a p
 Q: Can I ask it to change my settings? A: It explains where to find things and what to press. You make the changes yourself in My Flo.
 
 ## Privacy policy. (https://overtoflo.ai/privacy/)
-What Flo does with calls, email, calendars and invoices, who sees them, how long we keep them and how to use your rights. Plain English, no small print.
+What we do with calls, email, calendars, contacts and invoices, who sees them, how long we keep them and how to use your rights. Plain English, no small print.
 The short answers.
 Q: Do you sell my data? A: No. We never sell data and we do not use it for advertising.
 Q: Is my data used to train AI? A: No. AI model providers process content only to sort, summarise and draft for you, under business terms. It is not used to train their models.
-Q: Does Flo send things without asking? A: Not in the supervised first fortnight. After that it sends alone only what you have approved.
+Q: Does anything go out without asking? A: Calls and chats are answered by themselves. Emails, posts and reminders in your name wait for your approval, unless you turn on a setting that lets them go.
 Q: How do I ask for my data to be deleted? A: Email hello@overtoflo.ai. If you are a customer of one of our clients, ask that business and we will help them act on it.
 
 ## Resources. Help guides and practical reading. (https://overtoflo.ai/resources/)
@@ -624,9 +624,10 @@ Q: How often should I post? A: Pick a number you can keep up. Three a week is a 
 Q: Do I need a photo every time? A: Not always, but a real photo from your own work feels personal. Even a quick phone photo will do.
 
 ## Terms of service. (https://overtoflo.ai/terms/)
-What you get, what it costs, what Flo will and will not do, and how to leave. No minimum term, and your accounts and data stay in your name.
+What you get, what it costs, what waits for your approval and how to leave. No minimum term, and your accounts and data stay yours.
 The short answers.
 Q: Is there a contract length? A: No. Cancel any time and it ends at the close of the month you have paid for.
-Q: Who owns my accounts and data? A: You do. Everything stays in your name, and we delete our stored sign-ins when you leave.
-Q: Can Flo sign things or take payments? A: No. It will not take card payments, sign anything, give professional advice or pretend to be a person.
-Q: What if Flo gets something wrong? A: You approve what it sends, especially in the first fortnight. Liability is set out in section 9.
+Q: Who owns my accounts and data? A: You do. Everything stays yours, and we delete our stored sign-ins when you leave.
+Q: Can I get my money back? A: Yes. Email us within 14 days of your first payment and we refund it in full.
+Q: Can the team sign things or take payments? A: No. It will not take card payments, sign a contract, give professional advice or pretend to be a person.
+Q: What if something is wrong? A: Work that goes out in your name waits for your approval, so you can change it first. Liability is set out in section 12.
