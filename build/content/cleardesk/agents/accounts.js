@@ -65,7 +65,7 @@ module.exports = {
         {
           "icon": "tick",
           "title": "Waits for your approval",
-          "text": "You choose how much Bill does alone, from asking first to acting on its own."
+          "text": "Every invoice waits for your yes. You choose whether reminders do too."
         }
       ]
     },
@@ -96,24 +96,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Bill does alone.",
-      "lede": "Bill will not send anything you have not allowed. Start with \"Asks me first\" and see each invoice and reminder before it goes. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "You decide what Bill sends by itself.",
+      "lede": "Every invoice will wait for your yes. For payment reminders you will have a choice, and you can change it any time.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
           "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "text": "Each reminder will wait for you in Approvals."
         },
         {
           "icon": "shield",
           "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "text": "The early, friendly reminders can go by themselves. The rest wait for you."
         },
         {
           "icon": "rocket",
           "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "text": "Reminder emails will go out on time and you will see what was sent."
         }
       ]
     },
@@ -177,7 +177,7 @@ module.exports = {
         },
         {
           "q": "Will the reminders upset my customers?",
-          "a": "They are polite. With \"Asks me first\" you see each one before it goes, so nothing leaves without your approval."
+          "a": "They are polite. Unless you choose otherwise, you see each one before it goes."
         },
         {
           "q": "Does Bill give tax, investment or lending advice?",

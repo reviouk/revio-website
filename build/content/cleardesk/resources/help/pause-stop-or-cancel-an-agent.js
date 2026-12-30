@@ -64,7 +64,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>A paused employee is still paid for. My Flo says so: \"Paused. You are still paying for it until you switch it off.\"</li><li>A switched off employee keeps working until the end of the period you paid for.</li><li>The setting called <strong>How much it does alone</strong> is not a way to stop an employee. It sets whether an employee asks first. Poppy asks before every post for now.</li><li>If you have phone answering, <strong>Pause Bella</strong> and <strong>I'm away</strong> are separate settings for that employee.</li><li>Choose <strong>Change card</strong> to update your card.</li></ul>"
+      "html": "<ul><li>A paused employee is still paid for. My Flo says so: \"Paused. You are still paying for it until you switch it off.\"</li><li>A switched off employee keeps working until the end of the period you paid for.</li><li>You do not have to pause an employee to stop something going out. Emails, posts and web pages wait for your yes.</li><li>If you have phone answering, <strong>Pause Bella</strong> and <strong>I'm away</strong> are separate settings for that employee.</li><li>Choose <strong>Change card</strong> to update your card.</li></ul>"
     },
     {
       "type": "faq",

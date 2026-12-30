@@ -120,24 +120,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Finn does alone.",
-      "lede": "Finn will show you what it wants to publish or send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Nothing is published until you say yes.",
+      "lede": "Finn does the checking and the writing. You decide what goes on your website.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Each article and fix will wait for you in Approvals."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or turn the idea down."
         },
         {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "search",
+          "title": "The checks run by themselves",
+          "text": "Finn will keep checking your website and tell you what it finds."
         }
       ]
     },
@@ -222,11 +222,11 @@ module.exports = {
         },
         {
           "q": "Can I stop it?",
-          "a": "Yes. Move the setting back to \"Asks me first\", or cancel any time."
+          "a": "Yes. You can pause Finn or cancel any time."
         },
         {
           "q": "Will it ask every customer for a review?",
-          "a": "It will ask happy customers after a job. You choose how much it does alone."
+          "a": "It will ask happy customers after a job, once you have said yes."
         }
       ]
     },

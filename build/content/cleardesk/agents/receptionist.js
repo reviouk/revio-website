@@ -159,24 +159,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Bella does alone.",
-      "lede": "Bella answers calls and passes on what it hears. You can tell it you are away, pause it, or change your hours and areas whenever you like. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "You decide what Bella knows and says.",
+      "lede": "Bella answers calls and chats straight away, so nobody is kept waiting. You choose what it can tell them.",
       "cols": 3,
       "items": [
         {
-          "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
-        },
-        {
           "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "title": "Only your facts",
+          "text": "It uses the facts you have given it. If it is not sure, it takes a message for you."
         },
         {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "chat",
+          "title": "Your greeting",
+          "text": "Choose how it says hello, the voice it uses and the questions it asks."
+        },
+        {
+          "icon": "clock",
+          "title": "Pause it any time",
+          "text": "Pause Bella or say you are away, and switch it back on when you like."
         }
       ]
     },

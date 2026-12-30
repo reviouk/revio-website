@@ -106,24 +106,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Rev does alone.",
-      "lede": "Rev reports to you and never writes to your customers. When it hands a follow-up to Skye or an unpaid invoice to Bill, that employee prepares the message and waits. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Nothing is sent until you say yes.",
+      "lede": "Rev watches the numbers and tells you what needs attention. You decide what to do about it.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "When a customer needs a nudge, the message will wait for you in Approvals."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or leave it for another day."
         },
         {
-          "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "icon": "search",
+          "title": "The checks run by themselves",
+          "text": "Rev will keep an eye on your sales and send you a short note each week."
         }
       ]
     },

@@ -107,24 +107,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Skye does alone.",
-      "lede": "Skye will show you what it wants to send, unless you choose to let it act on its own. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "No email goes out until you say yes.",
+      "lede": "Skye finds the people and writes the messages. You decide who hears from you.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Each person and each email will wait for you in Approvals."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or leave someone out."
         },
         {
           "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "title": "Then Skye follows up",
+          "text": "Say yes to a set of emails and Skye will send each one when it is due, and stop when they reply."
         }
       ]
     },
@@ -185,7 +185,7 @@ module.exports = {
         },
         {
           "q": "Does it send emails without asking?",
-          "a": "No. Skye prepares each email and waits for your approval, unless you choose to let it act on its own."
+          "a": "No. Skye prepares each email and waits for your approval."
         },
         {
           "q": "Whose email address does it send from?",

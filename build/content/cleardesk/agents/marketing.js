@@ -130,24 +130,24 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide how much Poppy does alone.",
-      "lede": "Poppy writes. You decide. Each post waits for your approval, and you can change the words or say no. Posting by itself is coming later, one network at a time. The setting is called \"How much it does alone\". Anything that needs a yes appears under \"Waiting for your approval\" on your phone.",
+      "h2": "Nothing is posted until you say yes.",
+      "lede": "Poppy writes. You decide. Each post waits for you in Approvals, on your phone or computer.",
       "cols": 3,
       "items": [
         {
           "icon": "tick",
-          "title": "Asks me first",
-          "text": "It prepares the work and waits. Nothing goes ahead until you say yes."
+          "title": "See it first",
+          "text": "Read each post with its picture idea before anyone else does."
         },
         {
-          "icon": "shield",
-          "title": "Acts within my limits",
-          "text": "It gets on with the routine and asks you about anything outside the limits you set."
+          "icon": "chat",
+          "title": "Change it or say no",
+          "text": "Edit the words yourself, or ask Poppy for another version."
         },
         {
           "icon": "rocket",
-          "title": "Acts on its own",
-          "text": "It does the job and lets you know afterwards."
+          "title": "Then it is ready",
+          "text": "Say yes and the post is ready to go out. Posting by itself is coming later, one network at a time."
         }
       ]
     },
