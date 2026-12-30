@@ -128,7 +128,7 @@ module.exports = {
       ],
     },
     {
-      type: 'tasks', id: 'jobs', tone: 'light', h2: 'Jobs you can hand over.',
+      type: 'tasks', id: 'jobs', tone: 'light', h2: 'Tasks you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in a <a href="/book/">demo</a>.',
       groups: require('../../jobs'),
     },

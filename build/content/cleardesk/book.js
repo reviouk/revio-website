@@ -29,7 +29,7 @@ module.exports = {
     },
     { type: 'booking', own: true, tone: 'wash', kicker: 'The diary', h2: 'Choose a time.', lede: 'Meet us on Microsoft Teams or ask us to ring you.' },
     {
-      type: 'tasks', id: 'jobs', h2: 'Jobs you can hand over.',
+      type: 'tasks', id: 'jobs', h2: 'Tasks you can hand over.',
       lede: 'Pick a part of your business and see who takes care of what. Ask us about any of them in the demo.',
       groups: require('../../jobs'),
     },
