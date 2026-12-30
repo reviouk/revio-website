@@ -42,6 +42,10 @@
   .cd-logo .cd-text { gap: 4px; }
   .cd-logo .cd-mark { width: 40px; height: 40px; }
 }
+/* Three equal white lines (Rob, 30 Dec 2026), with a thumb-sized area round them. */
+.burger.cd-burger { position: relative; }
+.burger.cd-burger::before { content: ''; position: absolute; inset: -11px -7px; }
+.burger.cd-burger i:nth-child(n) { width: 30px; background: #fff; }
 @media (min-width: 861px) { .cd-burger { display: none; } }
 
 /* ---------- footer ---------- */
