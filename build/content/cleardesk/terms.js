@@ -59,6 +59,7 @@ const html = `
 <p>If we give you a phone number for calls to be forwarded to, that number is ours and we take it back when you leave. Your own number never moves.</p>
 <p>If we host a website or a landing page for you, it stays online while you have a plan. Ask us for a copy before you leave, because it comes down when the service ends.</p>
 
+<<<<<<< HEAD
 <h2 id="data">10. Personal data</h2>
 <p>Our <a href="/privacy/">privacy policy</a> says how we handle personal data. This section is the agreement UK data protection law asks us to have with you about your customers' and contacts' data. For that data you are the controller and we are the processor.</p>
 <ul>
@@ -78,6 +79,9 @@ const html = `
 <p>We work to keep the service running, but we cannot promise that it will always be available or free of errors. AI can make mistakes. It can mishear a caller, misread an email or get a fact wrong, which is why work waits for your approval. We do not promise particular results, such as a number of leads or a place in search results.</p>
 
 <h2 id="liability">12. Liability</h2>
+=======
+<h2 id="liability">9. Liability</h2>
+>>>>>>> master
 <p>Nothing in these terms limits liability that the law does not allow to be limited, including liability for death or personal injury caused by negligence, or for fraud.</p>
 <p>Subject to that, we are not liable for indirect or consequential loss, or for loss of profit or business, and our total liability to you in connection with the service is limited to the fees you paid us in the 12 months before the claim arose.</p>
 
@@ -91,7 +95,11 @@ const html = `
 <h2 id="changes">15. Changes to these terms</h2>
 <p>The latest version is always on this page. If a change matters, we email you at least 30 days before it applies. If you do not agree, you can cancel under section 4.</p>
 
+<<<<<<< HEAD
 <h2 id="law">16. Governing law</h2>
+=======
+<h2 id="law">13. Governing law</h2>
+>>>>>>> master
 <p>These terms are governed by the law of England and Wales. The courts of England and Wales have exclusive jurisdiction over any dispute arising from them.</p>
 
 <h2 id="contact">17. Contact</h2>
