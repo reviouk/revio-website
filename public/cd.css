@@ -832,3 +832,6 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 @media (max-width: 760px) { .pr-bundle .desc { min-height: 0; } }
 /* The second half of a headline on its own line, on a computer (Rob, 30 Dec 2026). */
 @media (min-width: 761px) { .cd-page h1 .nl { display: block; } }
+/* Get started in the menu: white words, on a green deep enough to read them (Rob, 30 Dec 2026). */
+.cd-page .cd-topbar .navtalk.btn-mint, .cd-page .cd-drawer .btn.btn-mint { background: #08855a; color: #fff; }
+.cd-page .cd-topbar .navtalk.btn-mint:hover, .cd-page .cd-drawer .btn.btn-mint:hover { background: #0a9566; color: #fff; }

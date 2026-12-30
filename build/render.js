@@ -563,7 +563,7 @@ function render(p) {
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/ai.css">
 ${cd ? '<link rel="stylesheet" href="/cd.css">' : ''}
-<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"${cd ? 'dark' : 'light'}";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+${cd ? '' : '<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>'}
 ${jsonld(p)}
 ${p.headExtra || ''}
 </head>
@@ -575,7 +575,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261230b" defer></script>
+<script src="/partials.js?v=20261230c" defer></script>
 <script src="/ai.js?v=20261229c" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

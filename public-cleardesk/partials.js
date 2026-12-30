@@ -495,10 +495,6 @@
       '<span class="sp"></span><nav class="cd-nav" aria-label="Main">' + menu + links +
       '<a href="' + CD_APP + '">Log in</a></nav>' +
       '<a class="btn btn-mint navtalk" href="' + CD_START + '">Get started</a>' +
-      '<button class="themebtn" type="button" data-theme-toggle aria-label="Switch colour theme">' +
-      '<svg class="moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5"/></svg>' +
-      '<svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>' +
-      '</button>' +
       '<button class="burger cd-burger" type="button" id="revio-burger" aria-label="Open menu" aria-expanded="false">' +
       '<i></i><i></i><i></i></button></header>' +
       '<nav class="drawer cd-drawer" id="revio-drawer" aria-label="Mobile">' +
@@ -511,7 +507,6 @@
       CD_RES.map(function (r) { return '<a href="' + r[0] + '">' + r[1] + '</a>'; }).join('') +
       '<a href="' + CD_APP + '">Log in</a>' +
       '<a class="btn btn-mint" href="' + CD_START + '">Get started</a>' +
-      '<button class="drawer-theme" type="button" data-theme-toggle>Switch light / dark</button>' +
       '</nav></div>';
   }
 
@@ -549,7 +544,8 @@
     var yr = document.getElementById('revio-yr');
     if (yr) yr.textContent = new Date().getFullYear();
 
-    initTheme();
+    /* Over to Flo has one look, with no button to change it (Rob, 30 Dec 2026). */
+    if (!cd) initTheme();
 
     var burger = document.getElementById('revio-burger');
     var drawer = document.getElementById('revio-drawer');
