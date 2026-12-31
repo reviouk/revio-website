@@ -162,7 +162,7 @@ module.exports = {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
-          "text": "Designs and builds a winning website for your business, and keeps improving it every week.",
+          "text": "Designs and builds custom, business-ready websites, and keeps improving them every week.",
           "meta": "See the employee"
         },
         {

@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/website",
   "meetingRows": false,
   "title": "Paige: AI Website Designer for Small Business | Over to Flo",
-  "description": "Paige designs and builds a winning website for your business, changes it when you ask, checks it every week and tells you how to keep improving it.",
+  "description": "Paige designs and builds custom, business-ready websites, changes them when you ask, checks them every week and tells you how to keep improving them.",
   "keywords": [
     "ai website designer small business",
     "small business website uk",
@@ -27,7 +27,7 @@ module.exports = {
   "crumbLabel": "Paige (Website)",
   "badge": "Paige (Website)",
   "h1": "A website you are proud of. <em class=\"mint\">Paige looks after it.</em>",
-  "sub": "Paige designs and builds a winning website for your business. Choose from three designs and ask for any change you like. Paige then checks your website every week and tells you how to keep improving it.",
+  "sub": "Paige designs and builds custom, business-ready websites. Choose from three designs and ask for any change you like. Paige then checks your website every week and tells you how to keep improving it.",
   "ctas": [
     {
       "label": "Get started",

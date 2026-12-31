@@ -49,7 +49,7 @@ module.exports = {
           { key: 'skye', name: 'Skye (Sales rep)', href: '/agents/sales/', status: 'soon', text: 'Will find new customers, write the emails and follow-ups, and book calls in your diary.', price: null },
           { key: 'bill', name: 'Bill (Accounts)', href: '/agents/accounts/', status: 'soon', text: 'Will send an invoice when you text it, then remind the customer.', price: null },
           { key: 'rev', name: 'Rev (Revenue operations)', href: '/agents/revops/', status: 'soon', text: 'Will keep track of every enquiry and quote so you can see where the money is.', price: null },
-          { key: 'paige', name: 'Paige (Website)', href: '/agents/website/', status: 'live', text: 'Designs and builds a winning website for your business, changes it when you ask and keeps improving it every week.', price: null },
+          { key: 'paige', name: 'Paige (Website)', href: '/agents/website/', status: 'live', text: 'Designs and builds custom, business-ready websites, changes them when you ask and keeps improving them every week.', price: null },
           { key: 'finn', name: 'Finn (SEO specialist)', href: '/agents/search/', status: 'live', text: 'Gets your business found on Google and in AI answers. Writes articles for your website and checks whether AI tools mention you.', price: null },
           { key: 'tally', name: 'Tally (Data analyst)', href: '/agents/data/', status: 'soon', text: 'Will tell you what visitors do on your website, with a plain report every Monday.', price: null },
           { key: 'lex', name: 'Lex (Legal)', href: '/agents/legal/', status: 'soon', text: 'Will draft simple agreements and explain contracts in plain English.', price: null },
