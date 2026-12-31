@@ -312,7 +312,7 @@
     var MOVES = { flo: 2350, bella: 3150, iris: 2700, poppy: 2600, ellie: 2650, skye: 2300, bill: 2800, rev: 2500, paige: 2500, finn: 2900, tally: 2950, lex: 2850 }; // how long each one lasts, in milliseconds
     var files = {}, nextStart = 0;
     var move = function (name, base) { // the file, fetched once
-      if (!files[name]) files[name] = fetch(base + 'moves/' + name + '.avif?v=4').then(function (r) { if (!r.ok) throw new Error('no move'); return r.arrayBuffer(); })
+      if (!files[name]) files[name] = fetch(base + 'moves/' + name + '.avif?v=5').then(function (r) { if (!r.ok) throw new Error('no move'); return r.arrayBuffer(); })
         .then(function (b) { return new Blob([b], { type: 'image/avif' }); });
       return files[name];
     };
