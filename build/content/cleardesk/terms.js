@@ -2,7 +2,7 @@ const S = require('../../site');
 const C = S.CLEARDESK;
 
 const html = `
-<p class="updated">Last updated: 30 December 2026</p>
+<p class="updated">Last updated: 31 December 2026</p>
 
 <h2 id="service">1. What the service is</h2>
 <p>Over to Flo is a service run by Lead Signal AI Technologies Limited, a company registered in England and Wales, company number 17361862. Our registered office is 22 The Ridgeway, Flitwick, Bedford, MK45 1DH. Our main office is ${S.ADDRESS}.</p>
@@ -83,6 +83,7 @@ const html = `
 
 <h2 id="thirdparty">13. Services we do not control</h2>
 <p>The team works with services we do not run, such as phone networks, Google, Microsoft, Facebook, Instagram and your invoicing software. Their own terms apply to you, and they can change or stop working with us. If a change affects what the team can do, we tell you and fix it where we reasonably can.</p>
+<p>Over to Flo is provided by us, not by those companies. To the extent the law allows, they give no warranty for Over to Flo and are not liable for it, or for any loss from using it. If something goes wrong with Over to Flo, contact us.</p>
 
 <h2 id="ending">14. When the service ends</h2>
 <p>We disconnect the accounts you connected and delete the stored sign-ins. Your phone line, mailbox, calendar and other accounts stay with you, untouched. We keep or delete other data as set out in the <a href="/privacy/">privacy policy</a>. If you want a copy of your contacts, call summaries or files, ask before your plan ends.</p>

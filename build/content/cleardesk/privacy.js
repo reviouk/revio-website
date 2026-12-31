@@ -104,7 +104,7 @@ const html = `
 <h2 id="ai">6. How we use AI</h2>
 <p>The team uses artificial intelligence. The text needed for each job is processed by AI model providers to sort, summarise, answer and draft. They act for us under business terms that restrict how they use the data.</p>
 <ul>
-<li>Your content is not used to train their models.</li>
+<li>The AI that writes, sorts and answers chats is not trained on your content. Our phone service may use call data to improve its own AI, after names and other identifying details are taken out.</li>
 <li>Answering calls and website chats happens by itself. Work that goes out in the client's name, such as an email, a post or an invoice reminder, waits for the client's approval, unless the client has turned on a setting that lets that kind of work go without asking.</li>
 <li>When the client changes a draft, Flo may keep a short note of the wording they prefer. The client can see and delete these notes in Flo&rsquo;s brain.</li>
 <li>The team does not make decisions that have a legal or similarly significant effect on a person. The client stays in charge.</li>
@@ -325,7 +325,7 @@ module.exports = {
       type: 'faq', tone: 'wash', kicker: 'In short', h2: 'The short answers.',
       items: [
         { q: 'Do you sell my data?', a: 'No. We never sell data and we do not use it for advertising.' },
-        { q: 'Is my data used to train AI?', a: 'No. AI model providers process content only to sort, summarise and draft for you, under business terms. It is not used to train their models.' },
+        { q: 'Is my data used to train AI?', a: 'We do not train AI on your data. Neither do the AI providers that sort, summarise and draft for you, under business terms. Our phone service may use call data to improve its own AI, after names and other identifying details are taken out.' },
         { q: 'Does anything go out without asking?', a: 'Calls and chats are answered by themselves. Emails, posts and reminders in your name wait for your approval, unless you turn on a setting that lets them go.' },
         { q: 'How do I ask for my data to be deleted?', a: `Email <a href="mailto:${S.CLEARDESK.EMAIL}">${S.CLEARDESK.EMAIL}</a>. If you are a customer of one of our clients, ask that business and we will help them act on it.` },
       ],

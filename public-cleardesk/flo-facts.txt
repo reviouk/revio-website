@@ -601,7 +601,7 @@ Q: What if I cannot find the app in the other service? A: Email hello@overtoflo.
 What we do with calls, email, calendars, contacts and invoices, who sees them, how long we keep them and how to use your rights. Plain English, no small print.
 The short answers.
 Q: Do you sell my data? A: No. We never sell data and we do not use it for advertising.
-Q: Is my data used to train AI? A: No. AI model providers process content only to sort, summarise and draft for you, under business terms. It is not used to train their models.
+Q: Is my data used to train AI? A: We do not train AI on your data. Neither do the AI providers that sort, summarise and draft for you, under business terms. Our phone service may use call data to improve its own AI, after names and other identifying details are taken out.
 Q: Does anything go out without asking? A: Calls and chats are answered by themselves. Emails, posts and reminders in your name wait for your approval, unless you turn on a setting that lets them go.
 Q: How do I ask for my data to be deleted? A: Email hello@overtoflo.ai. If you are a customer of one of our clients, ask that business and we will help them act on it.
 
