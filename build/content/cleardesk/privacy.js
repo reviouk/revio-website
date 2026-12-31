@@ -6,7 +6,7 @@ const S = require('../../site');
    published privacy page. No ICO registration number is published, so none is given. */
 /* Said only while Google Analytics is switched on (build/site.js), so it stays true. */
 const ga = S.CLEARDESK.GA_ID;
-const updated = (ga && S.CLEARDESK.GA_PRIVACY_DATE) || '30 December 2026';
+const updated = (ga && S.CLEARDESK.GA_PRIVACY_DATE) || '31 December 2026';
 const analytics = !ga ? '' : `<h2 id="website-analytics">17. Google Analytics on our website</h2>
 <p>This section is about visitors to our own website, overtoflo.ai. We use Google Analytics to see which pages help. Google is our supplier for this.</p>
 <ul>
@@ -132,7 +132,7 @@ const html = `
 <ul>
 <li>sorting and labelling the inbox, and filing email away if the client switches that on;</li>
 <li>drafting replies and follow ups, and sending the ones the client approves;</li>
-<li>if the client uses Skye (Sales rep), sending the sales emails they approve and reading the replies to them;</li>
+<li>if the client uses Skye (Sales rep), reading replies and sending the answers they approve. From a Google account, Skye only writes to people who have already been in touch with the client or agreed to hear from them;</li>
 <li>learning how the client writes from emails they have sent, so drafts sound like them;</li>
 <li>showing the day's meetings, finding free times and making the bookings the client approves;</li>
 <li>if the client switches on the note taker, finding the meeting links in their diary;</li>
@@ -145,13 +145,19 @@ const html = `
 <li>The sign-in keys, encrypted.</li>
 <li>For each email we sort, its ID, label and time. We also keep short encrypted notes on the client's writing style and contacts, and an encrypted morning summary.</li>
 <li>A draft waiting for approval holds an extract of the message it answers, which we wipe once it is decided.</li>
-<li>For sales emails: who was written to, the words the client approved, whether each was sent, and encrypted extracts of replies.</li>
+<li>For Skye's emails: who was written to, the words the client approved, whether each was sent, and encrypted extracts of replies.</li>
 <li>Details of meetings the note taker is to join, encrypted, and the notes from them.</li>
 <li>Files picked from Drive, in Flo&rsquo;s brain until they delete them.</li>
 <li>The figures in the weekly visitor report, with that report.</li>
 </ul>
 <h3>Google data and AI</h3>
-<p>To sort, summarise and draft, the text needed for that one job is sent to an AI model provider working for us under written terms. It is not used to train AI models.</p>
+<p>What is needed for one job, and no more, goes to companies working for us under written terms:</p>
+<ul>
+<li><strong>An AI model provider</strong>, to sort, summarise, answer and draft.</li>
+<li><strong>An AI picture provider</strong>, when a picture is made for a post or a page. It gets a short description and some of the words the picture goes with, which may draw on a Drive file the client added. It does not get emails, diary events or Analytics figures.</li>
+<li><strong>A meeting notes provider</strong>, if the client switches on the note taker. It gets the meeting link from the diary, joins the meeting and makes the transcript.</li>
+</ul>
+<p>Google data is not used to train AI models. Our hosting company stores the data we keep.</p>
 <h3>What we do not do</h3>
 <ul>
 <li>We do not sell Google user data.</li>
@@ -176,7 +182,7 @@ const html = `
 <li>in OneDrive, the folders the client opens in our file list and the files they pick. The permission Microsoft gives lets us read files. We copy only the ones picked.</li>
 </ul>
 <h3>How we use it and what we keep</h3>
-<p>We use it for the same features as <a href="#google">Google data</a>: sorting the inbox, drafting and sending the emails the client approves, reading replies, finding free time and booking, and letting the client's team use the files picked. We keep the same things, for the same length of time.</p>
+<p>We use it for the same features as <a href="#google">Google data</a>: sorting the inbox, drafting and sending the emails the client approves (including Skye's sales emails), reading replies, finding free time and booking, and letting the client's team use the files picked. We keep the same things, for the same length of time.</p>
 <p>We do not sell this data, use it for advertising or use it to train generalised AI or machine learning models. Our staff do not read it unless the user gives permission for support, it is needed for security, or the law requires it.</p>
 <h3>Disconnecting</h3>
 <p>The client can disconnect at any time in My Flo. We then delete the stored sign-in keys, unless another employee the client set up still uses the same inbox. Microsoft keeps its own record that the client allowed Over to Flo, so remove that too in the Microsoft account. The <a href="/help/#email">help page</a> has the steps.</p>
@@ -241,7 +247,7 @@ const html = `
 <li><strong>Hosting and storage</strong> for the Over to Flo app and its data.</li>
 <li><strong>Telephony</strong>, to carry calls and send text messages.</li>
 <li><strong>Voice</strong>, to turn speech into text and text into speech.</li>
-<li><strong>AI model providers</strong>, to sort, summarise and draft.</li>
+<li><strong>AI model providers</strong>, to sort, summarise and draft, and to make pictures.</li>
 <li><strong>Email sending</strong>, for sign-in codes, account emails and the marketing emails a client approves.</li>
 <li><strong>Card payments</strong>, to take the client's monthly payment. The card details go to the payment company, not to us.</li>
 <li><strong>Meeting notes</strong>, if the client uses the note taker, to join the meeting and write the transcript.</li>

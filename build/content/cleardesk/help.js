@@ -29,8 +29,8 @@ const html = `
 </ul>
 
 <h2 id="email">Email and diary: Google and Microsoft</h2>
-<p><strong>Where to press.</strong> Open My team, then Iris (Personal assistant), and choose Google or Microsoft under "Connect your inbox and diary". For sales emails, open Skye (Sales rep) and connect the inbox they should come from.</p>
-<p><strong>What it lets them do.</strong> Iris sorts your inbox, drafts replies, follows up and looks after your diary. Skye sends the emails you approve from your own address and reads the replies. Nothing is sent without your yes.</p>
+<p><strong>Where to press.</strong> Open My team, then Iris (Personal assistant), and choose Google or Microsoft under "Connect your inbox and diary". For sales emails, open Skye (Sales rep) and connect an Outlook inbox. Google does not allow emails to people who have never been in touch with you to be sent this way from Gmail.</p>
+<p><strong>What it lets them do.</strong> Iris sorts your inbox, drafts replies, follows up and looks after your diary. Skye sends the sales emails you approve from your own Outlook address and reads the replies. Nothing is sent without your yes.</p>
 <p><strong>What permission is asked, and why.</strong></p>
 <ul>
 <li>Your name and email address, to show which account is connected.</li>

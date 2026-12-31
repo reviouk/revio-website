@@ -381,10 +381,10 @@ Q: Do I need any other software? A: No. To begin with, Rev will work from a list
 Q: Is the forecast a promise? A: No. It is an estimate made from your own figures.
 
 ## New customers, found for you. Skye finds them and follows up. (https://overtoflo.ai/agents/sales/)
-Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.
+Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.
 What Skye will do for you.
 - Finds the right customers: Will find businesses that match the customers you describe, and show you why each one fits.
-- Writes the first email: Will write a short, personal first email that sounds like you, sent from your own inbox.
+- Writes the first email: Will write a short, personal first email that sounds like you.
 - Follows up for you: Will send polite follow-ups a few days apart, and stop as soon as someone replies.
 - Reads the replies: Will sort the replies, answer the simple questions and tell you who is keen.
 - Books the call: Will offer times and put the call in your diary when someone wants to talk.
@@ -403,7 +403,7 @@ Skye suits a business that sells to other businesses. It also suits a person in 
 Questions about Skye.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Skye will join the plan you are on at no extra cost.
 Q: Does it send emails without asking? A: No. Skye will prepare each email and wait for your approval.
-Q: Whose email address does it send from? A: Yours. Skye will send from your own inbox, so replies come straight back to you.
+Q: Whose email address does it send from? A: Yours, if you use Outlook, so replies come straight back to you. With Gmail, Skye will write to people who have already been in touch. Google does not allow first emails to anyone else, so you will send those yourself.
 Q: Does it follow the rules on business email? A: Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again.
 Q: Does it use LinkedIn? A: Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands.
 Q: Does it cold call? A: No. Skye will write, follow up and book calls. You make the call.

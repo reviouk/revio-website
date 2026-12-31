@@ -83,7 +83,7 @@ module.exports = {
           mock: { kind: 'draft', title: 'Inbox', rows: [['Alex (sample)', 'Can you do Thursday?', 'Draft ready']], text: 'Hi Alex, Thursday works. Does the morning suit you?', foot: 'Waiting for you to check and send' } },
         { face: 'skye', name: 'Skye', href: '/agents/sales/', soon: true,
           say: 'Skye, find me new leads and follow them up.',
-          line: 'Skye (Sales rep) does your lead generation. It finds businesses that fit, emails them from your own inbox and books calls in your diary.',
+          line: 'Skye (Sales rep) does your lead generation. It finds businesses that fit, writes to them and books calls in your diary.',
           phone: { role: 'Sales rep', title: 'Follow-ups due', cards: [
             { rows: [['Sample Cafe', 'Replied. Call booked'], ['Example Studio', 'First email. Needs your approval'], ['Demo Lettings', 'No reply yet. Follow-up next']] },
             { top: 'For Example Studio', text: 'Hello, would a short call this week suit you?', buttons: ['Approve', 'Ask for a change'] },

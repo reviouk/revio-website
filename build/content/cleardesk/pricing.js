@@ -46,7 +46,7 @@ module.exports = {
           { key: 'iris', name: 'Iris (Personal assistant)', href: '/agents/personal-assistant/', status: 'soon', text: 'Will sort your inbox, draft replies for you to check and send, and keep your diary.', price: null },
           { key: 'poppy', name: 'Poppy (Social media manager)', href: '/agents/marketing/', status: 'live', text: 'Writes a week of social posts every Monday in your voice.', price: null },
           { key: 'ellie', name: 'Ellie (Email marketing manager)', href: '/agents/email/', status: 'live', text: 'Writes short sets of emails to your own contacts, and sends each one on its day.', price: null },
-          { key: 'skye', name: 'Skye (Sales rep)', href: '/agents/sales/', status: 'soon', text: 'Will find new customers, email and follow up from your inbox, and book calls in your diary.', price: null },
+          { key: 'skye', name: 'Skye (Sales rep)', href: '/agents/sales/', status: 'soon', text: 'Will find new customers, write the emails and follow-ups, and book calls in your diary.', price: null },
           { key: 'bill', name: 'Bill (Accounts)', href: '/agents/accounts/', status: 'soon', text: 'Will send an invoice when you text it, then remind the customer.', price: null },
           { key: 'rev', name: 'Rev (Revenue operations)', href: '/agents/revops/', status: 'soon', text: 'Will keep track of every enquiry and quote so you can see where the money is.', price: null },
           { key: 'paige', name: 'Paige (Website)', href: '/agents/website/', status: 'live', text: 'Checks your website every week, designs new pages and changes them when you ask.', price: null },

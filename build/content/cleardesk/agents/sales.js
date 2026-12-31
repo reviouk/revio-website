@@ -3,11 +3,11 @@ module.exports = {
   "slug": "cleardesk/agents/sales",
   "meetingRows": false,
   "title": "Skye: AI Sales Rep That Finds New Leads | Over to Flo",
-  "description": "Coming soon: Skye will find the customers you want, write the first email and the follow-ups from your own inbox, read the replies and book calls in your diary.",
+  "description": "Coming soon: Skye will find the customers you want, write the first email and the follow-ups, read the replies and book calls in your diary.",
   "keywords": [
     "ai sales agent",
     "ai lead generation small business",
-    "ai cold email follow up",
+    "ai sales email follow up",
     "ai sdr uk",
     "ai sales assistant for small business",
     "ai sales rep for small business"
@@ -23,7 +23,7 @@ module.exports = {
   "crumbLabel": "Skye (Sales rep)",
   "badge": "Coming soon: Skye (Sales rep)",
   "h1": "New customers, found for you. <em class=\"mint\">Skye finds them and follows up.</em>",
-  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up from your own inbox, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.",
   "ctas": [
     {
       "label": "Tell me when it is ready",
@@ -38,7 +38,7 @@ module.exports = {
   ],
   "heroProof": [
     "Finds the customers you want",
-    "Emails and follows up from your inbox",
+    "Writes the emails and follow-ups",
     "Books calls in your diary"
   ],
   "sections": [
@@ -56,7 +56,7 @@ module.exports = {
         {
           "icon": "mail",
           "title": "Writes the first email",
-          "text": "Will write a short, personal first email that sounds like you, sent from your own inbox."
+          "text": "Will write a short, personal first email that sounds like you."
         },
         {
           "icon": "clock",
@@ -193,7 +193,7 @@ module.exports = {
         },
         {
           "q": "Whose email address does it send from?",
-          "a": "Yours. Skye will send from your own inbox, so replies come straight back to you."
+          "a": "Yours, if you use Outlook, so replies come straight back to you. With Gmail, Skye will write to people who have already been in touch. Google does not allow first emails to anyone else, so you will send those yourself."
         },
         {
           "q": "Does it follow the rules on business email?",
