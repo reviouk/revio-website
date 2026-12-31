@@ -8,9 +8,9 @@ module.exports = {
   keywords: ['ai employees for business', 'ai employees for small business', 'ai receptionist uk', 'ai assistant for small business', 'ai social media manager for small business', 'ai phone answering service', 'ai agents for small business uk', 'ai assistant you set up yourself', 'over to flo', 'ai phone answering', 'ai social media posts small business', 'ai agents for sole traders', 'ai lead generation for small business', 'ai sales agent uk', 'leadsignal'],
   art: 'clock',
   heroClass: 'cd-hero-tall', // a taller hero on the home page only (Rob, 28 Dec 2026)
-  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. What needs doing?' },
+  heroImage: { src: '/img/flo/flo.webp', alt: 'Flo, the brain behind your team of AI employees', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. Hand over your tasks.' },
   heroCarousel: [ // Flo, then every agent in the menu's order, one at a time (Rob, 28 Dec 2026)
-    { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. What needs doing?', tone: '#7c5cff' },
+    { face: 'flo', src: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. Hand over your tasks.', tone: '#7c5cff' },
     { face: 'bella', name: 'Bella', role: 'Receptionist', say: 'I answer your calls and your website chat.', href: '/agents/receptionist/', tone: '#9b4f86' },
     { face: 'iris', name: 'Iris', role: 'Personal assistant', say: 'I will sort your inbox and draft your replies.', href: '/agents/personal-assistant/', soon: true, tone: '#6cc24a' },
     { face: 'poppy', name: 'Poppy', role: 'Social media manager', say: 'I write your posts for the week.', href: '/agents/marketing/', tone: '#ff4f8b' },

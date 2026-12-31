@@ -8,7 +8,7 @@ module.exports = {
   description: 'Flo gets to know your business, sends a short brief every morning, suggests what to do next and turns your ideas into a plan. Included with every employee.',
   keywords: ['ai business assistant', 'ai daily brief', 'ai employees for business', 'ai business planner', 'small business daily summary'],
   art: 'chat',
-  heroImage: { src: '/img/flo/flo.webp', tone: '#7c5cff', alt: 'Flo, the brain behind your team', say: 'Hi, I&rsquo;m Flo. Here is what your team did yesterday.' },
+  heroImage: { src: '/img/flo/flo.webp', tone: '#7c5cff', alt: 'Flo, the brain behind your team', say: 'Hi, I&rsquo;m Flo. Let&rsquo;s save you some time. Hand over your tasks.' },
   crumbs: [{ label: 'The employees', href: '/#agents' }],
   crumbLabel: 'Flo',
   badge: 'Flo',
