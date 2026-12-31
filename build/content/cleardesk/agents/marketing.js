@@ -177,14 +177,14 @@ module.exports = {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
-          "text": "Plans how you get found in search and writes the articles.",
+          "text": "Gets your business found on Google and in AI answers, and writes articles for your website.",
           "meta": "See the employee"
         },
         {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
-          "text": "Writes short sets of emails that sound like you.",
+          "text": "Writes your marketing emails and sequences, and nurtures your leads until they are ready to buy.",
           "meta": "See the employee"
         },
         {

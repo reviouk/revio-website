@@ -52,9 +52,9 @@ module.exports = {
       ],
       outgoing: [
         { face: 'iris', tone: '#6cc24a', href: '/agents/personal-assistant/', title: 'Iris (Personal assistant)', text: 'Inbox, replies and diary. Coming soon' },
-        { face: 'ellie', tone: '#ff5a6e', href: '/agents/email/', title: 'Ellie (Email marketing manager)', text: 'Emails written and sent on the right day' },
-        { face: 'paige', tone: '#22c3c9', href: '/agents/website/', title: 'Paige (Website)', text: 'Weekly website checks and new designs' },
-        { face: 'finn', tone: '#ff8a3d', href: '/agents/search/', title: 'Finn (SEO specialist)', text: 'Found in search and AI answers' },
+        { face: 'ellie', tone: '#ff5a6e', href: '/agents/email/', title: 'Ellie (Email marketing manager)', text: 'Emails that get your leads ready to buy' },
+        { face: 'paige', tone: '#22c3c9', href: '/agents/website/', title: 'Paige (Website)', text: 'A winning website that keeps improving' },
+        { face: 'finn', tone: '#ff8a3d', href: '/agents/search/', title: 'Finn (SEO specialist)', text: 'Gets your business found on Google' },
         { face: 'tally', tone: '#4aa3ff', href: '/agents/data/', title: 'Tally (Data analyst)', text: 'A plain report every Monday. Coming soon' },
         { face: 'lex', tone: '#8b9bff', href: '/agents/legal/', title: 'Lex (Legal)', text: 'Simple agreements drafted. Coming soon' },
       ],
@@ -105,7 +105,7 @@ module.exports = {
           mock: { kind: 'checks', title: 'Weekly check', checks: [['AI tools can read your website'], ['Your phone and area are shown'], ['Questions as headings', 'To fix'], ['Sitemap found'], ['Next article written', 'To read']] } },
         { face: 'paige', name: 'Paige', href: '/agents/website/',
           say: 'Paige, give my website a new look.',
-          line: 'Paige (Website) designs new pages, changes them when you ask, and checks your website every week.',
+          line: 'Paige (Website) designs and builds a winning website for your business, changes it when you ask and keeps improving it every week.',
           mock: { kind: 'site', title: 'Design 2 of 3', address: 'yourname.co.uk', pages: ['Home', 'Services', 'Prices', 'Contact'], buttons: ['Use this one', 'Ask for a change'] } },
       ],
       row: [
@@ -190,7 +190,7 @@ module.exports = {
       items: [
         { q: 'What is Over to Flo?', a: 'Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.' },
         { q: 'Do I need to be technical?', a: 'No. You sign up, tell Flo about yourself, and choose who to start with. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.' },
-        { q: 'Which employees can I start with?', a: 'Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes short sets of emails to your own contacts. Paige checks your website every week and designs new pages. Finn plans how you get found in search and writes the articles. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.' },
+        { q: 'Which employees can I start with?', a: 'Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Paige designs and builds a winning website for your business, and keeps improving it every week. Finn gets your business found on Google and in AI answers, and writes articles for your website. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.' },
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I get my money back?', a: 'Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the <a href="/terms/#moneyback">terms</a>.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time, and you can pause an employee whenever you like.' },

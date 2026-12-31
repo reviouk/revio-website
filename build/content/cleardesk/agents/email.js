@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/email",
   "meetingRows": false,
   "title": "Ellie: AI Email Marketing Manager | Over to Flo",
-  "description": "Ellie writes short sets of emails in your voice, for new leads, quiet quotes and past customers. You approve them, and each one goes out on its day.",
+  "description": "Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Nothing goes out until you approve it.",
   "keywords": [
     "ai email marketing",
     "email marketing for small business",
@@ -27,7 +27,7 @@ module.exports = {
   "crumbLabel": "Ellie (Email marketing manager)",
   "badge": "Ellie (Email marketing manager)",
   "h1": "Stay top of mind. <em class=\"mint\">Ellie writes the emails.</em>",
-  "sub": "Ellie writes short sets of emails to your own contacts, in your own voice. Say yes to a set and each email goes out on its day. Change the words, change the days, or say no.",
+  "sub": "Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Every email sounds like you and goes only to your own contacts. Approve a sequence and each email goes out on its day.",
   "ctas": [
     {
       "label": "Get started",
@@ -165,7 +165,7 @@ module.exports = {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
-          "text": "Plans how you get found in search and writes the articles.",
+          "text": "Gets your business found on Google and in AI answers, and writes articles for your website.",
           "meta": "See the employee"
         },
         {

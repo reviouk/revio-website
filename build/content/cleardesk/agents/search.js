@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/search",
   "meetingRows": false,
   "title": "Finn: AI SEO Specialist for Small Business | Over to Flo",
-  "description": "Finn plans how your business gets found in search and AI answers, writes articles for your website and checks every week whether AI tools mention you.",
+  "description": "Finn gets your business found on Google and in AI answers. It writes articles for your website and checks every week whether AI tools mention you.",
   "keywords": [
     "ai seo specialist small business",
     "ai seo tool uk",
@@ -162,7 +162,7 @@ module.exports = {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
-          "text": "Checks your website every week and designs new pages.",
+          "text": "Designs and builds a winning website for your business, and keeps improving it every week.",
           "meta": "See the employee"
         },
         {
@@ -176,7 +176,7 @@ module.exports = {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
-          "text": "Writes short sets of emails that sound like you.",
+          "text": "Writes your marketing emails and sequences, and nurtures your leads until they are ready to buy.",
           "meta": "See the employee"
         }
       ]

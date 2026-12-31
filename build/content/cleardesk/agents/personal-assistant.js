@@ -165,7 +165,7 @@ module.exports = {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
-          "text": "Writes short sets of emails that sound like you.",
+          "text": "Writes your marketing emails and sequences, and nurtures your leads until they are ready to buy.",
           "meta": "See the employee"
         },
         {

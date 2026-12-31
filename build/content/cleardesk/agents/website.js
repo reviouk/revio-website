@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/website",
   "meetingRows": false,
   "title": "Paige: AI Website Designer for Small Business | Over to Flo",
-  "description": "Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages, then changes them by chat.",
+  "description": "Paige designs and builds a winning website for your business, changes it when you ask, checks it every week and tells you how to keep improving it.",
   "keywords": [
     "ai website designer small business",
     "small business website uk",
@@ -27,7 +27,7 @@ module.exports = {
   "crumbLabel": "Paige (Website)",
   "badge": "Paige (Website)",
   "h1": "A website you are proud of. <em class=\"mint\">Paige looks after it.</em>",
-  "sub": "Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages for you to choose from, then changes the one you like until it is right.",
+  "sub": "Paige designs and builds a winning website for your business. Choose from three designs and ask for any change you like. Paige then checks your website every week and tells you how to keep improving it.",
   "ctas": [
     {
       "label": "Get started",
@@ -53,24 +53,24 @@ module.exports = {
       "cols": 2,
       "items": [
         {
+          "icon": "globe",
+          "title": "Designs and builds your website",
+          "text": "Three different looks for your home page, with pages for your services, prices and contact details."
+        },
+        {
+          "icon": "chat",
+          "title": "Changes it when you ask",
+          "text": "Say it in your own words, such as &ldquo;make the headline shorter&rdquo; or &ldquo;lead with the prices&rdquo;."
+        },
+        {
           "icon": "audit",
           "title": "Checks your website every week",
           "text": "Looks for links that do not open, details that are missing and pages that are hard to use."
         },
         {
           "icon": "repair",
-          "title": "Tells you what to fix",
+          "title": "Keeps improving it",
           "text": "Up to three clear suggestions a week, each with what to do about it."
-        },
-        {
-          "icon": "globe",
-          "title": "Designs new pages",
-          "text": "Three different looks for your home page, with pages for your services, prices and contact details."
-        },
-        {
-          "icon": "chat",
-          "title": "Changes them when you ask",
-          "text": "Say it in your own words, such as &ldquo;make the headline shorter&rdquo; or &ldquo;lead with the prices&rdquo;."
         }
       ]
     },
@@ -148,7 +148,7 @@ module.exports = {
           "href": "/agents/search/",
           "icon": "search",
           "title": "Finn (SEO specialist)",
-          "text": "Plans how you get found in search and writes the articles.",
+          "text": "Gets your business found on Google and in AI answers, and writes articles for your website.",
           "meta": "See the employee"
         },
         {
@@ -162,7 +162,7 @@ module.exports = {
           "href": "/agents/email/",
           "icon": "mail",
           "title": "Ellie (Email marketing manager)",
-          "text": "Writes short sets of emails that sound like you.",
+          "text": "Writes your marketing emails and sequences, and nurtures your leads until they are ready to buy.",
           "meta": "See the employee"
         }
       ]

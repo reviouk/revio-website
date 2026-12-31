@@ -30,7 +30,7 @@ You see all of it before you are asked for your contact details. Look first, the
 Questions people ask before they start.
 Q: What is Over to Flo? A: Over to Flo is a team of AI employees. Each one takes a job off your hands, such as answering your missed calls or writing your social posts. You get the whole team in one plan, set it up yourself in a few minutes, and stay in charge from your phone.
 Q: Do I need to be technical? A: No. You sign up, tell Flo about yourself, and choose who to start with. Flo can read your website so you do not have to type it all out. If you get stuck, there is a help chat, and a real person can be asked.
-Q: Which employees can I start with? A: Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes short sets of emails to your own contacts. Paige checks your website every week and designs new pages. Finn plans how you get found in search and writes the articles. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.
+Q: Which employees can I start with? A: Bella, Poppy, Ellie, Paige and Finn. Bella answers your missed calls on your existing number and texts you a summary, and answers the chat on your website. Poppy writes a week of social posts every Monday in your voice. Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Paige designs and builds a winning website for your business, and keeps improving it every week. Finn gets your business found on Google and in AI answers, and writes articles for your website. Iris, Skye, Bill, Rev, Tally, Lex and Roberto are coming soon.
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 Q: Can I get my money back? A: Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the terms.
 Q: Can I stop whenever I want? A: Yes. You can cancel any time, and you can pause an employee whenever you like.
@@ -144,7 +144,7 @@ Q: Does Tally change my website? A: Only to add the tracking code. It will not c
 Q: How is it different from Finn? A: Finn plans and writes what helps people find you. Tally will show what visitors do once they arrive.
 
 ## Stay top of mind. Ellie writes the emails. (https://overtoflo.ai/agents/email/)
-Ellie writes short sets of emails to your own contacts, in your own voice. Say yes to a set and each email goes out on its day. Change the words, change the days, or say no.
+Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Every email sounds like you and goes only to your own contacts. Approve a sequence and each email goes out on its day.
 What Ellie does for you.
 - Welcomes new leads: Three friendly emails for someone who has just got in touch.
 - Follows up a quiet quote: A gentle nudge when you have not heard back, with no pressure.
@@ -442,12 +442,12 @@ Q: How is it different from Paige? A: Finn helps people find your website. Paige
 Q: Can I stop it? A: Yes. Pause Finn, or cancel any time.
 
 ## A website you are proud of. Paige looks after it. (https://overtoflo.ai/agents/website/)
-Paige checks your website every week and tells you what to fix. Ask for a new look and it designs three home pages for you to choose from, then changes the one you like until it is right.
+Paige designs and builds a winning website for your business. Choose from three designs and ask for any change you like. Paige then checks your website every week and tells you how to keep improving it.
 What Paige does for you.
+- Designs and builds your website: Three different looks for your home page, with pages for your services, prices and contact details.
+- Changes it when you ask: Say it in your own words, such as "make the headline shorter" or "lead with the prices".
 - Checks your website every week: Looks for links that do not open, details that are missing and pages that are hard to use.
-- Tells you what to fix: Up to three clear suggestions a week, each with what to do about it.
-- Designs new pages: Three different looks for your home page, with pages for your services, prices and contact details.
-- Changes them when you ask: Say it in your own words, such as "make the headline shorter" or "lead with the prices".
+- Keeps improving it: Up to three clear suggestions a week, each with what to do about it.
 How it works.
 - Sign up and tell Flo about you: You set it up yourself. Paige reads the website you have now.
 - See what Paige thinks: A short review of your website, in plain English.
