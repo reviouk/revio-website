@@ -568,7 +568,7 @@ function render(p) {
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900${cd ? '&family=Poppins:wght@500;600;700;800' : ''}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/ai.css">
-${cd ? '<link rel="preload" as="image" type="image/webp" href="/img/cleardesk/logo-mask.webp?v=1">\n<link rel="stylesheet" href="/cd.css">' : ''}
+${cd ? '<link rel="stylesheet" href="/cd.css">' : ''}
 ${cd ? '' : '<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>'}
 ${jsonld(p)}
 ${p.headExtra || ''}
