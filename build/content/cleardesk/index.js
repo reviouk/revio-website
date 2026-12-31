@@ -26,7 +26,9 @@ module.exports = {
   ],
 
   badge: 'Over to Flo by LeadSignal',
-  h1: 'Hand it over. <em class="mint">Over to Flo.</em>',
+  /* The words people search for lead; Rob's line, the one for ads, sits under them (31 Dec 2026). */
+  h1: 'AI Employees <em class="mint">for Your Business</em>',
+  heroLine: 'Hand it over. Over to Flo.',
   sub: 'Over to Flo is a team of AI employees that takes the everyday jobs of running a business off your hands, so your time goes on the work you love. Get the whole team, set it up in minutes and stay in charge from your phone.',
   ctas: [
     { label: 'Get started', href: '/book/', style: 'mint' },

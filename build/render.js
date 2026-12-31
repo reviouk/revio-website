@@ -448,7 +448,7 @@ function hero(p) {
     `<aside class="ai-hero-side ai-hero-art" aria-hidden="true">${art(p.art || 'network')}</aside>`;
   /* A short, centred top for a page whose content should start straight away (pricing). */
   if (p.heroCompact) return `<div class="page-hero ai-hero ai-hero-compact"><div class="wrap"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1><p class="sub">${rich(p.sub)}</p>${proof}</div></div></div>`;
-  return `<div class="page-hero ai-hero${p.heroClass ? ' ' + esc(p.heroClass) : ''}"><div class="wrap ai-hero-grid"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1>` +
+  return `<div class="page-hero ai-hero${p.heroClass ? ' ' + esc(p.heroClass) : ''}"><div class="wrap ai-hero-grid"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1>${p.heroLine ? `<p class="cd-hero-line">${rich(p.heroLine)}</p>` : ''}` +
     `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div></div>`;
 }
 
@@ -557,11 +557,11 @@ function render(p) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=5' : '/assets/og/default.png')}">${!p.image && cd ? `\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${p.picture ? esc(p.picture.alt) : 'Over to Flo: hand it over to your AI employees'}">` : ''}
+<meta property="og:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=6' : '/assets/og/default.png')}">${!p.image && cd ? `\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${p.picture ? esc(p.picture.alt) : 'Over to Flo: hand it over to your AI employees'}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=5' : '/assets/og/default.png')}">
+<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=6' : '/assets/og/default.png')}">
 <link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg?v=3' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png?v=3">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -581,7 +581,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261230e" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
+<script src="/partials.js?v=20261231a" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
 <script src="/ai.js?v=20261230b" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

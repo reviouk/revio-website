@@ -876,3 +876,7 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 .prose ul.jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
 .prose ul.jump a { display: inline-block; padding: 8px 0; }
 .prose h2[id] { scroll-margin-top: 96px; }
+
+/* Home page: the heading is longer than the old line, so it is a little smaller and stays on two lines; Rob's line follows it. */
+.cd-page .cd-hero-line { margin: 18px 0 0; color: var(--ink); font-size: clamp(22px, 2.1vw, 30px); line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
+@media (min-width: 961px) { .cd-page .cd-hero-tall h1 { font-size: clamp(40px, 4.55vw, 70px); } }
