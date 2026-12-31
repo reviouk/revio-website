@@ -889,3 +889,11 @@ button.bk-day[aria-pressed="true"] { background: #5862ff; color: #fff; }
 /* Home page: the heading is longer than the old line, so it is a little smaller and stays on two lines; Rob's line follows it. */
 .cd-page .cd-hero-line { margin: 18px 0 0; color: var(--ink); font-size: clamp(22px, 2.1vw, 30px); line-height: 1.25; font-weight: 700; letter-spacing: -.01em; }
 @media (min-width: 961px) { .cd-page .cd-hero-tall h1 { font-size: clamp(40px, 4.55vw, 70px); } }
+
+/* Employee pages: a bigger picture, and the speech bubble under it, so the logo on the outfit is never covered or faded (Rob, 31 Dec 2026).
+   The home page slider keeps its own layout. */
+.cd-page .ai-hero-side > .flo-fig { aspect-ratio: auto; display: flex; flex-direction: column; align-items: center; }
+.cd-page .ai-hero-side > .flo-fig img { -webkit-mask-image: linear-gradient(#000 91%, transparent 100%); mask-image: linear-gradient(#000 91%, transparent 100%); }
+.cd-page .ai-hero-side > .flo-fig .flo-say { position: relative; left: auto; bottom: auto; width: fit-content; max-width: 86%; margin-top: -4%; }
+@media (min-width: 961px) { .cd-page .ai-hero-side > .flo-fig { width: min(100%, 520px); } }
+@media (max-width: 960px) { .cd-page .ai-hero-side > .flo-fig { width: min(100%, 340px); } }
