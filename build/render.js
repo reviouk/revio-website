@@ -557,18 +557,18 @@ function render(p) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=6' : '/assets/og/default.png')}">${!p.image && cd ? `\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${p.picture ? esc(p.picture.alt) : 'Over to Flo: hand it over to your AI employees'}">` : ''}
+<meta property="og:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=7' : '/assets/og/default.png')}">${!p.image && cd ? `\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="${p.picture ? esc(p.picture.alt) : 'Over to Flo: hand it over to your AI employees'}">` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=6' : '/assets/og/default.png')}">
+<meta name="twitter:image" content="${SITE.ORIGIN}${p.image || (p.picture ? `/img/blog/${p.picture.name}-share.jpg` : '') || (cd ? '/img/cleardesk/og.jpg?v=7' : '/assets/og/default.png')}">
 <link rel="icon" type="image/svg+xml" href="${cd ? '/img/cleardesk/favicon.svg?v=3' : '/favicon.svg'}">${cd ? '\n<link rel="apple-touch-icon" href="/img/cleardesk/apple-touch-icon.png?v=3">' : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900${cd ? '&family=Poppins:wght@500;600;700;800' : ''}&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/ai.css">
-${cd ? '<link rel="stylesheet" href="/cd.css">' : ''}
+${cd ? '<link rel="preload" as="image" type="image/webp" href="/img/cleardesk/logo-mask.webp?v=1">\n<link rel="stylesheet" href="/cd.css">' : ''}
 ${cd ? '' : '<script>(function(){try{var t=localStorage.getItem("revio-theme-v2")||"light";document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>'}
 ${jsonld(p)}
 ${p.headExtra || ''}
@@ -581,7 +581,7 @@ ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
 <div id="site-footer"></div>
-<script src="/partials.js?v=20261231a" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
+<script src="/partials.js?v=20261231b" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
 <script src="/ai.js?v=20261230b" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

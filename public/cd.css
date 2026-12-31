@@ -555,7 +555,16 @@ body.navopen .otf-root { display: none; }
 :root[data-theme="dark"] .cd-logo .cd-word, :root[data-theme="dark"] .cd-logo .cd-word span,
 :root[data-theme="dark"] .cd-logo .cd-word .cd-to { color: #fff; }
 :root[data-theme="dark"] .cd-logo .cd-wm { color: #fff; }
- :root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
+/* Smooth edges (Rob, 31 Dec 2026). Chrome with a graphics card draws a small outline in only
+   five shades, so the lettering looked jagged. On screens the same lettering is painted through
+   a picture instead; the outline stays for print, high contrast and older browsers. */
+@supports ((-webkit-mask-size: 100% 100%) or (mask-size: 100% 100%)) {
+  @media screen and (forced-colors: none) {
+    .cd-logo .cd-wm, .cd-page .ph-logo .ph-wm { background: currentColor; -webkit-mask: url(/img/cleardesk/logo-mask.webp?v=1) 0 0 / 100% 100% no-repeat; mask: url(/img/cleardesk/logo-mask.webp?v=1) 0 0 / 100% 100% no-repeat; }
+    .cd-logo .cd-wm path, .cd-page .ph-logo .ph-wm path { visibility: hidden; }
+  }
+}
+:root[data-theme="dark"] .cd-logo .cdm-track { fill: #151235; }
 :root[data-theme="dark"] .cd-logo .cdm-knob circle { fill: #fff; }
 :root[data-theme="dark"] .cd-logo .cdm-tick { stroke: #151235; }
 
