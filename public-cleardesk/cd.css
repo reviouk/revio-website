@@ -422,7 +422,7 @@ body.navopen .otf-root { display: none; }
 .cd-page .sc-mini .sc-copy { padding: 24px 24px 0; }
 .cd-page .sc-mini h3 { font-size: 21px; }
 .cd-page .sc-mini p { font-size: 14.5px; }
-.cd-page .sc-mini .sc-face { position: static; display: block; width: 294px; height: 294px; margin: auto -8px 0 auto; padding-top: 8px; }
+.cd-page .sc-mini .sc-face { position: static; display: block; width: 294px; height: 294px; margin: auto -8px 0 auto; padding-top: 8px; object-fit: contain; object-position: bottom; }
 
 @media (max-width: 1100px) {
   .cd-page .sc-face { width: 308px; height: 308px; }
