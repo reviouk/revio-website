@@ -47,7 +47,7 @@ module.exports = function flow(s, SITE, u) {
     : `<span class="ff-ic">${ico(it.icon)}</span>`);
   const node = (rows) => (it, i) =>
     `<li style="--y:${rows[i]};--i:${i}${it.tone ? ';--tone:' + esc(it.tone) : ''}">${pic(it)}` +
-    `<span class="ff-tx"><b>${rich(it.title)}</b><small>${rich(it.text)}</small></span>` +
+    `<span class="ff-tx"><b>${rich(it.title)}</b><small>${rich(it.text).replace(/Coming soon/g, 'Coming\u00a0soon')}</small></span>` +
     (it.href ? `<a class="ff-a" href="${esc(it.href)}" aria-label="${esc(String(it.title).replace(/<[^>]+>/g, ''))}"></a>` : '') + `</li>`;
 
   /* One curve per card. Left curves run card -> Flo, right curves Flo -> card,
