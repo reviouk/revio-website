@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources/help/tell-flo-about-your-business",
   "meetingRows": false,
   "title": "Tell Flo About Your Business: Setup Guide | Over to Flo",
-  "description": "What Flo asks about your business, how it can read your website for you, and how to save your answers so every employee knows how you work. Step by step.",
+  "description": "What Flo asks about your business, how she can read your website for you, and how to save your answers so every employee knows how you work. Step by step.",
   "keywords": [
     "tell flo about your business",
     "over to flo business details",
@@ -48,7 +48,7 @@ module.exports = {
         },
         {
           "title": "Give your website, or skip it",
-          "text": "Type your address under <strong>Your website</strong> and choose <strong>Read my website</strong>. Flo reads the page and fills in what it can. No website? Choose <strong>I do not have one</strong>."
+          "text": "Type your address under <strong>Your website</strong> and choose <strong>Read my website</strong>. Flo reads the page and fills in what she can. No website? Choose <strong>I do not have one</strong>."
         },
         {
           "title": "Check every answer",
@@ -60,7 +60,7 @@ module.exports = {
         },
         {
           "title": "Choose Save",
-          "text": "You will see \"Saved. Your employees know this now.\" If something is still missing, Flo names the answer it needs."
+          "text": "You will see \"Saved. Your employees know this now.\" If something is still missing, Flo tells you which answer she needs."
         }
       ]
     },
@@ -117,7 +117,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Ready to open My Flo?",
-      "text": "Open My Flo and tell it about your business.",
+      "text": "Open My Flo and tell Flo about your business.",
       "ctas": [
         {
           "label": "Open My Flo",

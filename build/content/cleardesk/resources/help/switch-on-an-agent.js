@@ -60,7 +60,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Under <strong>Hours this month</strong> on Billing you can see the hours each employee has worked, and the hours of phone calls.</li><li>Choose <strong>What each job counts as</strong> to see the set time for every job.</li><li>Flo is free, and so are its ideas and daily summary.</li></ul>"
+      "html": "<ul><li>Under <strong>Hours this month</strong> on Billing you can see the hours each employee has worked, and the hours of phone calls.</li><li>Choose <strong>What each job counts as</strong> to see the set time for every job.</li><li>Flo is free, and so are her ideas and daily summary.</li></ul>"
     },
     {
       "type": "faq",

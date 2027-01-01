@@ -39,7 +39,7 @@ module.exports = {
     {
       /* The animated picture: twelve employees round Flo, the built-in brain in the middle. */
       type: 'flow', id: 'team', kicker: 'One team', h2: 'One brain. Twelve AI employees.',
-      lede: 'Flo is the brain behind the team. It gets to know your business, looks at what has been done every day, and gives every employee the same up-to-date picture.',
+      lede: 'Flo is the brain behind the team. She gets to know your business, gives each task to the right employee and tells you every morning what has been done.',
       hub: { face: '/img/flo/flo.webp', name: 'Flo', href: '/agents/flo/', alt: 'Flo, the brain behind your team' },
       outward: true, inTitle: '', outTitle: '',
       incoming: [

@@ -174,9 +174,9 @@ Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie loo
 Q: Can I stop it? A: Yes. Pause a set, pause Ellie, or cancel any time.
 
 ## Meet Flo. The brain behind your team. (https://overtoflo.ai/agents/flo/)
-Flo gets to know your business, looks at what has been done every day and tells you what matters. It comes with every employee, at no extra charge.
+Flo gets to know your business, gives each task to the right employee and tells you every morning what has been done. She is part of every plan, at no extra charge.
 What Flo does for you.
-- Gets to know your business: Tell it what you do, or let it read your website. Add anything new whenever you like, and your employees use it.
+- Gets to know your business: Tell her what you do, or let her read your website. Add anything new whenever you like, and your employees use it.
 - Sends your daily brief: A few lines each morning on what your team did, at the time you choose.
 - Suggests what to do next: Up to three ideas, based on what is happening in your business.
 - Turns an idea into a plan: Say what you would like to do. Flo sets out the steps and waits for your go ahead.
@@ -188,10 +188,10 @@ A day with Flo.
 - Tell Flo your idea: An offer, an event, or something you keep putting off.
 - Give the go ahead: Flo turns the plan into a list of tasks for you to tick off.
 Questions about Flo.
-Q: Does Flo cost extra? A: No. Flo comes with every employee. You only pay for the employees you choose.
-Q: What does Flo know about my business? A: What you tell it, what it reads on your website if you let it, and the work your employees have done. You can see your business details and change them at any time.
+Q: Does Flo cost extra? A: No. Flo is part of every plan, and so is the whole team.
+Q: What does Flo know about my business? A: What you tell her, what she reads on your website if you let her, and the work your employees have done. You can see your business details and change them at any time.
 Q: Can I turn the daily brief off? A: Yes. You can change its time or switch it off in My Flo.
-Q: Does Flo act without asking? A: Flo suggests, plans and reports. When it hands a job to an employee, the finished work still waits for your yes.
+Q: Does Flo act without asking? A: Flo suggests, plans and reports. When she gives a task to an employee, the finished work still waits for your approval.
 
 ## Contracts in plain English. Lex reads them. (https://overtoflo.ai/agents/legal/)
 Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. It is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.
@@ -316,7 +316,7 @@ Who Bella is for.
 Bella is for businesses that miss calls because the work comes first.
 - A good fit: 
 Questions about Bella.
-Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business (it can read your website), and forward your missed calls. There is nothing to install and nobody has to visit.
+Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business (she can read your website), and forward your missed calls. There is nothing to install and nobody has to visit.
 Q: Do I need a new phone number? A: No. Bella can answer on the number you already have: you forward the calls you miss, and callers ring the same number they always have. Bella also gets a UK number of its own, which you can give out if you want Bella to answer every call to it.
 Q: How do I put the chat on my website? A: Copy one line from My Flo and paste it into your website, or send it to whoever looks after it. The chat only works on the websites you list.
 Q: Is the website chat extra? A: No. It is included with Bella.
@@ -555,7 +555,7 @@ Switch on in three steps.
 - Choose Switch on: The employee moves up to Your employees.
 - Say hello: Open My team and choose the employee. It asks a few short questions, then gets to work.
 Good to know.
-Under Hours this month on Billing you can see the hours each employee has worked, and the hours of phone calls. Choose What each job counts as to see the set time for every job. Flo is free, and so are its ideas and daily summary.
+Under Hours this month on Billing you can see the hours each employee has worked, and the hours of phone calls. Choose What each job counts as to see the set time for every job. Flo is free, and so are her ideas and daily summary.
 Quick answers.
 Q: Does another employee cost more? A: No. The whole team is in your plan. If you need more hours, you can move to a bigger plan.
 Q: Where are all the prices? A: On the pricing page. It shows each plan, its hours and every way to pay.
@@ -565,10 +565,10 @@ Every employee works from what you tell Flo. Start with a few details and add to
 Poppy writes your posts from these answers, and the other employees will use them too. Flo can read your website to fill in most of it. Only the account owner can change these answers.
 Tell Flo in five steps.
 - Find the section: On My Flo, look for Tell Flo about you. It sits near the top until you have finished. After that it is called About you.
-- Give your website, or skip it: Type your address under Your website and choose Read my website. Flo reads the page and fills in what it can. No website? Choose I do not have one.
+- Give your website, or skip it: Type your address under Your website and choose Read my website. Flo reads the page and fills in what she can. No website? Choose I do not have one.
 - Check every answer: Change anything that is not right. For a business, Flo asks for Business name, What you do, Where you work, When you are open, Your website, What makes you different, How you like to sound, and Questions people often ask, and your answers.
 - Choose how you like to sound: Pick Friendly, Professional or Straight to the point.
-- Choose Save: You will see "Saved. Your employees know this now." If something is still missing, Flo names the answer it needs.
+- Choose Save: You will see "Saved. Your employees know this now." If something is still missing, Flo tells you which answer she needs.
 Good to know.
 Business name, What you do, Where you work, When you are open and How you like to sound must be filled in. The rest is optional. Reading your website saves nothing by itself. You check the answers first, then choose Save. Using Over to Flo for your job or for personal use? The questions are different, for example Your job and What you want help with. Later, choose Edit under About you to change an answer. Recent changes shows what was changed. Poppy writes from what you have told it. The more you add, the more the posts sound like you.
 Quick answers.
