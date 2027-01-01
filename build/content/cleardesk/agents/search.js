@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/search",
   "meetingRows": false,
   "title": "Finn: AI SEO Specialist for Small Business | Over to Flo",
-  "description": "Finn gets your business found on Google and in AI answers. It writes articles for your website and checks every week whether AI tools mention you.",
+  "description": "Finn gets your business found on Google and in AI answers. He writes articles for your website and gives you a step by step plan for getting into AI answers.",
   "keywords": [
     "ai seo specialist small business",
     "ai seo tool uk",
@@ -26,8 +26,8 @@ module.exports = {
   ],
   "crumbLabel": "Finn (SEO specialist)",
   "badge": "Finn (SEO specialist)",
-  "h1": "Easier to find. <em class=\"mint\">Finn is your SEO specialist.</em>",
-  "sub": "Finn reads your website, works out what your customers search for and gives you a plan for the next 12 weeks. It writes the articles, and checks every week whether AI answers mention your business.",
+  "h1": "Get found by customers who are <em class=\"mint\">already searching for you.</em>",
+  "sub": "Finn finds out what they search for and writes the articles that answer them. He also gives you a clear plan for getting into AI answers.",
   "ctas": [
     {
       "label": "Get started",
@@ -41,9 +41,9 @@ module.exports = {
     }
   ],
   "heroProof": [
-    "A 12 week plan made for your business",
-    "Articles written for your website",
-    "A weekly check of AI answers"
+    "A full SEO audit of your website",
+    "As many articles as you need",
+    "A plan for getting into AI answers"
   ],
   "sections": [
     {
@@ -53,69 +53,108 @@ module.exports = {
       "cols": 3,
       "items": [
         {
+          "icon": "audit",
+          "title": "A full SEO audit",
+          "text": "Finn checks your page titles, headings, links and blog topics, then shows you what to improve first."
+        },
+        {
           "icon": "target",
-          "title": "Finds what customers search for",
-          "text": "Groups the words your customers use, and finds more when you ask."
+          "title": "Finds what your customers search for",
+          "text": "Finn finds the searches that matter to your business. Just ask him for more whenever you like."
         },
         {
           "icon": "calendar",
-          "title": "Gives you a 12 week plan",
-          "text": "What to do first, what to write, and when. You can print it or save it."
+          "title": "A 12 week plan",
+          "text": "See what to write, what to improve and when, week by week."
         },
         {
           "icon": "doc",
-          "title": "Writes the articles",
-          "text": "From what you have told Flo and what is on your website, with no made-up numbers."
+          "title": "Articles written for you",
+          "text": "Finn writes as many as you need, all about your business and ready for you to approve."
+        },
+        {
+          "icon": "globe",
+          "title": "A backlink check",
+          "text": "See which websites link to yours, and how good those links are."
         },
         {
           "icon": "chat",
-          "title": "Checks AI answers every week",
-          "text": "Asks the questions your buyers ask, and shows whether you are named and who is named instead."
+          "title": "A plan for AI answers",
+          "text": "See step by step how to help AI tools find your business and mention it."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "tone": "wash",
+      "kicker": "Getting into AI answers",
+      "h2": "Your plan for getting into AI answers.",
+      "cols": 3,
+      "lede": "When someone asks AI which business to use, the answer is often drawn from other websites. Finn finds out which ones, then shows you how to get your business onto them.",
+      "items": [
+        {
+          "icon": "search",
+          "title": "See where you stand",
+          "text": "Finn asks AI the questions your buyers ask and shows you who is mentioned."
         },
         {
-          "icon": "audit",
-          "title": "Checks your website",
-          "text": "Looks at whether AI tools can read it, and whether your phone, area and answers are clear."
+          "icon": "globe",
+          "title": "Get your website ready",
+          "text": "He checks that AI tools can read it and can tell what you do and where you work."
         },
         {
-          "icon": "repair",
-          "title": "Tells you what to fix",
-          "text": "A short list of fixes, in plain English."
+          "icon": "target",
+          "title": "Be in the right places",
+          "text": "See which directories, review websites and &ldquo;best of&rdquo; lists the answers use, and which to join first."
+        },
+        {
+          "icon": "doc",
+          "title": "The words are ready",
+          "text": "Copy your business details for each website, and send the messages Finn has written for you."
+        },
+        {
+          "icon": "spark",
+          "title": "Articles that fill the gaps",
+          "text": "If AI answers a question without mentioning you, Finn writes an article about it for your website."
+        },
+        {
+          "icon": "calendar",
+          "title": "Updated every week",
+          "text": "Finn asks the questions again, ticks off what is done and brings your plan up to date."
         }
       ]
     },
     {
       "type": "steps",
-      "tone": "wash",
       "kicker": "How it works",
       "h2": "How it works.",
       "items": [
         {
-          "title": "Sign up and tell Flo about you",
-          "text": "You set it up yourself. Finn needs your website address."
+          "title": "Tell Flo about your business",
+          "text": "It takes a few minutes. Then add your website address."
         },
         {
-          "title": "Ask for your plan",
-          "text": "Finn reads your website and writes the plan while you wait."
+          "title": "See your audit and your plan",
+          "text": "Finn reads your website, then writes your 12 week plan for search and AI answers."
         },
         {
           "title": "Choose your keywords",
-          "text": "Keep the ones that fit, drop the rest, or ask for more ideas."
+          "text": "Keep the ones that fit your business, or ask for more ideas."
         },
         {
-          "title": "Read each article and say yes",
-          "text": "Finn writes up to two a week. Change the words, or turn one down."
+          "title": "Approve your articles",
+          "text": "Finn writes as many as you need, and you can change any of the words."
         },
         {
           "title": "See how you are doing",
-          "text": "Each week Finn shows how often AI answers named you."
+          "text": "Every week, Finn shows how often AI answers mention your business and what to do next."
         }
       ]
     },
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "Nothing is published until you say yes.",
+      "h2": "Nothing is published until you approve it.",
       "cols": 3,
       "lede": "Finn does the checking and the writing. You decide what goes on your website.",
       "items": [
@@ -126,13 +165,13 @@ module.exports = {
         },
         {
           "icon": "chat",
-          "title": "Change it or say no",
-          "text": "Edit the words yourself, or turn the idea down."
+          "title": "Make it yours",
+          "text": "Edit the words yourself, or skip an idea that does not suit you."
         },
         {
           "icon": "search",
           "title": "The checks run by themselves",
-          "text": "Finn keeps checking and tells you what it finds."
+          "text": "Finn checks AI answers every week and your whole website every month."
         }
       ]
     },
@@ -141,14 +180,14 @@ module.exports = {
       "tone": "wash",
       "kicker": "Who it is for",
       "h2": "Who Finn is for.",
-      "lede": "Finn suits a business with a website that wants more people to find it. Finn is for a business.",
+      "lede": "Finn suits any business that wants more people to find its website.",
       "groups": [
         {
           "title": "A good fit",
           "items": [
             "A business that serves a local area",
-            "A business whose website has been left alone for a while",
-            "A business that wants to be named when people ask an AI tool"
+            "A business whose website gets too few visitors",
+            "A business that wants AI answers to mention it"
           ]
         }
       ]
@@ -162,7 +201,7 @@ module.exports = {
           "href": "/agents/website/",
           "icon": "globe",
           "title": "Paige (Website)",
-          "text": "Designs and builds custom, business-ready websites, and keeps improving them every week.",
+          "text": "Designs and builds your custom, business-ready website, then keeps refining it, week after week.",
           "meta": "See the employee"
         },
         {
@@ -188,39 +227,51 @@ module.exports = {
       "h2": "Questions about Finn.",
       "items": [
         {
-          "q": "Do I need to set anything up?",
-          "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Finn your website address."
+          "q": "What does the SEO audit check?",
+          "a": "Whether search engines can read your pages, your titles and headings, the links between your pages, who links to you, and whether your blog covers the subjects your customers search for."
         },
         {
-          "q": "Will it get me to the top of Google?",
-          "a": "Nobody can promise a ranking, and Finn does not. It does the work: a plan, the articles and the weekly checks."
+          "q": "How is Finn different from Paige?",
+          "a": "Finn brings people to your website. Paige makes sure it wins them over when they arrive."
         },
         {
-          "q": "Will an AI assistant recommend my business?",
-          "a": "Nobody can promise that either. Finn shows you where you stand and does the work that makes your business clear and easy to find."
+          "q": "How many articles can Finn write?",
+          "a": "There is no set number. Each article counts as two hours of work, so it depends on the hours in your plan and what else your team is doing."
         },
         {
           "q": "How do the articles get on my website?",
-          "a": "Today you copy an approved article from My Flo onto your website. Sending it there by itself is the next step we are adding, one kind of website at a time."
+          "a": "Approve an article and Finn publishes it on your WordPress website. For any other website, copy it from My Flo."
         },
         {
-          "q": "Will it make things up?",
-          "a": "No. It uses what you have told Flo and what is on your website. Any number that is not in either is taken out."
+          "q": "Can Finn improve the pages I have?",
+          "a": "Yes, on a WordPress website. You approve each change, then Finn makes it and checks it again. For any other website, he writes down exactly what to change and where."
         },
         {
-          "q": "How is it different from Paige?",
-          "a": "Finn helps people find your website. Paige looks after how it looks and works."
+          "q": "Will Finn get me to the top of Google?",
+          "a": "Nobody can promise a ranking. He does the work that helps: the audit, the plan, the articles and the weekly checks."
         },
         {
-          "q": "Can I stop it?",
-          "a": "Yes. Pause Finn, or cancel any time."
+          "q": "Will AI assistants recommend my business?",
+          "a": "Nobody can promise that either, but there is plenty you can do to help. Finn&rsquo;s plan covers your website, your Google Business Profile, the websites AI answers use, your reviews and your articles."
+        },
+        {
+          "q": "Do I have to do the steps myself?",
+          "a": "Finn writes the articles, checks your website and prepares the words. You add your business to the other websites, because they ask the owner to sign up."
+        },
+        {
+          "q": "Will Finn make things up?",
+          "a": "No. He uses what you have told Flo and what is on your website, and he takes out any number that is not in either."
+        },
+        {
+          "q": "Can I stop Finn?",
+          "a": "Yes. Pause him whenever you like, or cancel any time."
         }
       ]
     },
     {
       "type": "cta",
       "h2": "Be easier to find.",
-      "text": "Sign up, give Finn your website address and ask for your plan.",
+      "text": "Sign up, add your website address and Finn starts with your SEO audit.",
       "ctas": [
         {
           "label": "Get started",

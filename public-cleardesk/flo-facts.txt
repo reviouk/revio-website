@@ -409,37 +409,48 @@ Q: Does it use LinkedIn? A: Skye will write LinkedIn messages for you to send yo
 Q: Does it cold call? A: No. Skye will write, follow up and book calls. You make the call.
 Q: Will it win me the work? A: Nobody can promise a sale, and Skye does not. It will keep new conversations starting so that you always have people to talk to.
 
-## Easier to find. Finn is your SEO specialist. (https://overtoflo.ai/agents/search/)
-Finn reads your website, works out what your customers search for and gives you a plan for the next 12 weeks. It writes the articles, and checks every week whether AI answers mention your business.
+## Get found by customers who are already searching for you. (https://overtoflo.ai/agents/search/)
+Finn finds out what they search for and writes the articles that answer them. He also gives you a clear plan for getting into AI answers.
 What Finn does for you.
-- Finds what customers search for: Groups the words your customers use, and finds more when you ask.
-- Gives you a 12 week plan: What to do first, what to write, and when. You can print it or save it.
-- Writes the articles: From what you have told Flo and what is on your website, with no made-up numbers.
-- Checks AI answers every week: Asks the questions your buyers ask, and shows whether you are named and who is named instead.
-- Checks your website: Looks at whether AI tools can read it, and whether your phone, area and answers are clear.
-- Tells you what to fix: A short list of fixes, in plain English.
+- A full SEO audit: Finn checks your page titles, headings, links and blog topics, then shows you what to improve first.
+- Finds what your customers search for: Finn finds the searches that matter to your business. Just ask him for more whenever you like.
+- A 12 week plan: See what to write, what to improve and when, week by week.
+- Articles written for you: Finn writes as many as you need, all about your business and ready for you to approve.
+- A backlink check: See which websites link to yours, and how good those links are.
+- A plan for AI answers: See step by step how to help AI tools find your business and mention it.
+Your plan for getting into AI answers.
+When someone asks AI which business to use, the answer is often drawn from other websites. Finn finds out which ones, then shows you how to get your business onto them.
+- See where you stand: Finn asks AI the questions your buyers ask and shows you who is mentioned.
+- Get your website ready: He checks that AI tools can read it and can tell what you do and where you work.
+- Be in the right places: See which directories, review websites and "best of" lists the answers use, and which to join first.
+- The words are ready: Copy your business details for each website, and send the messages Finn has written for you.
+- Articles that fill the gaps: If AI answers a question without mentioning you, Finn writes an article about it for your website.
+- Updated every week: Finn asks the questions again, ticks off what is done and brings your plan up to date.
 How it works.
-- Sign up and tell Flo about you: You set it up yourself. Finn needs your website address.
-- Ask for your plan: Finn reads your website and writes the plan while you wait.
-- Choose your keywords: Keep the ones that fit, drop the rest, or ask for more ideas.
-- Read each article and say yes: Finn writes up to two a week. Change the words, or turn one down.
-- See how you are doing: Each week Finn shows how often AI answers named you.
-Nothing is published until you say yes.
+- Tell Flo about your business: It takes a few minutes. Then add your website address.
+- See your audit and your plan: Finn reads your website, then writes your 12 week plan for search and AI answers.
+- Choose your keywords: Keep the ones that fit your business, or ask for more ideas.
+- Approve your articles: Finn writes as many as you need, and you can change any of the words.
+- See how you are doing: Every week, Finn shows how often AI answers mention your business and what to do next.
+Nothing is published until you approve it.
 Finn does the checking and the writing. You decide what goes on your website.
 - See it first: Each article waits for you in Approvals.
-- Change it or say no: Edit the words yourself, or turn the idea down.
-- The checks run by themselves: Finn keeps checking and tells you what it finds.
+- Make it yours: Edit the words yourself, or skip an idea that does not suit you.
+- The checks run by themselves: Finn checks AI answers every week and your whole website every month.
 Who Finn is for.
-Finn suits a business with a website that wants more people to find it. Finn is for a business.
+Finn suits any business that wants more people to find its website.
 - A good fit: 
 Questions about Finn.
-Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business and give Finn your website address.
-Q: Will it get me to the top of Google? A: Nobody can promise a ranking, and Finn does not. It does the work: a plan, the articles and the weekly checks.
-Q: Will an AI assistant recommend my business? A: Nobody can promise that either. Finn shows you where you stand and does the work that makes your business clear and easy to find.
-Q: How do the articles get on my website? A: Today you copy an approved article from My Flo onto your website. Sending it there by itself is the next step we are adding, one kind of website at a time.
-Q: Will it make things up? A: No. It uses what you have told Flo and what is on your website. Any number that is not in either is taken out.
-Q: How is it different from Paige? A: Finn helps people find your website. Paige looks after how it looks and works.
-Q: Can I stop it? A: Yes. Pause Finn, or cancel any time.
+Q: What does the SEO audit check? A: Whether search engines can read your pages, your titles and headings, the links between your pages, who links to you, and whether your blog covers the subjects your customers search for.
+Q: How is Finn different from Paige? A: Finn brings people to your website. Paige makes sure it wins them over when they arrive.
+Q: How many articles can Finn write? A: There is no set number. Each article counts as two hours of work, so it depends on the hours in your plan and what else your team is doing.
+Q: How do the articles get on my website? A: Approve an article and Finn publishes it on your WordPress website. For any other website, copy it from My Flo.
+Q: Can Finn improve the pages I have? A: Yes, on a WordPress website. You approve each change, then Finn makes it and checks it again. For any other website, he writes down exactly what to change and where.
+Q: Will Finn get me to the top of Google? A: Nobody can promise a ranking. He does the work that helps: the audit, the plan, the articles and the weekly checks.
+Q: Will AI assistants recommend my business? A: Nobody can promise that either, but there is plenty you can do to help. Finn's plan covers your website, your Google Business Profile, the websites AI answers use, your reviews and your articles.
+Q: Do I have to do the steps myself? A: Finn writes the articles, checks your website and prepares the words. You add your business to the other websites, because they ask the owner to sign up.
+Q: Will Finn make things up? A: No. He uses what you have told Flo and what is on your website, and he takes out any number that is not in either.
+Q: Can I stop Finn? A: Yes. Pause him whenever you like, or cancel any time.
 
 ## A website built to win you customers. (https://overtoflo.ai/agents/website/)
 Paige designs and builds your custom, business-ready website, then keeps refining it, week after week. Choose from three designs and ask for any change you like.
