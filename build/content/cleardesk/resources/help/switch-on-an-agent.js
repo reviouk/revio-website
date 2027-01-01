@@ -94,7 +94,7 @@ module.exports = {
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "icon": "clock",
           "title": "Pausing, stopping or cancelling an employee",
-          "text": "Pause an employee or switch it off.",
+          "text": "Pause an employee or switch them off.",
           "meta": "Read the guide"
         },
         {
@@ -109,7 +109,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Ready to open My Flo?",
-      "text": "Pick an employee and switch it on yourself.",
+      "text": "Pick an employee and switch them on yourself.",
       "ctas": [
         {
           "label": "Open My Flo",

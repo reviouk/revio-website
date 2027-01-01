@@ -31,7 +31,7 @@ module.exports = {
   "crumbLabel": "Bella (Receptionist)",
   "badge": "Bella (Receptionist)",
   "h1": "Missed calls, answered. <em class=\"mint\">Bella picks up.</em>",
-  "sub": "When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary. It answers the chat on your website too.",
+  "sub": "When you cannot get to the phone, Bella answers on your existing number. She takes the name, the job and the address, answers the usual questions from what you have told her, then texts you a short summary. She answers the chat on your website too.",
   "ctas": [
     {
       "label": "Get started",
@@ -65,12 +65,12 @@ module.exports = {
         {
           "icon": "doc",
           "title": "Takes the details",
-          "text": "It asks for the name, the job and the address, so you know who rang and what they need."
+          "text": "She asks for the name, the job and the address, so you know who rang and what they need."
         },
         {
           "icon": "chat",
           "title": "Answers the usual questions",
-          "text": "Opening hours, areas you cover and the things you get asked every week. It answers from what you told it, and nothing else."
+          "text": "Opening hours, areas you cover and the things you get asked every week. She answers from what you told her, and nothing else."
         },
         {
           "icon": "mail",
@@ -80,12 +80,12 @@ module.exports = {
         {
           "icon": "clock",
           "title": "Change it from your phone",
-          "text": "Tell it you are away, pause it, or change your opening hours and the areas you cover. No need to sit at a desk."
+          "text": "Tell her you are away, pause her, or change your opening hours and the areas you cover. No need to sit at a desk."
         },
         {
           "icon": "shield",
           "title": "Honest about being automated",
-          "text": "Bella says it is automated. Callers know where they stand."
+          "text": "Bella says she is automated. Callers know where they stand."
         }
       ]
     },
@@ -118,7 +118,7 @@ module.exports = {
         {
           "icon": "chat",
           "title": "Answers from what Flo knows",
-          "text": "What you do, where you work, when you are open and the prices you choose to share. If it is not sure, it says so and offers to pass the question on."
+          "text": "What you do, where you work, when you are open and the prices you choose to share. If she is not sure, she says so and offers to pass the question on."
         },
         {
           "icon": "people",
@@ -160,23 +160,23 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "You decide what Bella knows and says.",
-      "lede": "Bella answers calls and chats straight away, so nobody is kept waiting. You choose what it can tell them.",
+      "lede": "Bella answers calls and chats straight away, so nobody is kept waiting. You choose what she can tell them.",
       "cols": 3,
       "items": [
         {
           "icon": "shield",
           "title": "Only your facts",
-          "text": "It uses the facts you have given it. If it is not sure, it takes a message for you."
+          "text": "She uses the facts you have given her. If she is not sure, she takes a message for you."
         },
         {
           "icon": "chat",
           "title": "Your greeting",
-          "text": "Choose how it says hello, the voice it uses and the questions it asks."
+          "text": "Choose how she says hello, the voice she uses and the questions she asks."
         },
         {
           "icon": "clock",
           "title": "Pause it any time",
-          "text": "Pause Bella or say you are away, and switch it back on when you like."
+          "text": "Pause Bella or say you are away, and switch her back on when you like."
         }
       ]
     },
@@ -247,20 +247,20 @@ module.exports = {
           "a": "No. It is included with Bella."
         },
         {
-          "q": "Does it say it is automated?",
-          "a": "Yes. Bella tells callers it is automated, and the website chat is marked as an AI assistant. It does not pretend to be a person."
+          "q": "Does she say she is automated?",
+          "a": "Yes. Bella tells callers she is automated, and the website chat is marked as an AI assistant. She does not pretend to be a person."
         },
         {
           "q": "Does Bella look after my inbox and diary?",
           "a": "No. Bella answers your calls and your website chat. Inbox and diary work belongs to <a href=\"/agents/personal-assistant/\">Iris (Personal assistant)</a>, which is coming soon."
         },
         {
-          "q": "What if it does not know the answer?",
-          "a": "It answers the usual questions from what you told it. For anything else it takes the details and passes them on in your text summary, so you can ring back."
+          "q": "What if she does not know the answer?",
+          "a": "She answers the usual questions from what you told her. For anything else she takes the details and passes them on in your text summary, so you can ring back."
         },
         {
-          "q": "Can I stop it?",
-          "a": "Yes. Tell it you are away, pause it from your phone, or cancel any time. You can also change your opening hours and areas from your phone."
+          "q": "Can I stop her?",
+          "a": "Yes. Tell her you are away, pause her from your phone, or cancel any time. You can also change your opening hours and areas from your phone."
         }
       ],
       "tone": "wash"

@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/resources/help/pause-stop-or-cancel-an-agent",
   "meetingRows": false,
   "title": "Pause, Stop or Cancel an Employee | Over to Flo Help",
-  "description": "How to pause an employee, switch it off, and change your mind before it ends. Includes what you pay while an employee is paused. Step by step in My Flo.",
+  "description": "How to pause an employee, switch them off, and change your mind before they stop. Includes what you pay while an employee is paused. Step by step in My Flo.",
   "keywords": [
     "pause ai agent",
     "cancel ai agent subscription",
@@ -14,7 +14,7 @@ module.exports = {
   "crumbLabel": "Pause, stop or cancel",
   "badge": "Help guide",
   "h1": "Pause or switch off an employee. <em class=\"mint\">Any time.</em>",
-  "sub": "You can pause an employee for a while, or switch it off. You do both from Your employees.",
+  "sub": "You can pause an employee for a while, or switch them off. You do both from Your employees.",
   "ctas": [
     {
       "label": "Open My Flo",
@@ -56,7 +56,7 @@ module.exports = {
         },
         {
           "title": "Changed your mind?",
-          "text": "After switching off, the employee shows <strong>Ends on</strong> and the date. Before then, choose <strong>Keep Poppy</strong> (or the employee's name) and it carries on."
+          "text": "After switching off, the employee shows <strong>Ends on</strong> and the date. Before then, choose <strong>Keep Poppy</strong> (or the employee's name) and they carry on."
         }
       ]
     },
@@ -78,7 +78,7 @@ module.exports = {
         },
         {
           "q": "Can I switch an employee on again later?",
-          "a": "Yes. It appears under More employees, and you switch it on the same way as before."
+          "a": "Yes. They appear under More employees, and you switch them on the same way as before."
         }
       ]
     },

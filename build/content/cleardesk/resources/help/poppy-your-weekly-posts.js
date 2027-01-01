@@ -72,7 +72,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Poppy plans a new week every Monday morning. When you first switch it on, Poppy also writes a first plan once your details are in.</li><li>Poppy needs your business details first. If <strong>Tell Flo about you</strong> is not finished, it asks you to finish it.</li><li>For now Poppy asks before every post. Posting by itself comes later.</li><li>Poppy suggests a photo to take. It does not make pictures, so the photos are yours.</li><li>If the copy button cannot copy for you, the words appear selected so you can copy them by hand.</li></ul>"
+      "html": "<ul><li>Poppy plans a new week every Monday morning. When you first switch her on, Poppy also writes a first plan once your details are in.</li><li>Poppy needs your business details first. If <strong>Tell Flo about you</strong> is not finished, she asks you to finish it.</li><li>For now Poppy asks before every post. Posting by itself comes later.</li><li>Poppy suggests a photo to take. She does not make pictures, so the photos are yours.</li><li>If the copy button cannot copy for you, the words appear selected so you can copy them by hand.</li></ul>"
     },
     {
       "type": "faq",

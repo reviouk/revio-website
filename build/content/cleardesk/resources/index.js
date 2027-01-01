@@ -80,7 +80,7 @@ module.exports = {
         {
           "icon": "clock",
           "title": "Pausing, stopping or cancelling an employee",
-          "text": "Pause an employee or switch it off.",
+          "text": "Pause an employee or switch them off.",
           "href": "/resources/help/pause-stop-or-cancel-an-agent/",
           "meta": "Read the guide"
         },

@@ -22,10 +22,10 @@ module.exports = {
   "crumbLabel": "Rev (Revenue operations)",
   "badge": "Coming soon: Rev (Revenue operations)",
   "h1": "See where the money is. <em class=\"mint\">Rev keeps track.</em>",
-  "sub": "Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. It will report to you and never write to your customers. Tell us you are interested and we will let you know.",
+  "sub": "Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. He will report to you and never write to your customers. Tell us you are interested and we will let you know.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when he is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -95,11 +95,11 @@ module.exports = {
         },
         {
           "title": "Rev reports each week",
-          "text": "You see where the money is. It hands the follow-up to Skye and the unpaid invoice to Bill."
+          "text": "You see where the money is. He hands the follow-up to Skye and the unpaid invoice to Bill."
         },
         {
           "title": "Rev reads from the team",
-          "text": "After that, it reads from the rest of the team: the calls Bella answers, the quotes Skye writes and the invoices Bill sends."
+          "text": "After that, he reads from the rest of the team: the calls Bella answers, the quotes Skye writes and the invoices Bill sends."
         }
       ]
     },
@@ -179,8 +179,8 @@ module.exports = {
       "h2": "Questions about Rev.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will he be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when he is ready\" and we will contact you once he is working."
         },
         {
           "q": "What will it cost?",
@@ -191,8 +191,8 @@ module.exports = {
           "a": "It means keeping track of every enquiry and quote, so you can see where the money is and what to do next."
         },
         {
-          "q": "Does it contact my customers?",
-          "a": "No. Rev will report to you. It will never write to your customers."
+          "q": "Does he contact my customers?",
+          "a": "No. Rev will report to you. He will never write to your customers."
         },
         {
           "q": "Do I need any other software?",
@@ -221,7 +221,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Rev when you book and we will tell you when it is ready."
+      "note": "Mention Rev when you book and we will tell you when he is ready."
     }
   ]
 };

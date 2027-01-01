@@ -100,7 +100,7 @@ module.exports = {
     {
       "type": "prose",
       "h2": "Where does Over to Flo fit?",
-      "html": "<p><a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is an AI receptionist. It answers the calls you miss, says it is automated, takes the details and texts you a summary so you can ring back. It answers website chat too. See <a href=\"/pricing/\">current prices</a>, or read <a href=\"/resources/blog/what-is-an-ai-employee/\">what an AI employee is</a> first.</p>"
+      "html": "<p><a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is an AI receptionist. She answers the calls you miss, says she is automated, takes the details and texts you a summary so you can ring back. She answers website chat too. See <a href=\"/pricing/\">current prices</a>, or read <a href=\"/resources/blog/what-is-an-ai-employee/\">what an AI employee is</a> first.</p>"
     },
     {
       "type": "faq",

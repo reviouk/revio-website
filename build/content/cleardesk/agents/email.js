@@ -188,8 +188,8 @@ module.exports = {
           "a": "A few minutes of it, and you do it yourself. You sign up, tell Flo about your business, and add your contacts one by one or from a file."
         },
         {
-          "q": "Does it send emails without asking?",
-          "a": "No. Each set waits for your approval. If you change the words, it asks you again."
+          "q": "Does she send emails without asking?",
+          "a": "No. Each set waits for your approval. If you change the words, she asks you again."
         },
         {
           "q": "Who are the emails from?",
@@ -204,11 +204,11 @@ module.exports = {
           "a": "Yes. A set can be for everyone, for one type of customer, or for people interested in one service."
         },
         {
-          "q": "How is it different from Poppy?",
+          "q": "How is she different from Poppy?",
           "a": "Poppy writes social media posts. Ellie looks after email."
         },
         {
-          "q": "Can I stop it?",
+          "q": "Can I stop her?",
           "a": "Yes. Pause a set, pause Ellie, or cancel any time."
         }
       ]

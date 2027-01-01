@@ -16,9 +16,9 @@ Pick a part of your business and see who takes care of what. Ask us about any of
 - Sales and growth: Find businesses that suit yours (Skye); Email them from your own inbox and follow up (Skye); Book calls in your diary (Skye); Take the details of every new enquiry (Bella); Keep track of every enquiry and quote (Rev); Follow up a quote that has gone quiet (Ellie); Get back in touch with past customers (Ellie); Remind customers at 7, 14 and 21 days (Bill); Send you a plain report every Monday (Tally)
 Nothing goes out until you say yes.
 Emails, posts, articles and web pages wait for you in Approvals. The phone is the one thing that never waits.
-- See it first: Each employee does the work, then shows you what it wants to send or publish.
+- See it first: Each employee does the work, then shows you what they want to send or publish.
 - Change it or say no: Put it in your own words, ask for another version or turn it down.
-- Calls are answered straight away: Bella picks up by itself and only uses the facts you have given it.
+- Calls are answered straight away: Bella picks up by herself and only uses the facts you have given her.
 Anything that needs you waits in one place.
 When an employee has something that needs your approval, it appears under "Waiting for your approval" on your phone. A post from Poppy is one example.
 Read it, say yes, or ask for a change. If you have a question, there is a help chat, and a real person can be asked.
@@ -34,7 +34,7 @@ Q: Which employees can I start with? A: Bella, Poppy, Ellie, Paige and Finn. Bel
 Q: What does it cost? A: Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 Q: Can I get my money back? A: Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the terms.
 Q: Can I stop whenever I want? A: Yes. You can cancel any time, and you can pause an employee whenever you like.
-Q: Will an employee ever act without asking me? A: Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by itself, using the facts you have given it. When Bill opens, you can choose to let it send payment reminders by itself.
+Q: Will an employee ever act without asking me? A: Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by herself, using the facts you have given her. When Bill opens, you can choose to let him send payment reminders by himself.
 Q: Who is behind it? A: Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the privacy page and the terms page.
 Q: What if we are a larger company? A: Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, REVIO would be glad to help.
 
@@ -45,7 +45,7 @@ Everything stays in your hands.
 - Sign up: Create your login with your mobile number or email.
 - Tell Flo about your business: What you do, where you work and how you like to sound.
 - Pick a plan: Choose your hours, then switch on the employees you want to start with.
-- Say yes: The employee shows you its work, and it goes out when you say yes.
+- Say yes: The employee shows you the work, and it goes out when you say yes.
 - You stay in charge: Emails, posts and web pages wait for your yes before they go out.
 - No setup fee: There is nothing to pay before you start.
 - Change your plan any time: Move to more hours or fewer whenever you like. Cancel any time.
@@ -87,7 +87,7 @@ Q: Can I ask about an employee that is coming soon? A: Yes. Say which one when y
 Q: What if I need to move it? A: The booking email has a link to move or cancel it, up to the time it starts.
 
 ## Invoices sent and chased. Bill does the asking. (https://overtoflo.ai/agents/accounts/)
-Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month it will send a summary of your numbers. Tell us you are interested and we will let you know when it is ready.
+Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month he will send a summary of your numbers. Tell us you are interested and we will let you know when he is ready.
 What Bill will do for you.
 - Texts the invoice: Will send the invoice by text as soon as the job is done.
 - Sends polite reminders: Will remind the customer at 7, 14 and 21 days, in a friendly tone.
@@ -98,28 +98,28 @@ How it will work.
 - Job done, invoice goes: Bill will text the invoice when the job is done.
 - Reminders go at 7, 14 and 21 days: Each one is polite. You decide whether you see it first.
 - A summary each month: Bill will send a short summary of the numbers.
-You decide what Bill sends by itself.
+You decide what Bill sends by himself.
 Every invoice will wait for your yes. For payment reminders you will have a choice, and you can change it any time.
 - Asks me first: Each reminder will wait for you in Approvals.
 - Acts within my limits: The early, friendly reminders can go by themselves. The rest wait for you.
-- Acts on its own: Reminder emails will go out on time and you will see what was sent.
+- Acts on his own: Reminder emails will go out on time and you will see what was sent.
 Who Bill is for.
 Bill suits a business that does the work and then has to ask for the money. Bill is for a business.
 - A good fit: 
 Questions about Bill.
-Q: When will it be ready? A: We do not have a date to give you yet. Use "Tell me when it is ready" and we will contact you once it is working.
+Q: When will he be ready? A: We do not have a date to give you yet. Use "Tell me when he is ready" and we will contact you once he is working.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Bill will join the plan you are on at no extra cost.
-Q: Do I need to set anything up? A: When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business.
+Q: Do I need to set anything up? A: When he is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business.
 Q: Will the reminders upset my customers? A: They will be polite. Unless you choose otherwise, you will see each one before it goes.
-Q: Does Bill give tax, investment or lending advice? A: No. Bill will not give tax, investment or lending advice. It will send invoices and reminders and summarise your numbers.
-Q: Can I stop it? A: Yes. Move the setting back to "Asks me first", or cancel any time.
-Q: Will it get me paid by a certain date? A: Bill will do the asking, politely and on time. It cannot decide when a customer pays.
+Q: Does Bill give tax, investment or lending advice? A: No. Bill will not give tax, investment or lending advice. He will send invoices and reminders and summarise your numbers.
+Q: Can I stop him? A: Yes. Move the setting back to "Asks me first", or cancel any time.
+Q: Will he get me paid by a certain date? A: Bill will do the asking, politely and on time. He cannot decide when a customer pays.
 
 ## Know your visitors. Tally reports every Monday. (https://overtoflo.ai/agents/data/)
-Tally is getting ready to tell you what visitors do on your website: who comes, where they come from and what they look at. Tell us you are interested and we will let you know when it is ready.
+Tally is getting ready to tell you what visitors do on your website: who comes, where they come from and what they look at. Tell us you are interested and we will let you know when she is ready.
 What Tally will do for you.
 - Sets up Google Analytics: Will set it up for you. You sign in with Google once and agree to Google's terms. Tally sets up the rest.
-- Adds the tracking code: Will put the tracking code on your website. On a website Paige built it does this for you. On any other website it gives you one short code and shows you where to paste it.
+- Adds the tracking code: Will put the tracking code on your website. On a website Paige built, Tally does this for you. On any other website she gives you one short code and shows you where to paste it.
 - A plain report every Monday: Will show visitors this week against last week.
 - Where visitors come from: Will show which pages people look at, and whether they came from Google, Facebook or typing your address.
 - Which pages lead to an enquiry: Will show the pages people were on before they got in touch.
@@ -129,19 +129,20 @@ How it will work.
 - Tally adds the tracking code: On a website Paige built, Tally adds it. On any other website, Tally shows you where to paste one short code.
 - You get a report every Monday: Visitors this week against last week, in plain words.
 Tally reports. You decide.
-Tally will read your figures and explain them. It will not change your website without asking.
+Tally will read your figures and explain them. She will not change your website without asking.
 - The reports write themselves: Tally will read the figures and tell you what they mean.
-- It asks first: Anything it wants to add to your website will wait for you.
+- She asks first: Anything she wants to add to your website will wait for you.
 - The team can use it: What Tally finds helps Finn, Poppy and Paige choose what to do next.
 Who Tally is for.
 Tally suits a business with a website that wants to know if it is working.
 - A good fit: 
 Questions about Tally.
+Q: When will she be ready? A: We do not have a date to give you yet. Use "Tell me when she is ready" and we will contact you once she is working.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Tally will join the plan you are on at no extra cost.
 Q: Do I need a Google account? A: Yes. If you do not have one, Tally shows you how to make one with your own email address. Google asks you to make it yourself.
 Q: Does my website need a cookie notice? A: Yes. UK rules ask for one when you measure visitors this way. On a website Paige built, Tally adds it. On another website, Tally tells you what to add.
-Q: Does Tally change my website? A: Only to add the tracking code. It will not change anything else.
-Q: How is it different from Finn? A: Finn plans and writes what helps people find you. Tally will show what visitors do once they arrive.
+Q: Does Tally change my website? A: Only to add the tracking code. She will not change anything else.
+Q: How is she different from Finn? A: Finn plans and writes what helps people find you. Tally will show what visitors do once they arrive.
 
 ## Stay top of mind. Ellie writes the emails. (https://overtoflo.ai/agents/email/)
 Ellie writes your marketing emails and sequences, and nurtures your leads until they are ready to buy. Every email sounds like you and goes only to your own contacts. Approve a sequence and each email goes out on its day.
@@ -166,12 +167,12 @@ Ellie suits a business or a job with people who are happy to hear from it.
 - A good fit: 
 Questions about Ellie.
 Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up, tell Flo about your business, and add your contacts one by one or from a file.
-Q: Does it send emails without asking? A: No. Each set waits for your approval. If you change the words, it asks you again.
+Q: Does she send emails without asking? A: No. Each set waits for your approval. If you change the words, she asks you again.
 Q: Who are the emails from? A: They carry your business name, and replies come to your own inbox.
 Q: Who gets them? A: Only contacts you have marked as happy to hear from you. Every email has an opt-out link.
 Q: Can I send different emails to different customers? A: Yes. A set can be for everyone, for one type of customer, or for people interested in one service.
-Q: How is it different from Poppy? A: Poppy writes social media posts. Ellie looks after email.
-Q: Can I stop it? A: Yes. Pause a set, pause Ellie, or cancel any time.
+Q: How is she different from Poppy? A: Poppy writes social media posts. Ellie looks after email.
+Q: Can I stop her? A: Yes. Pause a set, pause Ellie, or cancel any time.
 
 ## Meet Flo. The brain behind your team. (https://overtoflo.ai/agents/flo/)
 Flo gets to know your business, gives each task to the right employee and tells you every morning what has been done. She is part of every plan, at no extra charge.
@@ -194,15 +195,15 @@ Q: Can I turn the daily brief off? A: Yes. You can change its time or switch it 
 Q: Does Flo act without asking? A: Flo suggests, plans and reports. When she gives a task to an employee, the finished work still waits for your approval.
 
 ## Contracts in plain English. Lex reads them. (https://overtoflo.ai/agents/legal/)
-Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. It is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.
+Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. He is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.
 What Lex will do for you.
-- Drafts simple agreements: Will draft a simple agreement from what you tell it.
+- Drafts simple agreements: Will draft a simple agreement from what you tell him.
 - Drafts letters: Will draft a letter for you to read, change and send yourself.
 - Reads a contract: Will read a contract you have been sent.
 - Explains the risky parts: Will explain the risky parts in plain English, so you know what to ask about.
 How it will work.
 - Sign up and tell Flo about you: You set it up yourself.
-- Tell Lex what you need: Ask for a draft, or give it a contract to read.
+- Tell Lex what you need: Ask for a draft, or give him a contract to read.
 - Read what Lex produces: A draft, or a plain English explanation of the risky parts.
 - You decide what to do: Lex never signs or sends anything. That is always you.
 Lex never signs or sends anything.
@@ -215,10 +216,10 @@ Lex suits anyone who has to read or write an agreement.
 - A good fit: 
 Questions about Lex.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Lex will join the plan you are on at no extra cost.
-Q: Is Lex a solicitor? A: No. Lex is not a solicitor and does not give legal advice. It will draft and explain. For advice you rely on, speak to a solicitor.
-Q: Will it sign or send anything? A: Never. Lex will not sign or send anything. You read it, and you decide.
-Q: Can I stop it? A: Yes. You can cancel any time.
-Q: Can it read any contract? A: It will read a contract and explain the risky parts. It will not tell you whether to sign.
+Q: Is Lex a solicitor? A: No. Lex is not a solicitor and does not give legal advice. He will draft and explain. For advice you rely on, speak to a solicitor.
+Q: Will he sign or send anything? A: Never. Lex will not sign or send anything. You read it, and you decide.
+Q: Can I stop him? A: Yes. You can cancel any time.
+Q: Can he read any contract? A: He will read a contract and explain the risky parts. He will not tell you whether to sign.
 
 ## A week of posts every Monday. Poppy writes them. (https://overtoflo.ai/agents/marketing/)
 Poppy plans a week of social posts for you and writes them in your own voice, each with an idea for a photo. Every post waits for your approval. You can change the words or say no. Then you copy it and post. Short videos, and adverts for Facebook and Instagram, are coming soon.
@@ -228,15 +229,15 @@ What Poppy does for you.
 - Suggests a photo: Every post comes with an idea for a photo, so you know what to take.
 - Waits for your approval: Nothing is final until you approve it. You can change the words or say no.
 - Ready to copy and post: Approved posts are ready to copy to Facebook, Instagram, LinkedIn or Google Business Profile.
-- Keeps to the facts: Poppy never invents prices, offers, reviews or facts. It uses what you have told it.
+- Keeps to the facts: Poppy never invents prices, offers, reviews or facts. She uses what you have told her.
 Coming soon to Poppy.
 Poppy is getting ready to do more for your social media. Each of these will wait for your approval, like every post.
 - Short videos: Poppy will make short videos to go with your posts. Poppy with video will include 8 videos a month.
 - Adverts for Facebook and Instagram: Poppy will write the words for an advert and suggest the picture. You place it in your own advert account.
-- Posting for you: Poppy will post an approved post by itself, one network at a time.
+- Posting for you: Poppy will post an approved post by herself, one network at a time.
 A simple Monday routine.
 - Tell Flo about your business: Poppy uses it to write about the right things in the right voice. Flo can read your website.
-- Poppy plans the week: Every Monday it plans a week of posts and writes each one, with a photo idea.
+- Poppy plans the week: Every Monday she plans a week of posts and writes each one, with a photo idea.
 - You say yes, change it or say no: Posts appear under "Waiting for your approval" on your phone.
 - Copy it and post: Approved posts are ready for Facebook, Instagram, LinkedIn or Google Business Profile.
 Nothing is posted until you say yes.
@@ -251,13 +252,13 @@ Questions about Poppy.
 Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself. You sign up and tell Flo about your business. Flo can read your website. Poppy then uses it every week.
 Q: Will Poppy post for me? A: Not yet. Today approved posts are ready to copy and post to Facebook, Instagram, LinkedIn or Google Business Profile. Posting by itself is coming later, one network at a time.
 Q: Does Poppy make videos or adverts? A: Not yet. Short videos are coming soon with Poppy with video, which will include 8 videos a month. Poppy will also write adverts for Facebook and Instagram, for you to place in your own advert account.
-Q: Will it make things up? A: No. Poppy never invents prices, offers, reviews or facts. It uses what you have told it.
+Q: Will it make things up? A: No. Poppy never invents prices, offers, reviews or facts. She uses what you have told her.
 Q: Can I change a post? A: Yes. Each post waits for your approval. You can change the words, or say no and it is not used.
-Q: Can I stop it? A: Yes. Pause it, or cancel any time.
+Q: Can I stop her? A: Yes. Pause her, or cancel any time.
 Q: Who takes the photos? A: You do. Each post comes with an idea for a photo, so the pictures are really yours.
 
 ## A tidier inbox. Iris will sort it. (https://overtoflo.ai/agents/personal-assistant/)
-Iris is getting ready to sort your inbox, draft a reply to every email that needs one and keep your diary. Tell us you are interested and we will let you know when it is ready.
+Iris is getting ready to sort your inbox, draft a reply to every email that needs one and keep your diary. Tell us you are interested and we will let you know when she is ready.
 What Iris will do for you.
 - Sorts your inbox: Will put your inbox in order, so you can see what needs you.
 - Drafts your replies: Will draft a reply to every email that needs one, for you to check and send.
@@ -278,28 +279,28 @@ Who Iris is for.
 Iris suits anyone with an inbox and a diary to keep.
 - A good fit: 
 Questions about Iris.
-Q: Does it send emails without asking? A: No. Iris will draft each reply. You check it and send it.
-Q: Which email and calendars will it work with? A: Google and Microsoft.
+Q: Does she send emails without asking? A: No. Iris will draft each reply. You check it and send it.
+Q: Which email and calendars will she work with? A: Google and Microsoft.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Iris will join the plan you are on at no extra cost.
-Q: How is it different from Bella? A: Bella (Receptionist) answers your business calls. Iris will look after your inbox and diary.
-Q: How is it different from Ellie? A: Iris will help you reply to the emails you get. Ellie writes marketing emails to people who are happy to hear from you.
+Q: How is she different from Bella? A: Bella (Receptionist) answers your business calls. Iris will look after your inbox and diary.
+Q: How is she different from Ellie? A: Iris will help you reply to the emails you get. Ellie writes marketing emails to people who are happy to hear from you.
 
 ## Missed calls, answered. Bella picks up. (https://overtoflo.ai/agents/receptionist/)
-When you cannot get to the phone, Bella answers on your existing number. It takes the name, the job and the address, answers the usual questions from what you have told it, then texts you a short summary. It answers the chat on your website too.
+When you cannot get to the phone, Bella answers on your existing number. She takes the name, the job and the address, answers the usual questions from what you have told her, then texts you a short summary. She answers the chat on your website too.
 What Bella does for you.
 - Answers when you cannot: Forward your missed calls and Bella picks up. Callers get an answer instead of a ringing tone.
-- Takes the details: It asks for the name, the job and the address, so you know who rang and what they need.
-- Answers the usual questions: Opening hours, areas you cover and the things you get asked every week. It answers from what you told it, and nothing else.
+- Takes the details: She asks for the name, the job and the address, so you know who rang and what they need.
+- Answers the usual questions: Opening hours, areas you cover and the things you get asked every week. She answers from what you told her, and nothing else.
 - Texts you a summary: A short text after each call, so you can ring back the people who matter first.
-- Change it from your phone: Tell it you are away, pause it, or change your opening hours and the areas you cover. No need to sit at a desk.
-- Honest about being automated: Bella says it is automated. Callers know where they stand.
+- Change it from your phone: Tell her you are away, pause her, or change your opening hours and the areas you cover. No need to sit at a desk.
+- Honest about being automated: Bella says she is automated. Callers know where they stand.
 Keep your number, or give out Bella's.
 Bella gets a UK number of its own when you switch it on. Use it one way or both.
 - Keep your number: Callers ring the number they already know. When you do not pick up, or the line is busy, the call goes to Bella. You still take the calls you can.
 - Give out Bella's number: Put Bella's number on your website, your adverts or your Google listing, and Bella answers every call to it. Handy for a campaign, a second line or out of hours.
 Bella answers your website chat.
 Add one line to your website and visitors can ask Bella a question day or night. It is included with Bella.
-- Answers from what Flo knows: What you do, where you work, when you are open and the prices you choose to share. If it is not sure, it says so and offers to pass the question on.
+- Answers from what Flo knows: What you do, where you work, when you are open and the prices you choose to share. If she is not sure, she says so and offers to pass the question on.
 - Turns chats into leads: When a visitor leaves a phone number or email, they go into your CRM with the whole conversation, ready for you to follow up.
 - Looks like yours: Choose the name, the colour and the greeting, and use Bella's face or your own logo. Try it in My Flo before your visitors do.
 Four steps, a few minutes.
@@ -308,10 +309,10 @@ Four steps, a few minutes.
 - Forward your calls, or give out Bella's number: Send the calls you miss to Bella (on a mobile it is three short codes), and your number stays the same. Or put Bella's own number wherever you like.
 - Read your summaries: After each call you get a text. Anything that needs a yes waits for you under "Waiting for your approval".
 You decide what Bella knows and says.
-Bella answers calls and chats straight away, so nobody is kept waiting. You choose what it can tell them.
-- Only your facts: It uses the facts you have given it. If it is not sure, it takes a message for you.
-- Your greeting: Choose how it says hello, the voice it uses and the questions it asks.
-- Pause it any time: Pause Bella or say you are away, and switch it back on when you like.
+Bella answers calls and chats straight away, so nobody is kept waiting. You choose what she can tell them.
+- Only your facts: She uses the facts you have given her. If she is not sure, she takes a message for you.
+- Your greeting: Choose how she says hello, the voice she uses and the questions she asks.
+- Pause it any time: Pause Bella or say you are away, and switch her back on when you like.
 Who Bella is for.
 Bella is for businesses that miss calls because the work comes first.
 - A good fit: 
@@ -320,15 +321,15 @@ Q: Do I need to set anything up? A: A few minutes of it, and you do it yourself.
 Q: Do I need a new phone number? A: No. Bella can answer on the number you already have: you forward the calls you miss, and callers ring the same number they always have. Bella also gets a UK number of its own, which you can give out if you want Bella to answer every call to it.
 Q: How do I put the chat on my website? A: Copy one line from My Flo and paste it into your website, or send it to whoever looks after it. The chat only works on the websites you list.
 Q: Is the website chat extra? A: No. It is included with Bella.
-Q: Does it say it is automated? A: Yes. Bella tells callers it is automated, and the website chat is marked as an AI assistant. It does not pretend to be a person.
+Q: Does she say she is automated? A: Yes. Bella tells callers she is automated, and the website chat is marked as an AI assistant. She does not pretend to be a person.
 Q: Does Bella look after my inbox and diary? A: No. Bella answers your calls and your website chat. Inbox and diary work belongs to Iris (Personal assistant), which is coming soon.
-Q: What if it does not know the answer? A: It answers the usual questions from what you told it. For anything else it takes the details and passes them on in your text summary, so you can ring back.
-Q: Can I stop it? A: Yes. Tell it you are away, pause it from your phone, or cancel any time. You can also change your opening hours and areas from your phone.
+Q: What if she does not know the answer? A: She answers the usual questions from what you told her. For anything else she takes the details and passes them on in your text summary, so you can ring back.
+Q: Can I stop her? A: Yes. Tell her you are away, pause her from your phone, or cancel any time. You can also change your opening hours and areas from your phone.
 
 ## Need a new starter? Hand it to Roberto. (https://overtoflo.ai/agents/recruitment/)
-Roberto is getting ready to write your job advert, keep every application in one list and get the interviews in your diary. You decide who to meet and who to hire. Tell us you are interested and we will let you know when it is ready.
+Roberto is getting ready to write your job advert, keep every application in one list and get the interviews in your diary. You decide who to meet and who to hire. Tell us you are interested and we will let you know when he is ready.
 What Roberto will do for you.
-- Writes the job advert: Tell it who you need. It will write the advert, ready for you to check and post.
+- Writes the job advert: Tell him who you need. He will write the advert, ready for you to check and post.
 - Keeps applications together: Every application in one list, next to the things you said matter for the job.
 - Drafts your replies: A reply for every applicant, for you to check before it goes.
 - Books the interviews: Offers times that suit your diary and sends a reminder.
@@ -347,13 +348,13 @@ Who Roberto is for.
 Roberto suits a business that hires without an HR department.
 - A good fit: 
 Questions about Roberto.
-Q: Will it decide who gets the job? A: No. Roberto will show you how each person meets what you asked for. You decide who to meet and who to hire.
-Q: Does it give employment law advice? A: No. Roberto will help with the everyday work of hiring. For advice about employment law, speak to a qualified adviser.
+Q: Will he decide who gets the job? A: No. Roberto will show you how each person meets what you asked for. You decide who to meet and who to hire.
+Q: Does he give employment law advice? A: No. Roberto will help with the everyday work of hiring. For advice about employment law, speak to a qualified adviser.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Roberto will join the plan you are on at no extra cost.
-Q: How is it different from Lex? A: Roberto will help you find and welcome new people. Lex (Legal) will draft simple agreements and explain contracts in plain English.
+Q: How is he different from Lex? A: Roberto will help you find and welcome new people. Lex (Legal) will draft simple agreements and explain contracts in plain English.
 
 ## See where the money is. Rev keeps track. (https://overtoflo.ai/agents/revops/)
-Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. It will report to you and never write to your customers. Tell us you are interested and we will let you know.
+Revenue operations means keeping track of every enquiry and quote, so you can see where the money is. Rev is getting ready to do that for you. He will report to you and never write to your customers. Tell us you are interested and we will let you know.
 What Rev will do for you.
 - A weekly money report: Will show what came in, what is quoted and what is likely next.
 - Quotes nobody answered: Will list the quotes you sent that nobody has answered.
@@ -363,8 +364,8 @@ What Rev will do for you.
 - A simple forecast: Will estimate likely income for the next four to eight weeks, from your own figures.
 How it will work.
 - Give Rev your list: To begin with, Rev works from a list you type in or upload.
-- Rev reports each week: You see where the money is. It hands the follow-up to Skye and the unpaid invoice to Bill.
-- Rev reads from the team: After that, it reads from the rest of the team: the calls Bella answers, the quotes Skye writes and the invoices Bill sends.
+- Rev reports each week: You see where the money is. He hands the follow-up to Skye and the unpaid invoice to Bill.
+- Rev reads from the team: After that, he reads from the rest of the team: the calls Bella answers, the quotes Skye writes and the invoices Bill sends.
 Nothing is sent until you say yes.
 Rev will watch the numbers and tell you what needs attention. You decide what to do about it.
 - See it first: When a customer needs a nudge, the message will wait for you in Approvals.
@@ -376,12 +377,12 @@ Rev suits a business that wants to see where its money is.
 Questions about Rev.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Rev will join the plan you are on at no extra cost.
 Q: What does revenue operations mean? A: It means keeping track of every enquiry and quote, so you can see where the money is and what to do next.
-Q: Does it contact my customers? A: No. Rev will report to you. It will never write to your customers.
+Q: Does he contact my customers? A: No. Rev will report to you. He will never write to your customers.
 Q: Do I need any other software? A: No. To begin with, Rev will work from a list you type in or upload.
 Q: Is the forecast a promise? A: No. It is an estimate made from your own figures.
 
 ## New customers, found for you. Skye finds them and follows up. (https://overtoflo.ai/agents/sales/)
-Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.
+Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. She will write your quotes too. Tell us you are interested and we will let you know when she is ready.
 What Skye will do for you.
 - Finds the right customers: Will find businesses that match the customers you describe, and show you why each one fits.
 - Writes the first email: Will write a short, personal first email that sounds like you.
@@ -402,12 +403,12 @@ Skye suits a business that sells to other businesses. It also suits a person in 
 - A good fit: 
 Questions about Skye.
 Q: What will it cost? A: Nothing extra. Every plan has the whole team in it, so Skye will join the plan you are on at no extra cost.
-Q: Does it send emails without asking? A: No. Skye will prepare each email and wait for your approval.
-Q: Whose email address does it send from? A: Yours, if you use Outlook, so replies come straight back to you. With Gmail, Skye will write to people who have already been in touch. Google does not allow first emails to anyone else, so you will send those yourself.
-Q: Does it follow the rules on business email? A: Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again.
-Q: Does it use LinkedIn? A: Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands.
-Q: Does it cold call? A: No. Skye will write, follow up and book calls. You make the call.
-Q: Will it win me the work? A: Nobody can promise a sale, and Skye does not. It will keep new conversations starting so that you always have people to talk to.
+Q: Does she send emails without asking? A: No. Skye will prepare each email and wait for your approval.
+Q: Whose email address does she send from? A: Yours, if you use Outlook, so replies come straight back to you. With Gmail, Skye will write to people who have already been in touch. Google does not allow first emails to anyone else, so you will send those yourself.
+Q: Does she follow the rules on business email? A: Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again.
+Q: Does she use LinkedIn? A: Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands.
+Q: Does she cold call? A: No. Skye will write, follow up and book calls. You make the call.
+Q: Will she win me the work? A: Nobody can promise a sale, and Skye does not. She will keep new conversations starting so that you always have people to talk to.
 
 ## Get found by customers who are already searching for you. (https://overtoflo.ai/agents/search/)
 Finn finds out what they search for and writes the articles that answer them. He also gives you a clear plan for getting into AI answers.
@@ -496,7 +497,7 @@ Your week of posts.
 - Poppy: your week of posts: Say yes, change the words or say no, then copy a post and put it on your page.
 - Poppy: choosing networks and posts a week: Choose your networks, how many posts a week, and what to post about.
 Stay in charge.
-- Pausing, stopping or cancelling an employee: Pause an employee, switch it off, or change your mind.
+- Pausing, stopping or cancelling an employee: Pause an employee, switch them off, or change your mind.
 - Using the help chat: Ask a question any time, or ask a person.
 Questions about the guides.
 Q: Do I need an account to read the guides? A: No. The guides are open to everyone. You need My Flo to follow the steps.
@@ -518,18 +519,18 @@ Q: Do I need a password? A: No. Each time you sign in we send a six-digit code t
 Q: The code has not arrived. What now? A: Check that you typed the mobile number or email you gave us. Then choose Send a new code. A code is only sent to a number or email that has an account.
 
 ## Pause or switch off an employee. Any time. (https://overtoflo.ai/resources/help/pause-stop-or-cancel-an-agent/)
-You can pause an employee for a while, or switch it off. You do both from Your employees.
+You can pause an employee for a while, or switch them off. You do both from Your employees.
 Only the account owner can pause or switch off an employee. Pausing keeps the employee and its payment. Switching off cancels it at the end of what you have paid for.
 Pause or switch off in four steps.
 - Find the employee: On My Flo, open Your employees. Each employee shows a small label, On or Paused.
 - To pause, choose Pause: The label changes to Paused. Poppy stops writing new posts. To carry on, choose Switch back on.
 - To cancel, choose Switch off: My Flo asks you to confirm. It tells you the date the employee keeps working until, then stops, and that you will not be charged again. Choose Yes, switch off, or No, keep it on.
-- Changed your mind?: After switching off, the employee shows Ends on and the date. Before then, choose Keep Poppy (or the employee's name) and it carries on.
+- Changed your mind?: After switching off, the employee shows Ends on and the date. Before then, choose Keep Poppy (or the employee's name) and they carry on.
 Good to know.
 A paused employee is still paid for. My Flo says so: "Paused. You are still paying for it until you switch it off." A switched off employee keeps working until the end of the period you paid for. You do not have to pause an employee to stop something going out. Emails, posts and web pages wait for your yes. If you have phone answering, Pause Bella and I'm away are separate settings for that employee. Choose Change card to update your card.
 Quick answers.
 Q: Will I be charged after I switch off? A: No. My Flo says you will not be charged again. The employee keeps working until the end of the period you have paid for, then stops.
-Q: Can I switch an employee on again later? A: Yes. It appears under More employees, and you switch it on the same way as before.
+Q: Can I switch an employee on again later? A: Yes. They appear under More employees, and you switch them on the same way as before.
 
 ## Poppy settings. Your networks, your pace. (https://overtoflo.ai/resources/help/poppy-networks-and-posts-a-week/)
 Choose where Poppy writes for, how many posts a week you want, and what to talk about.
@@ -541,7 +542,7 @@ Set up Poppy in five steps.
 - Say what to post about: Under What to post about, add ideas such as the jobs you do most, seasonal reminders or tips. Under What never to say, add anything Poppy should steer clear of. Each box takes up to 600 characters.
 - Choose Save: You will see "Saved. Poppy will use this for your next posts."
 Good to know.
-Want posts now rather than on Monday? Choose Write some posts now. You will see "Poppy is writing..." and new posts appear under Waiting for your approval. A day that already has a post waiting is left alone, so pressing the button twice does not double up. There are limits. Poppy can write for you on demand up to three times a day, and up to 40 posts in a month. My Flo shows how many it has written this month. Poppy plans posts across the coming days, starting tomorrow. If Poppy is paused, Write some posts now is hidden. Switch Poppy back on to get new posts.
+Want posts now rather than on Monday? Choose Write some posts now. You will see "Poppy is writing..." and new posts appear under Waiting for your approval. A day that already has a post waiting is left alone, so pressing the button twice does not double up. There are limits. Poppy can write for you on demand up to three times a day, and up to 40 posts in a month. My Flo shows how many she has written this month. Poppy plans posts across the coming days, starting tomorrow. If Poppy is paused, Write some posts now is hidden. Switch Poppy back on to get new posts.
 Quick answers.
 Q: Can I pick just one network? A: Yes. Tick one and leave the others. You must keep at least one ticked.
 Q: Where do the posts go? A: Poppy writes the posts. You copy them and post them yourself, on the networks you chose.
@@ -557,7 +558,7 @@ From post to page in six steps.
 - Copy it and post: After a yes, the post moves to Ready to post. Choose Copy the words, then Open Facebook (or the name of your network) and paste. For LinkedIn the post box opens with the words already in it.
 - Mark it as posted: Back on My Flo, choose I have posted it. You will see "Marked as posted."
 Good to know.
-Poppy plans a new week every Monday morning. When you first switch it on, Poppy also writes a first plan once your details are in. Poppy needs your business details first. If Tell Flo about you is not finished, it asks you to finish it. For now Poppy asks before every post. Posting by itself comes later. Poppy suggests a photo to take. It does not make pictures, so the photos are yours. If the copy button cannot copy for you, the words appear selected so you can copy them by hand.
+Poppy plans a new week every Monday morning. When you first switch her on, Poppy also writes a first plan once your details are in. Poppy needs your business details first. If Tell Flo about you is not finished, she asks you to finish it. For now Poppy asks before every post. Posting by itself comes later. Poppy suggests a photo to take. She does not make pictures, so the photos are yours. If the copy button cannot copy for you, the words appear selected so you can copy them by hand.
 Quick answers.
 Q: What if I say no to a post? A: It is not used. You can add a short reason if you like, but you do not have to.
 Q: Can I ask for posts before Monday? A: Yes. The guide on networks and posts a week explains the Write some posts now button.
@@ -585,7 +586,7 @@ Tell Flo in five steps.
 - Choose how you like to sound: Pick Friendly, Professional or Straight to the point.
 - Choose Save: You will see "Saved. Your employees know this now." If something is still missing, Flo tells you which answer she needs.
 Good to know.
-Business name, What you do, Where you work, When you are open and How you like to sound must be filled in. The rest is optional. Reading your website saves nothing by itself. You check the answers first, then choose Save. Using Over to Flo for your job or for personal use? The questions are different, for example Your job and What you want help with. Later, choose Edit under About you to change an answer. Recent changes shows what was changed. Poppy writes from what you have told it. The more you add, the more the posts sound like you.
+Business name, What you do, Where you work, When you are open and How you like to sound must be filled in. The rest is optional. Reading your website saves nothing by itself. You check the answers first, then choose Save. Using Over to Flo for your job or for personal use? The questions are different, for example Your job and What you want help with. Later, choose Edit under About you to change an answer. Recent changes shows what was changed. Poppy writes from what you have told her. The more you add, the more the posts sound like you.
 Quick answers.
 Q: Do I have to give my website? A: No. Choose I do not have one and type the answers yourself. A few lines are enough.
 Q: Can someone else on my account change this? A: Only the account owner can. Other people on the account can see the answers.
@@ -628,7 +629,7 @@ Learn My Flo, step by step.
 - Switching on an employee and paying: Choose an employee and pay by card.
 - Poppy: your week of posts: Say yes, change the words or say no.
 - Poppy: choosing networks and posts a week: Choose where Poppy posts and how often.
-- Pausing, stopping or cancelling an employee: Pause an employee or switch it off.
+- Pausing, stopping or cancelling an employee: Pause an employee or switch them off.
 - Using the help chat: Ask a question, or ask a person.
 Practical posts for your business.
 - What to post on social media: A simple weekly pattern for a small business, with three kinds of post.
@@ -678,7 +679,7 @@ What else do people ask about AI employees?
 Q: Is an AI employee a real employee? A: No. It is software that you subscribe to or buy. The word describes the job it takes on, not a legal relationship. You remain responsible for your business and for what it sends on your behalf.
 Q: Do I need to be technical to use one? A: That depends on the product. Some you set up yourself with a few details about your business, and others are set up for you. Ask to see the setup steps before you pay.
 Q: Will it act without asking me? A: Some do by default and some ask first. With Over to Flo, each employee asks first until you choose otherwise, and you can change that setting whenever you like.
-Q: Can customers tell they are dealing with software? A: They should be able to. Choose a product that says plainly that it is automated. Bella tells callers this, and its website chat is marked as an AI assistant.
+Q: Can customers tell they are dealing with software? A: They should be able to. Choose a product that says plainly that it is automated. Bella tells callers this, and her website chat is marked as an AI assistant.
 
 ## What to post on social media when you run a small business. (https://overtoflo.ai/resources/blog/what-to-post-on-social-media-small-business/)
 A simple weekly pattern, so Monday morning does not start with a blank box.

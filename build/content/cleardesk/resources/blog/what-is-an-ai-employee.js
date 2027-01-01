@@ -85,7 +85,7 @@ module.exports = {
         },
         {
           "q": "Can customers tell they are dealing with software?",
-          "a": "They should be able to. Choose a product that says plainly that it is automated. Bella tells callers this, and its website chat is marked as an AI assistant."
+          "a": "They should be able to. Choose a product that says plainly that it is automated. Bella tells callers this, and her website chat is marked as an AI assistant."
         }
       ]
     },
@@ -125,7 +125,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Which job would you hand over first?",
-      "text": "Over to Flo is a team of AI employees for businesses. Each one asks before it acts, until you choose otherwise.",
+      "text": "Over to Flo is a team of AI employees for businesses. They all ask before they act, until you choose otherwise.",
       "ctas": [
         {
           "label": "Meet the employees",

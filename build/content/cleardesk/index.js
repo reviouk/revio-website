@@ -34,7 +34,7 @@ module.exports = {
     { label: 'Get started', href: '/book/', style: 'mint' },
     { label: 'Meet the employees', href: '#agents', style: 'ghost' },
   ],
-  heroProof: ['Set up by you, in minutes', 'Every employee asks before it acts, until you say otherwise', 'Cancel any time'],
+  heroProof: ['Set up by you, in minutes', 'Every employee asks before they act, until you say otherwise', 'Cancel any time'],
   sections: [
     {
       /* The animated picture: twelve employees round Flo, the built-in brain in the middle. */
@@ -83,7 +83,7 @@ module.exports = {
           mock: { kind: 'draft', title: 'Inbox', rows: [['Alex (sample)', 'Can you do Thursday?', 'Draft ready']], text: 'Hi Alex, Thursday works. Does the morning suit you?', foot: 'Waiting for you to check and send' } },
         { face: 'skye', name: 'Skye', href: '/agents/sales/', soon: true,
           say: 'Skye, find me new leads and follow them up.',
-          line: 'Skye (Sales rep) does your lead generation. It finds businesses that fit, writes to them and books calls in your diary.',
+          line: 'Skye (Sales rep) does your lead generation. She finds businesses that fit, writes to them and books calls in your diary.',
           phone: { role: 'Sales rep', title: 'Follow-ups due', cards: [
             { rows: [['Sample Cafe', 'Replied. Call booked'], ['Example Studio', 'First email. Needs your approval'], ['Demo Lettings', 'No reply yet. Follow-up next']] },
             { top: 'For Example Studio', text: 'Hello, would a short call this week suit you?', buttons: ['Approve', 'Ask for a change'] },
@@ -101,7 +101,7 @@ module.exports = {
           mock: { kind: 'draft', title: 'Email 1 of 2', subject: 'What is new with us this month', text: 'Hello, it has been a while. Here is our latest news and a tip you can use at home.', buttons: ['Approve', 'Ask for a change'], foot: 'Opt-out link included' } },
         { face: 'finn', name: 'Finn', href: '/agents/search/',
           say: 'Finn, help customers find me.',
-          line: 'Finn (SEO specialist) plans what to write, writes the articles and checks each week whether AI answers mention you. It promises no rankings.',
+          line: 'Finn (SEO specialist) plans what to write, writes the articles and checks each week whether AI answers mention you. He promises no rankings.',
           mock: { kind: 'checks', title: 'Weekly check', checks: [['AI tools can read your website'], ['Your phone and area are shown'], ['Questions as headings', 'To fix'], ['Sitemap found'], ['Next article written', 'To read']] } },
         { face: 'paige', name: 'Paige', href: '/agents/website/',
           say: 'Paige, give my website a new look.',
@@ -138,9 +138,9 @@ module.exports = {
       type: 'cards', kicker: 'You stay in charge', h2: 'Nothing goes out until you say yes.', cols: 3,
       lede: 'Emails, posts, articles and web pages wait for you in Approvals. The phone is the one thing that never waits.',
       items: [
-        { icon: 'tick', title: 'See it first', text: 'Each employee does the work, then shows you what it wants to send or publish.' },
+        { icon: 'tick', title: 'See it first', text: 'Each employee does the work, then shows you what they want to send or publish.' },
         { icon: 'chat', title: 'Change it or say no', text: 'Put it in your own words, ask for another version or turn it down.' },
-        { icon: 'phone', title: 'Calls are answered straight away', text: 'Bella picks up by itself and only uses the facts you have given it.' },
+        { icon: 'phone', title: 'Calls are answered straight away', text: 'Bella picks up by herself and only uses the facts you have given her.' },
       ],
     },
     {
@@ -194,7 +194,7 @@ module.exports = {
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I get my money back?', a: 'Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the <a href="/terms/#moneyback">terms</a>.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time, and you can pause an employee whenever you like.' },
-        { q: 'Will an employee ever act without asking me?', a: 'Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by itself, using the facts you have given it. When Bill opens, you can choose to let it send payment reminders by itself.' },
+        { q: 'Will an employee ever act without asking me?', a: 'Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by herself, using the facts you have given her. When Bill opens, you can choose to let him send payment reminders by himself.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
         { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],

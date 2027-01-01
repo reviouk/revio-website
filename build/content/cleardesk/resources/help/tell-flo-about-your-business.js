@@ -68,7 +68,7 @@ module.exports = {
       "type": "prose",
       "kicker": "Good to know",
       "h2": "Good to know.",
-      "html": "<ul><li>Business name, What you do, Where you work, When you are open and How you like to sound must be filled in. The rest is optional.</li><li>Reading your website saves nothing by itself. You check the answers first, then choose <strong>Save</strong>.</li><li>Using Over to Flo for your job or for personal use? The questions are different, for example <strong>Your job</strong> and <strong>What you want help with</strong>.</li><li>Later, choose <strong>Edit</strong> under <strong>About you</strong> to change an answer. <strong>Recent changes</strong> shows what was changed.</li><li>Poppy writes from what you have told it. The more you add, the more the posts sound like you.</li></ul>"
+      "html": "<ul><li>Business name, What you do, Where you work, When you are open and How you like to sound must be filled in. The rest is optional.</li><li>Reading your website saves nothing by itself. You check the answers first, then choose <strong>Save</strong>.</li><li>Using Over to Flo for your job or for personal use? The questions are different, for example <strong>Your job</strong> and <strong>What you want help with</strong>.</li><li>Later, choose <strong>Edit</strong> under <strong>About you</strong> to change an answer. <strong>Recent changes</strong> shows what was changed.</li><li>Poppy writes from what you have told her. The more you add, the more the posts sound like you.</li></ul>"
     },
     {
       "type": "faq",

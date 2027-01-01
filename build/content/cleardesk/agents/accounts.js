@@ -22,10 +22,10 @@ module.exports = {
   "crumbLabel": "Bill (Accounts)",
   "badge": "Coming soon: Bill (Accounts)",
   "h1": "Invoices sent and chased. <em class=\"mint\">Bill does the asking.</em>",
-  "sub": "Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month it will send a summary of your numbers. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Bill is getting ready to text the invoice when the job is done and send a polite reminder at 7, 14 and 21 days. Each month he will send a summary of your numbers. Tell us you are interested and we will let you know when he is ready.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when he is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -96,7 +96,7 @@ module.exports = {
     {
       "type": "cards",
       "kicker": "You stay in charge",
-      "h2": "You decide what Bill sends by itself.",
+      "h2": "You decide what Bill sends by himself.",
       "lede": "Every invoice will wait for your yes. For payment reminders you will have a choice, and you can change it any time.",
       "cols": 3,
       "items": [
@@ -112,7 +112,7 @@ module.exports = {
         },
         {
           "icon": "rocket",
-          "title": "Acts on its own",
+          "title": "Acts on his own",
           "text": "Reminder emails will go out on time and you will see what was sent."
         }
       ]
@@ -168,8 +168,8 @@ module.exports = {
       "h2": "Questions about Bill.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will he be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when he is ready\" and we will contact you once he is working."
         },
         {
           "q": "What will it cost?",
@@ -177,7 +177,7 @@ module.exports = {
         },
         {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
+          "a": "When he is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
         },
         {
           "q": "Will the reminders upset my customers?",
@@ -185,15 +185,15 @@ module.exports = {
         },
         {
           "q": "Does Bill give tax, investment or lending advice?",
-          "a": "No. Bill will not give tax, investment or lending advice. It will send invoices and reminders and summarise your numbers."
+          "a": "No. Bill will not give tax, investment or lending advice. He will send invoices and reminders and summarise your numbers."
         },
         {
-          "q": "Can I stop it?",
+          "q": "Can I stop him?",
           "a": "Yes. Move the setting back to \"Asks me first\", or cancel any time."
         },
         {
-          "q": "Will it get me paid by a certain date?",
-          "a": "Bill will do the asking, politely and on time. It cannot decide when a customer pays."
+          "q": "Will he get me paid by a certain date?",
+          "a": "Bill will do the asking, politely and on time. He cannot decide when a customer pays."
         }
       ]
     },
@@ -214,7 +214,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Bill when you book and we will tell you when it is ready."
+      "note": "Mention Bill when you book and we will tell you when he is ready."
     }
   ]
 };

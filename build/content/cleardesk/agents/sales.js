@@ -23,10 +23,10 @@ module.exports = {
   "crumbLabel": "Skye (Sales rep)",
   "badge": "Coming soon: Skye (Sales rep)",
   "h1": "New customers, found for you. <em class=\"mint\">Skye finds them and follows up.</em>",
-  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. It will write your quotes too. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Skye is getting ready to find businesses that match the customers you want, write the first email and every follow-up, read the replies and book calls in your diary. She will write your quotes too. Tell us you are interested and we will let you know when she is ready.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when she is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -180,36 +180,36 @@ module.exports = {
       "h2": "Questions about Skye.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will she be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when she is ready\" and we will contact you once she is working."
         },
         {
           "q": "What will it cost?",
           "a": "Nothing extra. Every plan has the whole team in it, so Skye will join the plan you are on at no extra cost."
         },
         {
-          "q": "Does it send emails without asking?",
+          "q": "Does she send emails without asking?",
           "a": "No. Skye will prepare each email and wait for your approval."
         },
         {
-          "q": "Whose email address does it send from?",
+          "q": "Whose email address does she send from?",
           "a": "Yours, if you use Outlook, so replies come straight back to you. With Gmail, Skye will write to people who have already been in touch. Google does not allow first emails to anyone else, so you will send those yourself."
         },
         {
-          "q": "Does it follow the rules on business email?",
+          "q": "Does she follow the rules on business email?",
           "a": "Yes. Every email will carry a simple way to opt out, and anyone who does is never emailed again."
         },
         {
-          "q": "Does it use LinkedIn?",
+          "q": "Does she use LinkedIn?",
           "a": "Skye will write LinkedIn messages for you to send yourself, so your account stays in your hands."
         },
         {
-          "q": "Does it cold call?",
+          "q": "Does she cold call?",
           "a": "No. Skye will write, follow up and book calls. You make the call."
         },
         {
-          "q": "Will it win me the work?",
-          "a": "Nobody can promise a sale, and Skye does not. It will keep new conversations starting so that you always have people to talk to."
+          "q": "Will she win me the work?",
+          "a": "Nobody can promise a sale, and Skye does not. She will keep new conversations starting so that you always have people to talk to."
         }
       ]
     },
@@ -230,7 +230,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Skye when you book and we will tell you when it is ready."
+      "note": "Mention Skye when you book and we will tell you when she is ready."
     }
   ]
 };

@@ -123,7 +123,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of AI employees for businesses of any size. Each one asks before it acts.",
+      "text": "Over to Flo is a team of AI employees for businesses of any size. They all ask before they act.",
       "ctas": [
         {
           "label": "Meet the employees",

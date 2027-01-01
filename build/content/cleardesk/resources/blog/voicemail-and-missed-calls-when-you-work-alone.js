@@ -91,7 +91,7 @@ module.exports = {
       "kicker": "Where Over to Flo fits",
       "h2": "When you cannot pick up.",
       "body": [
-        "<a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is the Over to Flo employee for missed calls. It answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
+        "<a href=\"/agents/receptionist/\">Bella (Receptionist)</a> is the Over to Flo employee for missed calls. She answers the calls you cannot take, and then texts you a summary so you can ring back with everything you need."
       ]
     },
     {
@@ -125,7 +125,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of AI employees for businesses of any size. Each one asks before it acts.",
+      "text": "Over to Flo is a team of AI employees for businesses of any size. They all ask before they act.",
       "ctas": [
         {
           "label": "Meet the employees",

@@ -28,10 +28,10 @@ module.exports = {
   "crumbLabel": "Iris (Personal assistant)",
   "badge": "Coming soon: Iris (Personal assistant)",
   "h1": "A tidier inbox. <em class=\"mint\">Iris will sort it.</em>",
-  "sub": "Iris is getting ready to sort your inbox, draft a reply to every email that needs one and keep your diary. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Iris is getting ready to sort your inbox, draft a reply to every email that needs one and keep your diary. Tell us you are interested and we will let you know when she is ready.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when she is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -184,15 +184,15 @@ module.exports = {
       "h2": "Questions about Iris.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will she be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when she is ready\" and we will contact you once she is working."
         },
         {
-          "q": "Does it send emails without asking?",
+          "q": "Does she send emails without asking?",
           "a": "No. Iris will draft each reply. You check it and send it."
         },
         {
-          "q": "Which email and calendars will it work with?",
+          "q": "Which email and calendars will she work with?",
           "a": "Google and Microsoft."
         },
         {
@@ -200,11 +200,11 @@ module.exports = {
           "a": "Nothing extra. Every plan has the whole team in it, so Iris will join the plan you are on at no extra cost."
         },
         {
-          "q": "How is it different from Bella?",
+          "q": "How is she different from Bella?",
           "a": "Bella (Receptionist) answers your business calls. Iris will look after your inbox and diary."
         },
         {
-          "q": "How is it different from Ellie?",
+          "q": "How is she different from Ellie?",
           "a": "Iris will help you reply to the emails you get. Ellie writes marketing emails to people who are happy to hear from you."
         }
       ]
@@ -226,7 +226,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Iris when you book and we will tell you when it is ready."
+      "note": "Mention Iris when you book and we will tell you when she is ready."
     }
   ]
 };

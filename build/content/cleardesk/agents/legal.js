@@ -3,7 +3,7 @@ module.exports = {
   "slug": "cleardesk/agents/legal",
   "meetingRows": false,
   "title": "Lex: AI Contract Review and Legal Drafting | Over to Flo",
-  "description": "Coming soon: Lex will draft simple agreements and letters, and read a contract and explain the risky parts in plain English. It is not a solicitor.",
+  "description": "Coming soon: Lex will draft simple agreements and letters, and read a contract and explain the risky parts in plain English. He is not a solicitor.",
   "keywords": [
     "ai contract review",
     "plain english contract explanation",
@@ -22,10 +22,10 @@ module.exports = {
   "crumbLabel": "Lex (Legal)",
   "badge": "Coming soon: Lex (Legal)",
   "h1": "Contracts in plain English. <em class=\"mint\">Lex reads them.</em>",
-  "sub": "Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. It is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.",
+  "sub": "Lex is getting ready to draft simple agreements and letters, and to read a contract and explain the risky parts in plain English. He is not a solicitor and does not give legal advice. Tell us you are interested and we will let you know.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when he is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -50,7 +50,7 @@ module.exports = {
         {
           "icon": "doc",
           "title": "Drafts simple agreements",
-          "text": "Will draft a simple agreement from what you tell it."
+          "text": "Will draft a simple agreement from what you tell him."
         },
         {
           "icon": "mail",
@@ -81,7 +81,7 @@ module.exports = {
         },
         {
           "title": "Tell Lex what you need",
-          "text": "Ask for a draft, or give it a contract to read."
+          "text": "Ask for a draft, or give him a contract to read."
         },
         {
           "title": "Read what Lex produces",
@@ -169,8 +169,8 @@ module.exports = {
       "h2": "Questions about Lex.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will he be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when he is ready\" and we will contact you once he is working."
         },
         {
           "q": "What will it cost?",
@@ -178,23 +178,23 @@ module.exports = {
         },
         {
           "q": "Do I need to set anything up?",
-          "a": "When it is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
+          "a": "When he is ready, yes, a few minutes of it, and you do it yourself. You sign up and tell Flo about your business."
         },
         {
           "q": "Is Lex a solicitor?",
-          "a": "No. Lex is not a solicitor and does not give legal advice. It will draft and explain. For advice you rely on, speak to a solicitor."
+          "a": "No. Lex is not a solicitor and does not give legal advice. He will draft and explain. For advice you rely on, speak to a solicitor."
         },
         {
-          "q": "Will it sign or send anything?",
+          "q": "Will he sign or send anything?",
           "a": "Never. Lex will not sign or send anything. You read it, and you decide."
         },
         {
-          "q": "Can I stop it?",
+          "q": "Can I stop him?",
           "a": "Yes. You can cancel any time."
         },
         {
-          "q": "Can it read any contract?",
-          "a": "It will read a contract and explain the risky parts. It will not tell you whether to sign."
+          "q": "Can he read any contract?",
+          "a": "He will read a contract and explain the risky parts. He will not tell you whether to sign."
         }
       ]
     },
@@ -215,7 +215,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Lex when you book and we will tell you when it is ready."
+      "note": "Mention Lex when you book and we will tell you when he is ready."
     }
   ]
 };

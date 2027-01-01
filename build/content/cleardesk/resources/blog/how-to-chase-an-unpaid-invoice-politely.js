@@ -80,7 +80,7 @@ module.exports = {
       "kicker": "Where Over to Flo fits",
       "h2": "Reminders, off your to-do list.",
       "body": [
-        "<a href=\"/agents/accounts/\">Bill</a> is the Over to Flo employee for this, and it is coming soon. Bill will send an invoice when you text it, then remind the customer. Bill is not switched on yet, so for now the wording above is yours to use."
+        "<a href=\"/agents/accounts/\">Bill</a> is the Over to Flo employee for this, and he is coming soon. Bill will send an invoice when you text him, then remind the customer. Bill is not switched on yet, so for now the wording above is yours to use."
       ]
     },
     {
@@ -114,7 +114,7 @@ module.exports = {
     {
       "type": "cta",
       "h2": "Hand something over.",
-      "text": "Over to Flo is a team of AI employees for businesses of any size. Each one asks before it acts.",
+      "text": "Over to Flo is a team of AI employees for businesses of any size. They all ask before they act.",
       "ctas": [
         {
           "label": "Meet the employees",

@@ -75,7 +75,7 @@ module.exports = {
         {
           "icon": "shield",
           "title": "Keeps to the facts",
-          "text": "Poppy never invents prices, offers, reviews or facts. It uses what you have told it."
+          "text": "Poppy never invents prices, offers, reviews or facts. She uses what you have told her."
         }
       ]
     },
@@ -99,7 +99,7 @@ module.exports = {
         {
           "icon": "globe",
           "title": "Posting for you",
-          "text": "Poppy will post an approved post by itself, one network at a time."
+          "text": "Poppy will post an approved post by herself, one network at a time."
         }
       ]
     },
@@ -115,7 +115,7 @@ module.exports = {
         },
         {
           "title": "Poppy plans the week",
-          "text": "Every Monday it plans a week of posts and writes each one, with a photo idea."
+          "text": "Every Monday she plans a week of posts and writes each one, with a photo idea."
         },
         {
           "title": "You say yes, change it or say no",
@@ -216,15 +216,15 @@ module.exports = {
         },
         {
           "q": "Will it make things up?",
-          "a": "No. Poppy never invents prices, offers, reviews or facts. It uses what you have told it."
+          "a": "No. Poppy never invents prices, offers, reviews or facts. She uses what you have told her."
         },
         {
           "q": "Can I change a post?",
           "a": "Yes. Each post waits for your approval. You can change the words, or say no and it is not used."
         },
         {
-          "q": "Can I stop it?",
-          "a": "Yes. Pause it, or cancel any time."
+          "q": "Can I stop her?",
+          "a": "Yes. Pause her, or cancel any time."
         },
         {
           "q": "Who takes the photos?",

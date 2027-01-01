@@ -22,10 +22,10 @@ module.exports = {
   "crumbLabel": "Tally (Data analyst)",
   "badge": "Coming soon: Tally (Data analyst)",
   "h1": "Know your visitors. <em class=\"mint\">Tally reports every Monday.</em>",
-  "sub": "Tally is getting ready to tell you what visitors do on your website: who comes, where they come from and what they look at. Tell us you are interested and we will let you know when it is ready.",
+  "sub": "Tally is getting ready to tell you what visitors do on your website: who comes, where they come from and what they look at. Tell us you are interested and we will let you know when she is ready.",
   "ctas": [
     {
-      "label": "Tell me when it is ready",
+      "label": "Tell me when she is ready",
       "href": "#notify",
       "style": "mint"
     },
@@ -55,7 +55,7 @@ module.exports = {
         {
           "icon": "code",
           "title": "Adds the tracking code",
-          "text": "Will put the tracking code on your website. On a website Paige built it does this for you. On any other website it gives you one short code and shows you where to paste it."
+          "text": "Will put the tracking code on your website. On a website Paige built, Tally does this for you. On any other website she gives you one short code and shows you where to paste it."
         },
         {
           "icon": "chart",
@@ -107,7 +107,7 @@ module.exports = {
       "type": "cards",
       "kicker": "You stay in charge",
       "h2": "Tally reports. You decide.",
-      "lede": "Tally will read your figures and explain them. It will not change your website without asking.",
+      "lede": "Tally will read your figures and explain them. She will not change your website without asking.",
       "cols": 3,
       "items": [
         {
@@ -117,8 +117,8 @@ module.exports = {
         },
         {
           "icon": "tick",
-          "title": "It asks first",
-          "text": "Anything it wants to add to your website will wait for you."
+          "title": "She asks first",
+          "text": "Anything she wants to add to your website will wait for you."
         },
         {
           "icon": "people",
@@ -179,8 +179,8 @@ module.exports = {
       "h2": "Questions about Tally.",
       "items": [
         {
-          "q": "When will it be ready?",
-          "a": "We do not have a date to give you yet. Use \"Tell me when it is ready\" and we will contact you once it is working."
+          "q": "When will she be ready?",
+          "a": "We do not have a date to give you yet. Use \"Tell me when she is ready\" and we will contact you once she is working."
         },
         {
           "q": "What will it cost?",
@@ -196,10 +196,10 @@ module.exports = {
         },
         {
           "q": "Does Tally change my website?",
-          "a": "Only to add the tracking code. It will not change anything else."
+          "a": "Only to add the tracking code. She will not change anything else."
         },
         {
-          "q": "How is it different from Finn?",
+          "q": "How is she different from Finn?",
           "a": "Finn plans and writes what helps people find you. Tally will show what visitors do once they arrive."
         }
       ]
@@ -221,7 +221,7 @@ module.exports = {
           "style": "ghost"
         }
       ],
-      "note": "Mention Tally when you book and we will tell you when it is ready."
+      "note": "Mention Tally when you book and we will tell you when she is ready."
     }
   ]
 };

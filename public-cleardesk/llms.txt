@@ -12,12 +12,12 @@ No setup fee. Pay monthly, every three months or yearly, and cancel any time. Pr
 
 ## The employees
 
-- [Bella (Receptionist)](https://overtoflo.ai/agents/receptionist/): Ready now. Answers your missed calls and texts you a summary. It answers your website chat too.
+- [Bella (Receptionist)](https://overtoflo.ai/agents/receptionist/): Ready now. Answers your missed calls and texts you a summary. She answers your website chat too.
 - [Iris (Personal assistant)](https://overtoflo.ai/agents/personal-assistant/): Coming soon. Will sort your inbox, draft replies for you to check and send, and keep your diary.
 - [Poppy (Social media manager)](https://overtoflo.ai/agents/marketing/): Ready now. Writes a week of social posts every Monday in your voice.
 - [Ellie (Email marketing manager)](https://overtoflo.ai/agents/email/): Ready now. Writes your marketing emails and sequences, and nurtures your leads until they are ready to buy.
 - [Skye (Sales rep)](https://overtoflo.ai/agents/sales/): Coming soon. Will find new customers, write the emails and follow-ups, and book calls in your diary.
-- [Bill (Accounts)](https://overtoflo.ai/agents/accounts/): Coming soon. Will send an invoice when you text it, then remind the customer.
+- [Bill (Accounts)](https://overtoflo.ai/agents/accounts/): Coming soon. Will send an invoice when you text him, then remind the customer.
 - [Rev (Revenue operations)](https://overtoflo.ai/agents/revops/): Coming soon. Will keep track of every enquiry and quote so you can see where the money is.
 - [Paige (Website)](https://overtoflo.ai/agents/website/): Ready now. Designs and builds your custom, business-ready website, changes it when you ask and keeps refining it, week after week.
 - [Finn (SEO specialist)](https://overtoflo.ai/agents/search/): Ready now. Gets your business found on Google and in AI answers. Writes articles for your website and checks whether AI tools mention you.
@@ -44,7 +44,7 @@ No setup fee. Pay monthly, every three months or yearly, and cancel any time. Pr
 - [What to post on social media when you run a small business.](https://overtoflo.ai/resources/blog/what-to-post-on-social-media-small-business/): A simple weekly pattern for a small business: show the work, be useful, invite people in. Includes example posts and a few things to check before you post.
 - [Help guides. Short and step by step.](https://overtoflo.ai/resources/help/): Short step by step guides to My Flo: signing in, telling Flo about your business, switching on an employee, Poppy's posts, pausing and the help chat.
 - [Signing in to My Flo. No password needed.](https://overtoflo.ai/resources/help/getting-started/): How to sign in to My Flo with a six-digit code, create your account, and what you see on the first screen. No password needed. A short step by step guide.
-- [Pause or switch off an employee. Any time.](https://overtoflo.ai/resources/help/pause-stop-or-cancel-an-agent/): How to pause an employee, switch it off, and change your mind before it ends. Includes what you pay while an employee is paused. Step by step in My Flo.
+- [Pause or switch off an employee. Any time.](https://overtoflo.ai/resources/help/pause-stop-or-cancel-an-agent/): How to pause an employee, switch them off, and change your mind before they stop. Includes what you pay while an employee is paused. Step by step in My Flo.
 - [Poppy settings. Your networks, your pace.](https://overtoflo.ai/resources/help/poppy-networks-and-posts-a-week/): Choose which networks Poppy writes for, how many posts a week you want, what to post about and what never to say. Includes how to ask for posts now.
 - [Your week of posts. Say yes, change it or say no.](https://overtoflo.ai/resources/help/poppy-your-weekly-posts/): How Poppy plans your week of social posts, how to say yes, change the words or say no, and how to copy a post and put it on your page. Step by step.
 - [Switch on an employee. It is in your plan.](https://overtoflo.ai/resources/help/switch-on-an-agent/): Your plan has the whole team in it. How to switch an employee on in My Flo, and how to see the hours of work it has done. Step by step.
@@ -59,7 +59,7 @@ No setup fee. Pay monthly, every three months or yearly, and cancel any time. Pr
 - What does it cost? Prices are on the pricing page. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.
 - Can I get my money back? Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the terms.
 - Can I stop whenever I want? Yes. You can cancel any time, and you can pause an employee whenever you like.
-- Will an employee ever act without asking me? Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by itself, using the facts you have given it. When Bill opens, you can choose to let it send payment reminders by itself.
+- Will an employee ever act without asking me? Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by herself, using the facts you have given her. When Bill opens, you can choose to let him send payment reminders by himself.
 - Who is behind it? Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the privacy page and the terms page.
 - What if we are a larger company? Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, REVIO would be glad to help.
 
