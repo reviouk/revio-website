@@ -11,6 +11,7 @@ module.exports = {
     "ai receptionist uk",
     "ai phone answering cost"
   ],
+  "published": "2026-12-29",
   "picture": {"name": "how-much-does-an-ai-receptionist-cost-uk", "alt": "Bella beside a price tag that reads £39 to £249 a month"},
   "crumbLabel": "AI receptionist cost",
   "badge": "Guide",

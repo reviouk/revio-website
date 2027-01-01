@@ -10,6 +10,7 @@ module.exports = {
     "weekly posting plan",
     "social media for sole traders uk"
   ],
+  "published": "2026-11-24",
   "picture": {"name": "what-to-post-on-social-media-small-business", "alt": "Poppy taking a photo, beside three posts for the week: show the work, be useful, invite people in"},
   "crumbLabel": "What to post on social media",
   "badge": "From the blog",

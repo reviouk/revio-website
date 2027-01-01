@@ -427,6 +427,19 @@ const SECTION = {
   showcase(s) { return require('./blocks/showcase')(s, SITE, { rich, esc, head2, secCls }); },
 };
 
+/* The day an article went live, said on the page, in its structured data and to
+   the sites that share it (Rob, 1 Jan 2027). `updated` is for a real rewrite only,
+   never a small correction. An article without a date stops the build. */
+const ARTICLE = /^cleardesk\/resources\/blog\/./;
+const longDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+function checkDates(p) {
+  if (ARTICLE.test(p.slug || '') && !p.published) throw new Error(`${p.slug}: an article needs "published": "YYYY-MM-DD", the day it goes live`);
+  for (const d of [p.published, p.updated]) if (d !== undefined && !(/^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)))) throw new Error(`${p.slug}: "${d}" is not a date like 2026-12-29`);
+  if (p.updated && p.updated < p.published) throw new Error(`${p.slug}: it cannot be updated before it was published`);
+}
+const dateLine = (p) => (!p.published ? '' : `<p class="cd-date">Published <time datetime="${p.published}">${longDate(p.published)}</time>` +
+  (p.updated ? `, updated <time datetime="${p.updated}">${longDate(p.updated)}</time>` : '') + '</p>');
+
 /* ------------------------------------------------------------------ hero */
 function hero(p) {
   /* Over to Flo pages have no pill above the headline (Rob, 28 Dec 2026). */
@@ -449,7 +462,7 @@ function hero(p) {
   /* A short, centred top for a page whose content should start straight away (pricing). */
   if (p.heroCompact) return `<div class="page-hero ai-hero ai-hero-compact"><div class="wrap"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1><p class="sub">${rich(p.sub)}</p>${proof}</div></div></div>`;
   return `<div class="page-hero ai-hero${p.heroClass ? ' ' + esc(p.heroClass) : ''}"><div class="wrap ai-hero-grid"><div class="ai-hero-copy">${badge}<h1>${rich(p.h1)}</h1>${p.heroLine ? `<p class="cd-hero-line">${rich(p.heroLine)}</p>` : ''}` +
-    `<p class="sub">${rich(p.sub)}</p>${ctas}${proof}${note}</div>${side}</div></div>`;
+    `<p class="sub">${rich(p.sub)}</p>${dateLine(p)}${ctas}${proof}${note}</div>${side}</div></div>`;
 }
 
 /* "Listen to Flo": a play button under the avatar. The words are also on the
@@ -504,6 +517,11 @@ function jsonld(p) {
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Run: support & iteration', url: SITE.ORIGIN + SITE.PRICING_URL }, priceCurrency: 'GBP', price: 450 },
     ] } });
   }
+  if (p.published) {
+    graph.push({ '@type': 'BlogPosting', '@id': url + '#article', headline: plain(p.h1), description: plain(p.description), url, mainEntityOfPage: { '@id': url },
+      datePublished: p.published, dateModified: p.updated || p.published, inLanguage: 'en-GB', author: { '@id': SITE.ORIGIN + '/#org' }, publisher: { '@id': SITE.ORIGIN + '/#org' },
+      ...(p.picture ? { image: `${SITE.ORIGIN}/img/blog/${p.picture.name}-share.jpg` } : {}) });
+  }
   const faq = (p.sections || []).find((s) => s.type === 'faq');
   if (faq && faq.items && faq.items.length) {
     graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faq.items.map((f) => ({ '@type': 'Question', name: plain(f.q), acceptedAnswer: { '@type': 'Answer', text: plain([].concat(f.a).join(' ')) } })) });
@@ -518,6 +536,7 @@ function render(p) {
   PLAIN_ART = cd;
   const ga = (cd && SITE.GA_ID) || '';
   if (ga && !/^G-[A-Z0-9]{6,12}$/.test(ga)) throw new Error(`build/site.js: CLEARDESK.GA_ID "${ga}" is not a measurement ID (G- then 6 to 12 capitals or digits)`);
+  checkDates(p);
   if (!p.path) p.path = '/' + p.slug.replace(/^\/|\/$/g, '') + '/';
   const url = SITE.ORIGIN + (p.canonical || p.path);
   const title = plain(p.title);
@@ -551,7 +570,7 @@ function render(p) {
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
 <meta name="robots" content="${p.noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="${p.published ? 'article' : 'website'}">${p.published ? `\n<meta property="article:published_time" content="${p.published}">` + (p.updated ? `\n<meta property="article:modified_time" content="${p.updated}">` : '') : ''}
 <meta property="og:site_name" content="${SITE.SITE_NAME || 'Revio'}">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="${esc(title)}">
