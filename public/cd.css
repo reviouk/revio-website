@@ -440,7 +440,7 @@ body.navopen .otf-root { display: none; }
   .cd-page .sc-wide .sc-copy, .cd-page .sc-flip .sc-copy { order: 0; align-self: stretch; padding: 30px 28px 0; }
   .cd-page .sc-stage, .cd-page .sc-wide .sc-stage { display: flex; flex-direction: column; min-height: 0; margin-top: 24px; padding: 0 28px; }
   .cd-page .sc-mock, .cd-page .sc-wide .sc-mock, .cd-page .sc-flip .sc-mock { width: 100%; max-width: 440px; min-width: 0; margin: 0; padding-bottom: 36px; }
-  .cd-page .sc-face, .cd-page .sc-wide .sc-face, .cd-page .sc-flip .sc-face { position: relative; align-self: flex-end; left: auto; right: auto; width: 350px; height: 350px; margin: -34px -24px 0 0; }
+  .cd-page .sc-face, .cd-page .sc-wide .sc-face, .cd-page .sc-flip .sc-face { position: relative; align-self: flex-end; left: auto; right: auto; width: 350px; height: auto; aspect-ratio: 1; margin: -34px -24px 0 0; }
   .cd-page .sc-mini { flex-direction: row; align-items: stretch; }
   .cd-page .sc-mini .sc-copy { flex: 1; min-width: 0; padding: 24px 0 24px 28px; }
   .cd-page .sc-mini .sc-face { align-self: flex-end; width: 266px; height: 266px; margin: 0 -16px 0 0; }
