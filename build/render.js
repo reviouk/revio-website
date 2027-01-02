@@ -15,6 +15,8 @@
  * form, booking, cases, pillars, showcase.
  */
 const BASE_SITE = require('./site');
+/* Over to Flo's header and footer, from the same code the browser uses. */
+const CD_SHELL = require('../public-cleardesk/partials.js');
 let SITE = BASE_SITE;   /* swapped per page in render() for the Over to Flo site */
 
 const esc = (s) => String(s == null ? '' : s)
@@ -593,14 +595,14 @@ ${jsonld(p)}
 ${p.headExtra || ''}
 </head>
 <body class="ai-page${cd ? ' cd-page' : ''}${p.bodyClass ? ' ' + p.bodyClass : ''}">
-<div id="site-header"></div>
+<div id="site-header">${cd ? CD_SHELL.header(p.path) : ''}</div>
 <main>
 ${p.heroHtml || hero(p)}
 ${(p.noCrumbs || cd) ? '' : crumbs}
 ${sections}
 </main>
-<div id="site-footer"></div>
-<script src="/partials.js?v=20270102a" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
+<div id="site-footer">${cd ? CD_SHELL.footer() : ''}</div>
+<script src="/partials.js?v=${cd ? '20270102b' : '20270102a'}" defer></script>${ga ? `\n<script src="/consent.js?v=20261230a" defer data-ga="${ga}"></script>` : ''}
 <script src="/ai.js?v=20261231f" defer></script>
 ${cd && SITE.CHAT_EMBED ? `<script src="${SITE.CHAT_EMBED}" async></script>\n` : ''}${p.bodyExtra || ''}
 </body>

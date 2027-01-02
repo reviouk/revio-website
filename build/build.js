@@ -16,8 +16,10 @@ const PUBLIC = path.join(ROOT, 'public');
 /* Second site: build/content/cleardesk/* -> public-cleardesk/, published
    as overtoflo.ai by its own Render static site. */
 const PUBLIC_CD = path.join(ROOT, 'public-cleardesk');
-/* book.js is not listed: only Over to Flo uses it, and public-cleardesk/book.js is the one to edit. */
-const CD_STATIC = ['styles.css', 'ai.css', 'ai.js', 'partials.js', 'cd.css', 'day.css', 'day.js', 'favicon.svg', 'img/flo', 'img/agents', 'img/moves', 'img/cleardesk', 'img/blog', 'audio', 'assets/og', 'assets/revio-logo-white.png', 'assets/revio-logo-dark.png', 'assets/fonts'];
+/* book.js is not listed: only Over to Flo uses it, and public-cleardesk/book.js is the one to edit.
+   partials.js is not listed either: public-cleardesk/partials.js is the one to edit for Over to Flo,
+   and build/render.js writes its header and footer into every Over to Flo page. */
+const CD_STATIC = ['styles.css', 'ai.css', 'ai.js', 'cd.css', 'day.css', 'day.js', 'favicon.svg', 'img/flo', 'img/agents', 'img/moves', 'img/cleardesk', 'img/blog', 'audio', 'assets/og', 'assets/revio-logo-white.png', 'assets/revio-logo-dark.png', 'assets/fonts'];
 const CONTENT = path.join(__dirname, 'content');
 
 const args = process.argv.slice(2);

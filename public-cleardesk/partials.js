@@ -12,6 +12,11 @@
      rows  — a three-column grid of icon rows, used by Company
    A `links` array renders a secondary row underneath a card panel so
    pages that did not earn a card are still reachable.
+
+   Over to Flo's header and footer are also written into each page's own HTML
+   when the site is built: build/render.js loads this file in Node and calls
+   the same two functions, so search engines and AI tools that run no scripts
+   see the links. In the browser the markup already there is kept.
    ============================================================ */
 (function () {
   'use strict';
@@ -19,7 +24,7 @@
   /* Over to Flo moved from cleardesk.revio.agency to overtoflo.ai on
      22 Nov 2026. Anyone arriving on the old address is sent to the same page
      on the new one. */
-  if (location.hostname === 'cleardesk.revio.agency') {
+  if (typeof location !== 'undefined' && location.hostname === 'cleardesk.revio.agency') {
     location.replace('https://overtoflo.ai' + location.pathname + location.search + location.hash);
     return;
   }
@@ -528,8 +533,14 @@
       '<li><a href="' + CD_BOOK + '">Book a demo</a></li>' +
       '<li><a href="mailto:hello@overtoflo.ai">hello@overtoflo.ai</a></li>' +
       '<li><span class="muted">Imperial Place, 4 Maxwell Rd, Borehamwood WD6&nbsp;1JN</span></li></ul></div>' +
-      '</div><div class="wrap cd-bot"><span>&copy; <span id="revio-yr">2026</span> Lead Signal AI Technologies Limited. Over to Flo is a LeadSignal product. Registered in England and Wales, company number 17361862. Office: Imperial Place, 4 Maxwell Rd, Borehamwood WD6 1JN.</span>' +
+      '</div><div class="wrap cd-bot"><span>&copy; <span id="revio-yr">' + new Date().getFullYear() + '</span> Lead Signal AI Technologies Limited. Over to Flo is a LeadSignal product. Registered in England and Wales, company number 17361862. Office: Imperial Place, 4 Maxwell Rd, Borehamwood WD6 1JN.</span>' +
       '<span class="sp"></span><a href="/help/">Help</a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div></footer>';
+  }
+
+  /* Loaded by the build in Node: hand over the markup and stop. */
+  if (typeof module === 'object' && module.exports) {
+    module.exports = { header: cdHeaderHTML, footer: cdFooterHTML };
+    return;
   }
 
   /* ---------- mount ---------- */
@@ -538,11 +549,13 @@
 
     var cd = document.body.classList.contains('cd-page');
 
+    /* A page built with its header and footer keeps them. An empty mount point
+       (an older copy of a page) is drawn here as before. */
     var h = document.getElementById('site-header');
-    if (h) h.innerHTML = cd ? cdHeaderHTML(page) : headerHTML(page);
+    if (h && !h.firstElementChild) h.innerHTML = cd ? cdHeaderHTML(page) : headerHTML(page);
 
     var f = document.getElementById('site-footer');
-    if (f) f.innerHTML = cd ? cdFooterHTML() : footerHTML();
+    if (f && !f.firstElementChild) f.innerHTML = cd ? cdFooterHTML() : footerHTML();
 
     var yr = document.getElementById('revio-yr');
     if (yr) yr.textContent = new Date().getFullYear();
@@ -632,6 +645,7 @@
 /* Home hero slider (Rob, 28 Dec 2026): arrows, the current slide marked "on",
    and a move on every 4.5 seconds until someone uses it. */
 (function () {
+  if (typeof document === 'undefined') return;
   function init() {
     var wrap = document.querySelector('.hs-wrap');
     if (!wrap) return;
