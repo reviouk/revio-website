@@ -94,5 +94,12 @@
     draw(scene);
   });
 
+  /* On a phone the chat face would lie over the choices: it steps aside while the demo is where it sits. */
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (en) {
+      document.documentElement.classList.toggle('dm-play', en[en.length - 1].isIntersecting);
+    }, { rootMargin: '-78% 0px 0px 0px' }).observe(one('.dm-stage'));
+  }
+
   go(0, false);
 })();

@@ -12,7 +12,8 @@
 /* words that differ by business sit on top of each other, so nothing jumps when you switch */
 .dm-v, .dm-swap { display: inline-grid; }
 .dm-v > span, .dm-swap > span { grid-area: 1 / 1; visibility: hidden; }
-.dm[data-biz="0"] .dm-v > [data-b="0"], .dm[data-biz="1"] .dm-v > [data-b="1"], .dm[data-biz="2"] .dm-v > [data-b="2"] { visibility: inherit; }
+.dm[data-biz="0"] .dm-v > [data-b="0"], .dm[data-biz="1"] .dm-v > [data-b="1"], .dm[data-biz="2"] .dm-v > [data-b="2"],
+.dm[data-biz="3"] .dm-v > [data-b="3"] { visibility: inherit; }
 
 .dm-biz { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; }
 .dm-biz > span { margin-right: 6px; font-size: 15px; font-weight: 600; color: var(--muted); }
@@ -131,6 +132,7 @@
 .dm .dm-small { margin: 12px 0 0; font-size: 15px; color: var(--muted); }
 
 @media (max-width: 860px) {
+  .dm-play .otf-btn[aria-expanded="false"] { opacity: 0; visibility: hidden; }
   .dm-s { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 16px; padding: 4px 16px 0; }
   .dm-tell { display: block; }
   .dm-words { max-width: none; }
@@ -152,7 +154,7 @@
 }
 @media (max-width: 640px) {
   .dm-stage { margin: 0 -8px; border-radius: 22px; }
-  .dm-biz { display: grid; grid-template-columns: repeat(3, auto); gap: 6px; }
+  .dm-biz { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
   .dm-biz > span { grid-column: 1 / -1; }
   .dm-biz button { padding: 6px 4px; line-height: 1.25; }
   .dm-b { padding: 8px 8px; }

@@ -71,7 +71,7 @@ module.exports = function day(s, SITE, u) {
   const scene = (c, i) => `<div class="dm-s${i ? '' : ' on'}" data-s="${i}" data-id="${c.id}">` +
     `<div class="dm-tell">${face(c)}<div class="dm-words"><p class="dm-time">${c.time}<span>${rich(c.who)}</span></p>` +
     `<h3 tabindex="-1">${rich(c.title)}</h3><p>${rich(c.text)}</p>${c.soon ? '<p class="dm-soon"><b>Coming soon.</b> This is how it is planned to work.</p>' : ''}</div></div>` +
-    `<div class="dm-app"><div class="dm-bar" aria-hidden="true"><b>My Flo</b>${['Today', 'Approvals', 'Team'].map((t) =>
+    `<div class="dm-app"><div class="dm-bar" aria-hidden="true"><b>My Flo</b>${['Today', 'Approvals', 'My team'].map((t) =>
       `<span${t === c.tab ? ' class="cur"' : ''}>${t}</span>`).join('')}</div>` +
     `<div class="dm-page">${i < d.scenes.length ? app(c) + act(c) : endApp + endAct}</div></div></div>`;
 
@@ -85,7 +85,7 @@ module.exports = function day(s, SITE, u) {
     `<button type="button" data-go="${i}" data-title="${esc(c.title)}" data-next="${esc(c.next)}" data-time="${c.time}"${i ? '' : ' aria-current="step"'} ` +
     `aria-label="${c.time}, ${esc(i < d.scenes.length ? c.who + (c.soon ? ', coming soon' : '') : 'End of the day')}"><i></i><span>${c.time}</span></button></li>`).join('');
 
-  return `<link rel="stylesheet" href="/day.css?v=1">\n<section class="${secCls(s)} dm-sec" id="${esc(s.id || 'day')}"><div class="wrap">` + head2(s) +
+  return `<link rel="stylesheet" href="/day.css?v=2">\n<section class="${secCls(s)} dm-sec" id="${esc(s.id || 'day')}"><div class="wrap">` + head2(s) +
     `<div class="dm" data-biz="0" data-now="0"><script>document.currentScript.parentNode.classList.add('dm-on')</script>` +
     `<div class="dm-biz" role="group" aria-label="Pick a sample business"><span aria-hidden="true">Your sample business</span>${d.businesses.map((b, i) =>
       `<button type="button" data-biz="${i}" aria-pressed="${!i}">${rich(b)}</button>`).join('')}</div>` +
@@ -95,5 +95,5 @@ module.exports = function day(s, SITE, u) {
     `<div class="dm-nav"><button type="button" class="dm-back" aria-disabled="true">Back</button><p class="dm-count"><span>1</span> of ${all.length}</p>` +
     `<button type="button" class="dm-next">Next: <span>${rich(all[1].next)}</span></button></div></div>` +
     `<p class="dm-small">A made-up sample. Nothing is sent and nothing is saved.</p><p class="sr-only dm-say" aria-live="polite"></p></div></div></section>\n` +
-    `<script src="/day.js?v=1" defer onerror="document.querySelector('.dm').classList.remove('dm-on')"></script>`;
+    `<script src="/day.js?v=2" defer onerror="document.querySelector('.dm').classList.remove('dm-on')"></script>`;
 };

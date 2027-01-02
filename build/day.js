@@ -1,13 +1,19 @@
 /* "Watch your AI team work": one Monday at a sample business (build/blocks/day.js draws it,
- * public/day.js plays it). A list of three strings is one per sample business, in the order of
- * "businesses". First names only, all made up. Iris and Bill are not open yet. */
-const caller = ['Sam', 'Priya', 'Mia'];
-const writer = ['Alex', 'Ben', 'Tom'];
-const payer = ['Jo', 'Dana', 'Rosie'];
-const each = (fn) => [0, 1, 2].map(fn);
+ * public/day.js plays it). A list of four strings is one per sample business, in the order of
+ * "businesses". First names only, all made up. Iris and Bill are not open yet.
+ * The first three are the trades we launch with (Rob, 2 January 2027). No health business: we are not
+ * approved to hold medical details. Nobody in a scene gives advice about gas or electrics. */
+const businesses = ['Plumber', 'Electrician', 'Builder', 'Kitchen fitter'];
+const caller = ['Sam', 'Priya', 'Mia', 'Owen'];
+const writer = ['Alex', 'Ben', 'Tom', 'Nina'];
+const payer = ['Jo', 'Dana', 'Rosie', 'Leah'];
+const later = ['at lunch', 'at lunch', 'at 5', 'after 5'];
+const visit = ['Thursday', 'Friday', 'Tuesday', 'Thursday'];
+const unpaid = ['the invoice for your boiler service', 'the invoice for your new fuse box', 'the invoice for the first stage of your extension', 'the invoice for your worktop fitting'];
+const each = (fn) => businesses.map((b, i) => fn(i));
 
 module.exports = {
-  businesses: ['Kitchen fitter', 'Dental practice', 'Dog groomer'],
+  businesses,
   scenes: [
     {
       id: 'flo', time: '8:30', face: 'flo', who: 'Flo', next: 'Flo', tab: 'Today',
@@ -32,46 +38,46 @@ module.exports = {
       card: 'Missed call handled',
       facts: [
         ['Caller', caller],
-        ['Reason', ['A new kitchen', 'A broken filling', 'A spaniel groom']],
-        ['Asked for', ['A call after 5', 'The next appointment', 'A time on Saturday']],
+        ['Reason', ['No hot water', 'A price for a car charger', 'An extension', 'A new kitchen']],
+        ['Asked for', ['A visit today', 'A price this week', 'A visit on Saturday', 'A call after 5']],
       ],
       quoteTop: 'Text to you',
-      quote: ['Sam wants someone to measure up for a new kitchen. Please ring after 5.', 'Priya has a broken filling and would like the next appointment. Please ring back.', 'Mia&rsquo;s spaniel needs a full groom. Is there a time on Saturday?'],
+      quote: ['Sam&rsquo;s boiler has stopped heating the water. Sam would like a visit today. Please ring back.', 'Priya would like a car charger on the drive, and a price this week. Please ring back.', 'Mia is planning an extension and would like you to visit on Saturday. Please ring back.', 'Owen wants someone to measure up for a new kitchen. Please ring after 5.'],
       ask: 'When will you ring back?',
       pick: [
         { label: 'Ring now', done: each((i) => `On your list: ring ${caller[i]} now.`), sum: each((i) => `Bella answered ${caller[i]}&rsquo;s call. You chose to ring back now.`) },
-        { label: ['Ring after 5', 'Ring at lunch', 'Ring at 5'], done: ['On your list: ring Sam after 5.', 'On your list: ring Priya at lunch.', 'On your list: ring Mia at 5.'], sum: ['Bella answered Sam&rsquo;s call. You will ring after 5.', 'Bella answered Priya&rsquo;s call. You will ring at lunch.', 'Bella answered Mia&rsquo;s call. You will ring at 5.'] },
+        { label: each((i) => `Ring ${later[i]}`), done: each((i) => `On your list: ring ${caller[i]} ${later[i]}.`), sum: each((i) => `Bella answered ${caller[i]}&rsquo;s call. You will ring ${later[i]}.`) },
       ],
       none: each((i) => `Bella answered a call from ${caller[i]}.`),
     },
     {
       id: 'poppy', time: '11:30', face: 'poppy', who: 'Poppy (Social media manager)', next: 'Poppy', tab: 'Approvals',
-      title: 'A post waits for your yes',
-      text: 'Poppy wrote it in your voice. It waits until you have had your say.',
+      title: 'A post for you to approve',
+      text: 'Poppy wrote it in your voice. Nothing goes out until you approve it.',
       card: 'Monday&rsquo;s post',
-      photo: ['Photo idea: your latest kitchen in daylight', 'Photo idea: the brushes you recommend', 'Photo idea: a freshly brushed dog by the door'],
+      photo: ['Photo idea: a hand on a radiator valve', 'Photo idea: a garden lit up in the evening', 'Photo idea: before and after, from the same spot', 'Photo idea: your latest kitchen in daylight'],
       post: [
-        ['Thinking about a new kitchen? Tell us the one thing you would change about yours.', 'New term, new toothbrush? Ask us at your next visit which one would suit you.', 'Muddy walk season is here. A quick brush after each one saves a lot of tangles.'],
-        ['What would you change about your kitchen? Tell us.', 'Time for a new toothbrush? Ask us which one.', 'Muddy walk? Brush after it. Fewer tangles.'],
-        ['Morning all. We love a kitchen chat. What is the one thing you would change about yours?', 'Hello all. Be honest, how old is your toothbrush? Ask us and we will help you pick.', 'Hello, muddy paws. A quick brush after your walk keeps the tangles away. Show us your mucky pups.'],
+        ['Is your radiator cold at the top? It may have air in it. Letting the air out only takes a few minutes, and we can show you how.', 'Coming home in the dark? Tell us where one more outdoor light would help you most.', 'This is the same wall, before and after. What would you do with one more room?', 'Thinking about a new kitchen? Tell us the one thing you would change about yours.'],
+        ['A radiator that is cold at the top may have air in it. Ask us how to let it out.', 'Where would one more outdoor light help you most? Tell us.', 'Before and after. What would you do with one more room?', 'What would you change about your kitchen? Tell us.'],
+        ['Morning all. Is your radiator warm at the bottom and cold at the top? It may have air in it. Ask us and we will talk you through it.', 'Evening all. Who else is still hunting for the door key in the dark? Tell us where one more light would help.', 'Hello all. This is the same spot with a very different view. What would you do with one more room?', 'Morning all. We love a kitchen chat. What is the one thing you would change about yours?'],
       ],
       approve: {
         label: 'Approve', change: 'Ask for a change', versions: ['Shorter', 'Friendlier'],
-        done: 'Approved. Copy it and post it when you are ready.',
-        changed: ['A shorter one. It still waits for your yes.', 'A friendlier one. It still waits for your yes.'],
-        sum: { a0: 'You approved Poppy&rsquo;s post.', a1: 'You asked Poppy for a shorter post and approved it.', a2: 'You asked Poppy for a friendlier post and approved it.', c1: 'Poppy&rsquo;s shorter post is waiting for your yes.', c2: 'Poppy&rsquo;s friendlier post is waiting for your yes.' },
+        done: 'Approved. Poppy will post it for you today.',
+        changed: ['Here is a shorter one. It still needs your approval.', 'Here is a friendlier one. It still needs your approval.'],
+        sum: { a0: 'You approved Poppy&rsquo;s post.', a1: 'You asked Poppy for a shorter post and approved it.', a2: 'You asked Poppy for a friendlier post and approved it.', c1: 'Poppy&rsquo;s shorter post is waiting in Approvals.', c2: 'Poppy&rsquo;s friendlier post is waiting in Approvals.' },
       },
-      none: 'Poppy&rsquo;s post is waiting for your yes.',
+      none: 'Poppy&rsquo;s post is waiting in Approvals.',
     },
     {
       id: 'iris', time: '13:00', face: 'iris', who: 'Iris (Personal assistant)', next: 'Iris', tab: 'Approvals', soon: true,
       title: 'A reply, already drafted',
       text: 'Iris will read the email and draft an answer. You check it and send it.',
       card: each((i) => `Email from ${writer[i]}`),
-      mail: ['Can you come on Thursday to look at the worktops?', 'Can I move my check-up to Friday?', 'Can we change Biscuit&rsquo;s time to Tuesday?'],
+      mail: ['Can you come on Thursday to fit the new tap?', 'Can you come on Friday to look at the fuse box?', 'Can we meet on Tuesday to go over the plans?', 'Can you come on Thursday to look at the worktops?'],
       post: [
-        ['Hi Alex, Thursday works. Would 9 in the morning suit you?', 'Hi Ben, of course. Would 9 on Friday suit you?', 'Hi Tom, yes. Would 9 on Tuesday suit Biscuit?'],
-        ['Hi Alex, Thursday works. Would 2 in the afternoon suit you?', 'Hi Ben, of course. Would 2 on Friday suit you?', 'Hi Tom, yes. Would 2 on Tuesday suit Biscuit?'],
+        each((i) => `Hi ${writer[i]}, ${visit[i]} works. Would 9 in the morning suit you?`),
+        each((i) => `Hi ${writer[i]}, ${visit[i]} works. Would 2 in the afternoon suit you?`),
       ],
       approve: {
         label: 'Send reply', swap: ['Offer 2 o&rsquo;clock', 'Offer 9 o&rsquo;clock'],
@@ -88,11 +94,11 @@ module.exports = {
       card: '7 days overdue',
       facts: [
         ['Customer', payer],
-        ['For', ['Worktop fitting', 'Treatment', 'A full groom']],
-        ['Amount', ['&pound;240', '&pound;120', '&pound;55']],
+        ['For', ['Boiler service', 'New fuse box', 'Extension, first stage', 'Worktop fitting']],
+        ['Amount', ['&pound;95', '&pound;480', '&pound;2,400', '&pound;240']],
       ],
       quoteTop: 'Reminder, ready to text',
-      quote: ['Hi Jo, a friendly reminder that the invoice for your worktop fitting is now a week overdue. Thank you.', 'Hi Dana, a friendly reminder that your treatment invoice is now a week overdue. Thank you.', 'Hi Rosie, a friendly reminder that the invoice for the groom is now a week overdue. Thank you.'],
+      quote: each((i) => `Hi ${payer[i]}, a friendly reminder that ${unpaid[i]} is now a week overdue. Thank you.`),
       pick: [
         { label: 'Send reminder', done: each((i) => `Reminder sent to ${payer[i]}. The next is due at 14 days.`), sum: each((i) => `You let Bill remind ${payer[i]}.`) },
         { label: each((i) => `${payer[i]} has paid`), done: 'Marked as paid. No more reminders.', sum: each((i) => `You marked ${payer[i]}&rsquo;s invoice as paid.`) },
@@ -105,11 +111,11 @@ module.exports = {
       text: 'Finn has written an article for your website, from a question your customers ask.',
       card: 'Article for your website',
       facts: [
-        ['Question', ['How long does a new kitchen take?', 'How often should I have a check-up?', 'How often does a dog need grooming?']],
+        ['Question', ['Why does my boiler keep losing pressure?', 'When does a house need rewiring?', 'How long does an extension take?', 'How long does a new kitchen take?']],
         ['Planned for', 'Thursday'],
       ],
       quoteTop: 'How it starts',
-      quote: ['Most of the time goes on planning. Here is what happens, week by week, so you know what to expect.', 'It depends on your teeth and gums. Here is how your dentist decides, and what happens at a visit.', 'It depends on the coat. Here is what to look for between visits, and when to book.'],
+      quote: ['There are a few common reasons. Here is what to look at first, and when to call someone in.', 'The age of the wiring is only part of it. Here are the signs to look for, and who should check them.', 'Planning takes longer than most people think. Here is what happens, stage by stage, so you know what to expect.', 'Most of the time goes on planning. Here is what happens, week by week, so you know what to expect.'],
       pick: [
         { label: 'Approve', done: 'Approved. The article is ready for your website.', sum: 'You approved Finn&rsquo;s article.' },
         { label: 'Not this one', done: 'Dropped. Finn moves on to the next question.', sum: 'You turned down Finn&rsquo;s article.' },
