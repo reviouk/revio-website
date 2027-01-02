@@ -194,7 +194,7 @@ module.exports = {
         { q: 'What does it cost?', a: 'Prices are on the <a href="/pricing/">pricing page</a>. There is no setup fee. You set it up yourself in a few minutes, and you can book a demo if you would like to talk to us first.' },
         { q: 'Can I get my money back?', a: 'Yes. If it is not right for you, email us within 14 days of your first payment and we refund it in full. The details are in the <a href="/terms/#moneyback">terms</a>.' },
         { q: 'Can I stop whenever I want?', a: 'Yes. You can cancel any time, and you can pause an employee whenever you like.' },
-        { q: 'Will an employee ever act without asking me?', a: 'Emails, posts, articles and web pages all wait for your yes. Bella answers calls and website chats by herself, using the facts you have given her. When Bill opens, you can choose to let him send payment reminders by himself.' },
+        { q: 'Will an employee ever act without asking me?', a: 'Emails, posts, articles and web pages all wait until you approve them. Bella answers calls and website chats by herself, using the facts you have given her. When Bill opens, you can choose to let him send payment reminders by himself.' },
         { q: 'Who is behind it?', a: 'Over to Flo is made by LeadSignal. You can read how we look after your information and the terms of the service on the <a href="/privacy/">privacy page</a> and the <a href="/terms/">terms page</a>.' },
         { q: 'What if we are a larger company?', a: 'Over to Flo works for a business of any size: pick the hours you need. If you want something built around your own systems, <a href="https://revio.agency/" target="_blank" rel="noopener">REVIO</a> would be glad to help.' },
       ],
