@@ -145,6 +145,8 @@ function sitemap(root = PUBLIC, origin = SITE.ORIGIN, extraDisallow = '\nDisallo
       '<link rel="canonical" href="' + SITE.CLEARDESK.ORIGIN + to + '"><meta http-equiv="refresh" content="0; url=' + to + '">' +
       '</head><body><p><a href="' + to + '">This page has moved. Carry on to the new page.</a></p></body></html>\n');
   }
+  /* What a visitor sees at an address we do not have (build/not-found.js). */
+  fs.writeFileSync(path.join(PUBLIC_CD, '404.html'), render(require('./not-found')));
   /* What every page says, for the website chat to read (build/facts.js). */
   const cd = listContent(CONTENT, '').map((f) => loadPage(path.join(CONTENT, f))).filter((p) => p.site === 'cleardesk');
   fs.writeFileSync(path.join(PUBLIC_CD, 'flo-facts.txt'), require('./facts')(cd, SITE.CLEARDESK.ORIGIN));
